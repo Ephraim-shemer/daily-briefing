@@ -1,0 +1,18 @@
+{
+  "name": "daily-briefing",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "sync-data": "node scripts/sync-data.mjs",
+    "validate": "node scripts/validate-data.mjs",
+    "predev": "npm run sync-data",
+    "dev": "next dev",
+    "prebuild": "npm run validate && npm run sync-data",
+    "build": "next build"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
