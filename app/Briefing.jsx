@@ -80,6 +80,20 @@ function Change({ pct }) {
   return <span className={`chg ${cls}`} dir="ltr">{(pct > 0 ? "▲ " : pct < 0 ? "▼ " : "") + fmtPct(pct)}</span>;
 }
 
+// Article image, linked to the article. Hidden entirely if missing or broken.
+function Thumb({ src, href }) {
+  const [failed, setFailed] = useState(false);
+  const url = safeUrl(src);
+  if (!url || failed) return null;
+  const img = (
+    <img className="thumb" src={url} alt="" loading="lazy" decoding="async"
+      referrerPolicy="no-referrer" onError={() => setFailed(true)} />
+  );
+  return href ? (
+    <a className="thumb-link" href={href} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true">{img}</a>
+  ) : img;
+}
+
 function NewsList({ title, items, isNew }) {
   if (!items.length) return null;
   return (
@@ -90,13 +104,16 @@ function NewsList({ title, items, isNew }) {
           const url = safeUrl(it.url);
           return (
             <li key={(it.url || it.title) + i}>
-              <h3>
-                {url ? <a href={url} target="_blank" rel="noopener noreferrer">{it.title}</a> : it.title}
-                {isNew(it.added_at) && <span className="badge">חדש</span>}
-              </h3>
-              {it.summary && <p>{it.summary}</p>}
-              <div className="src">
-                {[it.source, fmtDateTime(it.added_at)].filter(Boolean).join(" · ")}
+              <Thumb src={it.image} href={url} />
+              <div className="item-body">
+                <h3>
+                  {url ? <a href={url} target="_blank" rel="noopener noreferrer">{it.title}</a> : it.title}
+                  {isNew(it.added_at) && <span className="badge">חדש</span>}
+                </h3>
+                {it.summary && <p>{it.summary}</p>}
+                <div className="src">
+                  {[it.source, fmtDateTime(it.added_at)].filter(Boolean).join(" · ")}
+                </div>
               </div>
             </li>
           );
@@ -110,6 +127,7 @@ export default function Briefing() {
   const [data, setData] = useState(null);
   const [error, setError] = useState(null);
   const [ref, setRef] = useState(undefined); // undefined = not read yet, null = first visit
+  const [showSeen, setShowSeen] = useState(false);
 
   useEffect(() => {
     let prev = sessionStorage.getItem(SESSION_REF);
@@ -135,6 +153,7 @@ export default function Briefing() {
     localStorage.setItem(LAST_VISIT, now);
     sessionStorage.setItem(SESSION_REF, now);
     setRef(ts(now));
+    setShowSeen(false);
   };
 
   const view = useMemo(() => {
@@ -155,6 +174,18 @@ export default function Briefing() {
   }, [data]);
 
   const isNew = (addedAt) => ref != null && ts(addedAt) > ref;
+
+  // Articles seen on an earlier visit are hidden. If nothing is new, the page
+  // falls back to the latest articles so it is never empty.
+  const feed = useMemo(() => {
+    if (!view || ref === undefined) return null;
+    const fresh = (list) => list.filter((x) => ref != null && ts(x.added_at) > ref);
+    const tech = fresh(view.tech), world = fresh(view.world);
+    const seenCount = view.tech.length + view.world.length - tech.length - world.length;
+    if (ref === null || showSeen) return { tech: view.tech, world: view.world, mode: "all", seenCount };
+    if (!tech.length && !world.length) return { tech: view.tech, world: view.world, mode: "fallback", seenCount };
+    return { tech, world, mode: "new", seenCount };
+  }, [view, ref, showSeen]);
 
   const banner = useMemo(() => {
     if (!view || ref === undefined) return null;
@@ -244,8 +275,16 @@ export default function Briefing() {
           </section>
         )}
 
-        {view && <NewsList title="טכנולוגיה" items={view.tech} isNew={isNew} />}
-        {view && <NewsList title="מהעולם בקטנה" items={view.world} isNew={isNew} />}
+        {feed && feed.mode === "fallback" && (
+          <p className="feed-note">אין כתבות חדשות מאז הביקור הקודם, אז הנה הכתבות האחרונות.</p>
+        )}
+        {feed && <NewsList title="טכנולוגיה" items={feed.tech} isNew={isNew} />}
+        {feed && <NewsList title="מהעולם בקטנה" items={feed.world} isNew={isNew} />}
+        {feed && feed.mode === "new" && feed.seenCount > 0 && (
+          <button type="button" className="show-seen" onClick={() => setShowSeen(true)}>
+            {feed.seenCount === 1 ? "הצג גם כתבה אחת שכבר ראית" : `הצג גם ${feed.seenCount} כתבות שכבר ראית`}
+          </button>
+        )}
       </main>
 
       <footer className="wrap foot">מתעדכן אוטומטית בבוקר, בצהריים ובערב</footer>

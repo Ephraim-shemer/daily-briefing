@@ -23,6 +23,7 @@ for (const key of ["tech_news", "world_news"]) {
   d[key].forEach((it, i) => {
     if (!it.title) errors.push(`${key}[${i}].title is required`);
     if (it.url && !/^https?:\/\//.test(it.url)) errors.push(`${key}[${i}].url must be http(s)`);
+    if (it.image != null && !/^https:\/\//.test(it.image)) errors.push(`${key}[${i}].image must be an https URL`);
     if (!isDate(it.added_at)) errors.push(`${key}[${i}].added_at must be an ISO timestamp`);
   });
 }
