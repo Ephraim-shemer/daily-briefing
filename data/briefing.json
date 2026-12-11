@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T23:37:00+02:00",
+  "last_updated": "2026-12-11T06:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-10",
@@ -96,6 +96,20 @@
   ],
   "tech_news": [
     {
+      "title": "מניות ה-AI צנחו: וול סטריט ירדה בכ-3% ביום אחד",
+      "summary": "המדדים המרכזיים בארה\"ב נפלו ביום חמישי בכ-3%, ו-Nvidia ירדה ב-5.5%, אחרי ש-Nscale השהתה את בניית מרכז הנתונים שנועד ל-Anthropic ו-Nvidia אמרה ששותפיה מתקשים להשיג מימון, קרקע וחשמל. העלאת הריבית של הפד והצפי להעלאות נוספות הוסיפו לחץ, כך שהשאלה כבר לא רק כמה ביקוש יש ל-AI אלא מי יממן את התשתית.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+      "source": "Reuters via Yahoo Finance",
+      "added_at": "2026-12-11T06:55:00+02:00"
+    },
+    {
+      "title": "דריו אמודיי, מנכ\"ל Anthropic, נבחר לאיש השנה של TIME",
+      "summary": "מגזין TIME בחר במייסד ומנכ\"ל Anthropic, יצרנית Claude, לאיש השנה 2026, כשלושה שבועות אחרי ההנפקה של החברה בנאסד\"ק. העורך הראשי כינה אותו \"המחבר של הרגע המסחרר הזה\", בחירה שמסמנת עד כמה ה-AI הפך לסיפור המרכזי של השנה.",
+      "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382",
+      "source": "ABC News",
+      "added_at": "2026-12-11T06:55:00+02:00"
+    },
+    {
       "title": "פרצה קריטית ב-IIS של מיקרוסופט מנוצלת בהיקף רחב",
       "summary": "תוקפים מנצלים את NemesIIS (CVE-2026-142748, חומרה 9.8), פרצת הזרקת קוד בשרת האינטרנט IIS שעליו נשענים Exchange, SharePoint ופורטלים לגישה מרחוק. לפי Huntress נפגעו כבר יותר מ-3,000 שרתים בכ-2,700 ארגונים; מיקרוסופט פרסמה תיקון ביום שלישי ו-CISA הוסיפה את הפרצה לרשימת הפרצות המנוצלות.",
       "url": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
@@ -114,13 +128,6 @@
       "summary": "ג'וש הולי הגיש הצעת חוק להקפאת בנייה ושדרוג של מרכזי נתונים ל-AI למשך שנה, למעט מתקנים שיתחייבו לשלם את כל עלויות החשמל והמים שלהם, לחשוף הטבות ולאפשר שיתוף ציבור. זו הפעם הראשונה שסנאטור רפובליקני תומך בהקפאה כזו, מה שמראה שההתנגדות למרכזי נתונים חוצה מפלגות.",
       "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
       "source": "TechCrunch",
-      "added_at": "2026-12-10T23:37:00+02:00"
-    },
-    {
-      "title": "Nscale עוצרת בניית קמפוס מחשוב שנועד ל-Anthropic",
-      "summary": "Nscale השהתה את בניית קמפוס Monarch במערב וירג'יניה, שאמור לספק כוח מחשוב ל-Anthropic, עד שתסדיר את מימון הפרויקט. זו תזכורת שגם עם ביקוש עצום, פרויקטי תשתית AI תלויים במימון שלא תמיד מגיע בזמן.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
-      "source": "Bloomberg",
       "added_at": "2026-12-10T23:37:00+02:00"
     },
     {
@@ -143,16 +150,16 @@
       "url": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404",
       "source": "Wall Street Journal",
       "added_at": "2026-12-10T23:37:00+02:00"
-    },
-    {
-      "title": "Anthropic משיקה עמוד Explore לשיתוף יצירות Claude בארגון",
-      "summary": "עמוד חדש ב-Claude מאפשר למצוא ולהתאים לעצמך artifacts, כמו מסמכים, דשבורדים ואפליקציות קטנות, שעמיתים בארגון כבר בנו. הפיצ'ר בבטא לתוכניות Team ו-Enterprise בווב ובדסקטופ, ועדיין לא זמין באיחוד האירופי ובבריטניה.",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "source": "TechCrunch",
-      "added_at": "2026-12-10T23:37:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "גדי איזנקוט הושבע לראש הממשלה במקום נתניהו",
+      "summary": "הכנסת אישרה את ממשלת המיעוט של איזנקוט ברוב של 58 מול 50, אחרי שיהדות התורה פרשה מגוש נתניהו ורע\"מ תמכה מבחוץ.",
+      "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
+      "source": "Axios",
+      "added_at": "2026-12-11T06:55:00+02:00"
+    },
     {
       "title": "הפד העלה שוב את הריבית וצופה עוד העלאות ב-2027",
       "summary": "הפדרל ריזרב העלה את הריבית ברבע נקודה לטווח של 4%-4.25%, פה אחד ולמרות התנגדות טראמפ, ורוב חברי הוועדה צופים לפחות שתי העלאות נוספות בשנה הבאה.",
@@ -165,13 +172,6 @@
       "summary": "סקר של נציבות הבטיחות ברשת מצא שיותר ילדים בני 10 עד 15 מדווחים על שימוש בשמונה מתוך עשר הפלטפורמות שנאסרו לבני פחות מ-16.",
       "url": "https://www.bloomberg.com/news/articles/2026-12-10/more-australian-kids-on-instagram-tiktok-after-social-media-ban",
       "source": "Bloomberg",
-      "added_at": "2026-12-10T23:37:00+02:00"
-    },
-    {
-      "title": "ניו יורק מגבילה את אמזון בהעסקת שליחים",
-      "summary": "ראש העיר זוהראן ממדאני ומועצת העיר הגיעו להסכם על חוק שיסדיר את האופן שבו אמזון מעסיקה שליחים.",
-      "url": "https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html",
-      "source": "New York Times",
       "added_at": "2026-12-10T23:37:00+02:00"
     }
   ],
