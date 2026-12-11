@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T06:55:00+02:00",
+  "last_updated": "2026-12-11T12:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-10",
@@ -96,6 +96,30 @@
   ],
   "tech_news": [
     {
+      "title": "DeepSeek מכוונת להנפקה בשנגחאי לפי שווי של 250 מיליארד דולר",
+      "summary": "לפי Reuters, חברת ה-AI הסינית DeepSeek שוקלת להגיש תשקיף עד תחילת פברואר ולהיכנס למסחר באמצע 2027, לפי שווי של כ-250 מיליארד דולר. זה כמעט פי שלושה מהשווי של כ-90 מיליארד דולר בסבב הגיוס שלה באוקטובר, סימן לכך שהתחרות על כסף ציבורי לחברות AI עוברת גם לסין.",
+      "url": "https://www.calcalistech.com/ctechnews/article/dl3kxtvs4",
+      "source": "Calcalist Tech (Reuters)",
+      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/01/27/rJKcx1SOyg/rJKcx1SOyg_1_20_801_451_0_large.jpg",
+      "added_at": "2026-12-11T12:55:00+02:00"
+    },
+    {
+      "title": "Cloudflare תפסיק להפעיל את 1.1.1.1 בבלגיה במקום לחסום אתרי פיראטיות",
+      "summary": "מ-2 בינואר 2027 שירות ה-DNS הציבורי 1.1.1.1 יחזיר שגיאות למשתמשים בבלגיה, אחרי שבית משפט בבריסל חייב חסימת אתרים דרכו בקנס של 100 אלף יורו ליום, לבקשת DAZN. Cloudflare ערערה ואומרת שחסימה ברמת ה-DNS אינה ישימה; זה תקדים לכך שצווי חסימה יכולים לנתק שירותי תשתית שלמים במדינה.",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "source": "Cloudflare Blog",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
+      "added_at": "2026-12-11T12:55:00+02:00"
+    },
+    {
+      "title": "Claude Duet יוצא מגרסת מחקר וזמין לכולם בלי רשימת המתנה",
+      "summary": "Anthropic הודיעה ש-Claude Duet, סוכן עבודה יזום שבודק אימייל, יומן וכלים מחוברים ולוקח משימות בלי שמבקשים ממנו, יצא מגרסת המחקר. הוא זמין עכשיו ביותר מ-150 מדינות למנויי Pro, Max, Ultra ו-Team, צעד נוסף ממודלים שעונים לשאלות לסוכנים שפועלים בעצמם.",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "source": "Anthropic",
+      "image": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
+      "added_at": "2026-12-11T12:55:00+02:00"
+    },
+    {
       "title": "מניות ה-AI צנחו: וול סטריט ירדה בכ-3% ביום אחד",
       "summary": "המדדים המרכזיים בארה\"ב נפלו ביום חמישי בכ-3%, ו-Nvidia ירדה ב-5.5%, אחרי ש-Nscale השהתה את בניית מרכז הנתונים שנועד ל-Anthropic ו-Nvidia אמרה ששותפיה מתקשים להשיג מימון, קרקע וחשמל. העלאת הריבית של הפד והצפי להעלאות נוספות הוסיפו לחץ, כך שהשאלה כבר לא רק כמה ביקוש יש ל-AI אלא מי יממן את התשתית.",
       "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
@@ -119,13 +143,6 @@
       "added_at": "2026-12-10T23:37:00+02:00"
     },
     {
-      "title": "ברודקום: הכנסות ה-AI כמעט פי 3.5 בתוך שנה",
-      "summary": "ההכנסות של ברודקום ברבעון הרביעי זינקו ב-97% ל-35.4 מיליארד דולר, והכנסות שבבי ה-AI עלו ב-245% ל-22.3 מיליארד. גם התחזית לרבעון הבא עקפה את הציפיות, סימן לכך שהביקוש לשבבי AI מותאמים לא מאט.",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "source": "CNBC",
-      "added_at": "2026-12-10T23:37:00+02:00"
-    },
-    {
       "title": "סנאטור רפובליקני מציע הקפאה של שנה על בניית מרכזי נתונים",
       "summary": "ג'וש הולי הגיש הצעת חוק להקפאת בנייה ושדרוג של מרכזי נתונים ל-AI למשך שנה, למעט מתקנים שיתחייבו לשלם את כל עלויות החשמל והמים שלהם, לחשוף הטבות ולאפשר שיתוף ציבור. זו הפעם הראשונה שסנאטור רפובליקני תומך בהקפאה כזו, מה שמראה שההתנגדות למרכזי נתונים חוצה מפלגות.",
       "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
@@ -140,23 +157,17 @@
       "source": "Google Blog",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566_948H1cN.width-1300.jpg",
       "added_at": "2026-12-10T23:37:00+02:00"
-    },
-    {
-      "title": "הרגולטור הבריטי חוקר את מטא על חסימת סוכני AI מתחרים בוואטסאפ",
-      "summary": "רשות התחרות הבריטית (CMA) פתחה בחקירה אם מטא ניצלה לרעה את מעמדה כשמנעה מסוכני AI של מתחרים לפעול בוואטסאפ. התוצאה עשויה לקבוע אם אפליקציות מסרים ענקיות יוכלו לשמור את עולם הסוכנים לעצמן.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
-      "source": "Bloomberg",
-      "added_at": "2026-12-10T23:37:00+02:00"
-    },
-    {
-      "title": "חברות סיניות מנסות לשכור שבבי Nvidia בתוך ארה\"ב",
-      "summary": "לפי וול סטריט ג'ורנל, חברות סיניות מחפשות גישה מרחוק לשבבי AI של Nvidia במרכזי נתונים בארה\"ב, אחרי שהוחמרו הכללים על גישה כזו דרך דרום-מזרח אסיה. זה מעלה שאלה אם פיקוח היצוא יצטרך לכסות גם השכרת כוח מחשוב בענן.",
-      "url": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404",
-      "source": "Wall Street Journal",
-      "added_at": "2026-12-10T23:37:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "לראשונה בדרום קוריאה: נשיא בית המשפט העליון הודח בפרלמנט",
+      "summary": "האספה הלאומית הצביעה ברוב של 169 להדחת נשיא העליון ג'ו הי-דה בשל הטיפול בתיקי משטר הצבאי של 2024, והמפלגה השמרנית החרימה את ההצבעה; בית המשפט החוקתי יכריע תוך 180 יום.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a74b7-1796895927.jpg?resize=1200%2C675",
+      "added_at": "2026-12-11T12:55:00+02:00"
+    },
     {
       "title": "גדי איזנקוט הושבע לראש הממשלה במקום נתניהו",
       "summary": "הכנסת אישרה את ממשלת המיעוט של איזנקוט ברוב של 58 מול 50, אחרי שיהדות התורה פרשה מגוש נתניהו ורע\"מ תמכה מבחוץ.",
@@ -171,13 +182,6 @@
       "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
       "source": "Axios",
       "image": "https://images.axios.com/ZGhtSTv5pQXiKiS5Esa09HQMtLI=/0x0:5273x2966/1366x768/2026/12/09/1796846037726.jpg",
-      "added_at": "2026-12-10T23:37:00+02:00"
-    },
-    {
-      "title": "אוסטרליה: יותר ילדים ברשתות החברתיות אחרי האיסור",
-      "summary": "סקר של נציבות הבטיחות ברשת מצא שיותר ילדים בני 10 עד 15 מדווחים על שימוש בשמונה מתוך עשר הפלטפורמות שנאסרו לבני פחות מ-16.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/more-australian-kids-on-instagram-tiktok-after-social-media-ban",
-      "source": "Bloomberg",
       "added_at": "2026-12-10T23:37:00+02:00"
     }
   ],
