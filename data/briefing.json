@@ -1,10 +1,6 @@
 {
-  "last_updated": "2026-12-11T12:55:00+02:00",
+  "last_updated": "2026-12-11T18:55:00+02:00",
   "usd_ils_history": [
-    {
-      "date": "2026-11-10",
-      "rate": 3.161
-    },
     {
       "date": "2026-11-11",
       "rate": 3.172
@@ -92,9 +88,37 @@
     {
       "date": "2026-12-10",
       "rate": 3.285
+    },
+    {
+      "date": "2026-12-11",
+      "rate": 3.326
     }
   ],
   "tech_news": [
+    {
+      "title": "ג'נסן הואנג שוב בקונגרס, והמחוקקים יצאו מודאגים עוד יותר",
+      "summary": "מנכ\"ל Nvidia העיד בישיבה חסויה של ועדת המודיעין של בית הנבחרים, הפעם השלישית בשבועיים, ומחוקקים משתי המפלגות יצאו ממנה בביקורת חריפה; ח\"כ פט פאלון אמר שהוא לא יודע אם מדובר \"בפעילות פלילית או ברשלנות מדהימה\". לפי WSJ, הפרשה משמשת עכשיו בסיס לחקירה רחבה יותר של אופן אכיפת מגבלות הייצוא על שבבים, וזה מאיים ישירות על העסקים של Nvidia.",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+      "added_at": "2026-12-11T18:55:00+02:00"
+    },
+    {
+      "title": "חוק STOP CSAM הוכנס לתקציב הביטחון האמריקאי, ומומחי הצפנה מזהירים",
+      "summary": "בית הנבחרים שילב את החוק של הולי ודורבין בחוק תקציב הביטחון (NDAA), והוא יאפשר לתבוע אפליקציות ואתרים על \"הקלה\" על פגיעה בילדים. קריפטוגרפים, EFF וארגון CCIA מזהירים שזה עלול לדחוף שירותי ענן לסרוק קבצים מוצפנים או לוותר על הצפנה; ההצבעה נתקעה השבוע בגלל מחלוקת אחרת, וההנהגה תנסה שוב לפני חג המולד.",
+      "url": "https://startupfortune.com/house-slips-the-stop-csam-act-into-the-ndaa-putting-encrypted-cloud-storage-at-risk/",
+      "source": "Startup Fortune",
+      "image": "https://startupfortune.com/wp-content/uploads/2026/12/josh-hawley-stop-csam-act-matthew-green.jpg",
+      "added_at": "2026-12-11T18:55:00+02:00"
+    },
+    {
+      "title": "דיווח: גורם זר פרץ לשתי רשתות של פיקוד הסייבר האמריקאי",
+      "summary": "לפי NBC News, תוקף מטעם מדינה זרה חדר לשתי רשתות פנימיות של US Cyber Command, הגוף שאחראי על הגנת הפנטגון. במקביל משרד ההגנה ניתק ובודד את כל פעילות פיתוח התוכנה שלו אחרי שספק דיווח על שינוי זדוני בקוד המקור שלו, ו-Reuters דיווחה שבפלטפורמת התוכנה של חיל האוויר נמצא קוד של חברות סיניות.",
+      "url": "https://www.digitaltrends.com/computing/the-us-militarys-cyber-defenders-just-got-hacked-its-software-work-is-offline-too/",
+      "source": "Digital Trends (NBC News)",
+      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/cyber-command-member-at-work-in-the-joint-operations-center-at-fort-meade.jpg?resize=1200%2C630&ssl=1",
+      "added_at": "2026-12-11T18:55:00+02:00"
+    },
     {
       "title": "DeepSeek מכוונת להנפקה בשנגחאי לפי שווי של 250 מיליארד דולר",
       "summary": "לפי Reuters, חברת ה-AI הסינית DeepSeek שוקלת להגיש תשקיף עד תחילת פברואר ולהיכנס למסחר באמצע 2027, לפי שווי של כ-250 מיליארד דולר. זה כמעט פי שלושה מהשווי של כ-90 מיליארד דולר בסבב הגיוס שלה באוקטובר, סימן לכך שהתחרות על כסף ציבורי לחברות AI עוברת גם לסין.",
@@ -133,33 +157,25 @@
       "source": "ABC News",
       "image": "https://i.abcnewsfe.com/a/0d9536bd-a6f9-4d71-b4c9-7ceafceb5d3b/time-cover-ht-jef-261210_1796915517562_hpMain_16x9.jpg?w=1600",
       "added_at": "2026-12-11T06:55:00+02:00"
-    },
-    {
-      "title": "פרצה קריטית ב-IIS של מיקרוסופט מנוצלת בהיקף רחב",
-      "summary": "תוקפים מנצלים את NemesIIS (CVE-2026-142748, חומרה 9.8), פרצת הזרקת קוד בשרת האינטרנט IIS שעליו נשענים Exchange, SharePoint ופורטלים לגישה מרחוק. לפי Huntress נפגעו כבר יותר מ-3,000 שרתים בכ-2,700 ארגונים; מיקרוסופט פרסמה תיקון ביום שלישי ו-CISA הוסיפה את הפרצה לרשימת הפרצות המנוצלות.",
-      "url": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
-      "source": "Cybersecurity Dive",
-      "image": "https://imgproxy.divecdn.com/TdkWLzuvSB73h9Jv5F_OjkCQ5UlMG_5OYasDVUHZY_A/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDIxMDMwODAzLmpwZw==.webp",
-      "added_at": "2026-12-10T23:37:00+02:00"
-    },
-    {
-      "title": "סנאטור רפובליקני מציע הקפאה של שנה על בניית מרכזי נתונים",
-      "summary": "ג'וש הולי הגיש הצעת חוק להקפאת בנייה ושדרוג של מרכזי נתונים ל-AI למשך שנה, למעט מתקנים שיתחייבו לשלם את כל עלויות החשמל והמים שלהם, לחשוף הטבות ולאפשר שיתוף ציבור. זו הפעם הראשונה שסנאטור רפובליקני תומך בהקפאה כזו, מה שמראה שההתנגדות למרכזי נתונים חוצה מפלגות.",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800",
-      "added_at": "2026-12-10T23:37:00+02:00"
-    },
-    {
-      "title": "גוגל מוכרת מחשב קוונטי ראשון להתקנה אצל לקוח: MIT",
-      "summary": "Google Quantum AI חתמה על העסקה המסחרית הראשונה שלה למחשב קוונטי שיותקן ויופעל באתר הלקוח, במעבדה חדשה של MIT בקיימברידג'. ההתקנה תתחיל ב-2027 על המעבד העל-מוליך החדש של גוגל, צעד מאב-טיפוס ניסיוני לכלי מחקר מסחרי.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
-      "source": "Google Blog",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566_948H1cN.width-1300.jpg",
-      "added_at": "2026-12-10T23:37:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "דיווח: ארה\"ב הציעה למנהיגי קובה גלות בטורקיה",
+      "summary": "לפי ה-New York Times, ממשל טראמפ הציע לנשיא דיאס-קאנל, לראול קסטרו ולארבעה נוספים לעבור לטורקיה או להסתכן בגורל דומה לזה של מדורו, אך רק בכיר קובני אחד הסכים עד כה.",
+      "url": "https://en.apa.az/america/nyt-us-offers-cuban-leaders-exile-in-turkiye-or-risk-of-military-operation-541655",
+      "source": "APA (NYT)",
+      "image": "https://en.apa.az/storage/news/2026/december/11/big/6b1bdb2dbe0b86b1bdb2dbe0b917969876936b1bdb2dbe0b56b1bdb2dbe0b7.jfif",
+      "added_at": "2026-12-11T18:55:00+02:00"
+    },
+    {
+      "title": "ארבעה הרוגים בפיצוץ מכונית במרכז קייב",
+      "summary": "הפיצוץ אירע בזמן מתקפה אווירית רוסית ברובע של שגרירויות ומסעדות, אבל החוקרים עדיין לא קבעו שיש קשר בין השניים.",
+      "url": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/03/05/94/1200x675_cmsv2_74956446-c556-5270-84e4-f812f16c4f6f-10030594.jpg",
+      "added_at": "2026-12-11T18:55:00+02:00"
+    },
     {
       "title": "לראשונה בדרום קוריאה: נשיא בית המשפט העליון הודח בפרלמנט",
       "summary": "האספה הלאומית הצביעה ברוב של 169 להדחת נשיא העליון ג'ו הי-דה בשל הטיפול בתיקי משטר הצבאי של 2024, והמפלגה השמרנית החרימה את ההצבעה; בית המשפט החוקתי יכריע תוך 180 יום.",
@@ -167,25 +183,14 @@
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a74b7-1796895927.jpg?resize=1200%2C675",
       "added_at": "2026-12-11T12:55:00+02:00"
-    },
-    {
-      "title": "גדי איזנקוט הושבע לראש הממשלה במקום נתניהו",
-      "summary": "הכנסת אישרה את ממשלת המיעוט של איזנקוט ברוב של 58 מול 50, אחרי שיהדות התורה פרשה מגוש נתניהו ורע\"מ תמכה מבחוץ.",
-      "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in",
-      "source": "Axios",
-      "image": "https://images.axios.com/WDTKgFpEsrhJZknJgGKRvg6Xo5I=/0x0:3298x1855/1366x768/2026/12/10/1796921083576.jpeg",
-      "added_at": "2026-12-11T06:55:00+02:00"
-    },
-    {
-      "title": "הפד העלה שוב את הריבית וצופה עוד העלאות ב-2027",
-      "summary": "הפדרל ריזרב העלה את הריבית ברבע נקודה לטווח של 4%-4.25%, פה אחד ולמרות התנגדות טראמפ, ורוב חברי הוועדה צופים לפחות שתי העלאות נוספות בשנה הבאה.",
-      "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
-      "source": "Axios",
-      "image": "https://images.axios.com/ZGhtSTv5pQXiKiS5Esa09HQMtLI=/0x0:5273x2966/1366x768/2026/12/09/1796846037726.jpg",
-      "added_at": "2026-12-10T23:37:00+02:00"
     }
   ],
   "ai_notes": [
+    {
+      "text": "הדולר קפץ היום ב-1.25% לשער יציג של 3.326, והסיבה כנראה בוול סטריט ולא בישראל: אחרי הצניחה של מניות ה-AI, המוסדיים קונים דולרים כדי להחזיר את החשיפה המטבעית שלהם ליעד. לפי Bizportal, בשנה האחרונה הדולר התחזק מול השקל בכל אחת מחמש הנפילות הגדולות (2% ומעלה) של S&P 500, כך שאם אתם מתכננים המרה, שווה לעקוב אחרי וול סטריט ולא רק אחרי החדשות המקומיות.",
+      "reason": "קפיצה של יותר מ-1% בדולר",
+      "added_at": "2026-12-11T18:55:00+02:00"
+    },
     {
       "text": "שימו לב לדפוס: באותו יום סנאטור רפובליקני הציע להקפיא בניית מרכזי נתונים, ו-Nscale עצרה בנייה של קמפוס מחשוב שנועד לשרת את Anthropic בגלל קשיי מימון. ההתנגדות למרכזי נתונים כבר לא רק סביבתית או מקומית, והיא עלולה להפוך לצוואר הבקבוק האמיתי של מרוץ ה-AI, יותר מהשבבים.",
       "reason": "קשר בין שתי ידיעות",
