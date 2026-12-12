@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T12:54:00+02:00",
+  "last_updated": "2026-12-12T18:53:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -96,6 +96,22 @@
   ],
   "tech_news": [
     {
+      "title": "GitHub: ההאקרים פרצו ל-4,300 מאגרי קוד פנימיים, יותר ממה שדווח",
+      "summary": "בעדכון לחקירת הפריצה ממאי, GitHub אומרת שהתוקפים הגיעו לכ-4,300 מאגרים פנימיים, 500 יותר מההערכה הראשונה, בעזרת טוקן OAuth שנגנב ממחשב של עובד דרך גרסה זדונית של התוסף Nx Console ל-VS Code. לדברי החברה, נתוני לקוחות לא נפגעו, אבל המקרה ממחיש שוב כמה מסוכנות מתקפות שרשרת אספקה דרך חבילות npm ותוספים לעורכי קוד.",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "source": "BleepingComputer",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
+      "added_at": "2026-12-12T18:53:00+02:00"
+    },
+    {
+      "title": "OpenAI פתחה חברה-בת ראשונה בסין, בשביל מכשיר ה-AI שלה",
+      "summary": "OpenAI רשמה באזור הסחר החופשי של שנגחאי את Aolian Supply Chain Management, החברה-הבת הראשונה שלה בסין היבשתית, כדי לנהל את שרשרת האספקה של מכשיר ה-AI הצרכני שהיא מפתחת. לפי הדיווחים Luxshare תרכיב את המכשיר ו-Goertek, ספקית של Apple, תספק רכיבים, וכל זה בזמן ש-ChatGPT עדיין לא זמין רשמית בסין.",
+      "url": "https://www.techinasia.com/news/openai-sets-china-unit-support-ai-device-supply-chain",
+      "source": "Tech in Asia",
+      "image": "https://cdn.techinasia.com/cloudinary/transformations/wp-content/uploads/2026/10/1793062969_18d4c2af837e478b09aa776e11964437_v1793062969_xlarge.jpg",
+      "added_at": "2026-12-12T18:53:00+02:00"
+    },
+    {
       "title": "OpenAI השיקה את GPT-6.3 Astra, שמסווג כ\"קריטי\" ביכולות סייבר",
       "summary": "הדגם החדש מתגלגל ל-ChatGPT ול-Codex ולמשתמשי ה-API באותו מחיר כמו הקודם, מעבד אודיו ווידאו ישירות ומקבל מצב \"Persistent\" שמאפשר לו לעבוד על משימה אחת שעות ואף יותר מיום. לפי OpenAI הוא נמצא ברמת \"Critical\" בסייבר וברמת \"High\" בשיפור-עצמי של AI, וב-Artificial Analysis דורג שני, נקודה אחת אחרי Claude Fable 5.2 ובעלות נמוכה בערך פי 4 למשימה.",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
@@ -135,22 +151,6 @@
       "added_at": "2026-12-12T06:55:00+02:00"
     },
     {
-      "title": "ג'נסן הואנג שוב בקונגרס, והמחוקקים יצאו מודאגים עוד יותר",
-      "summary": "מנכ\"ל Nvidia העיד בישיבה חסויה של ועדת המודיעין של בית הנבחרים, הפעם השלישית בשבועיים, ומחוקקים משתי המפלגות יצאו ממנה בביקורת חריפה; ח\"כ פט פאלון אמר שהוא לא יודע אם מדובר \"בפעילות פלילית או ברשלנות מדהימה\". לפי WSJ, הפרשה משמשת עכשיו בסיס לחקירה רחבה יותר של אופן אכיפת מגבלות הייצוא על שבבים, וזה מאיים ישירות על העסקים של Nvidia.",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
-      "added_at": "2026-12-11T18:55:00+02:00"
-    },
-    {
-      "title": "חוק STOP CSAM הוכנס לתקציב הביטחון האמריקאי, ומומחי הצפנה מזהירים",
-      "summary": "בית הנבחרים שילב את החוק של הולי ודורבין בחוק תקציב הביטחון (NDAA), והוא יאפשר לתבוע אפליקציות ואתרים על \"הקלה\" על פגיעה בילדים. קריפטוגרפים, EFF וארגון CCIA מזהירים שזה עלול לדחוף שירותי ענן לסרוק קבצים מוצפנים או לוותר על הצפנה; ההצבעה נתקעה השבוע בגלל מחלוקת אחרת, וההנהגה תנסה שוב לפני חג המולד.",
-      "url": "https://startupfortune.com/house-slips-the-stop-csam-act-into-the-ndaa-putting-encrypted-cloud-storage-at-risk/",
-      "source": "Startup Fortune",
-      "image": "https://startupfortune.com/wp-content/uploads/2026/12/josh-hawley-stop-csam-act-matthew-green.jpg",
-      "added_at": "2026-12-11T18:55:00+02:00"
-    },
-    {
       "title": "דיווח: גורם זר פרץ לשתי רשתות של פיקוד הסייבר האמריקאי",
       "summary": "לפי NBC News, תוקף מטעם מדינה זרה חדר לשתי רשתות פנימיות של US Cyber Command, הגוף שאחראי על הגנת הפנטגון. במקביל משרד ההגנה ניתק ובודד את כל פעילות פיתוח התוכנה שלו אחרי שספק דיווח על שינוי זדוני בקוד המקור שלו, ו-Reuters דיווחה שבפלטפורמת התוכנה של חיל האוויר נמצא קוד של חברות סיניות.",
       "url": "https://www.digitaltrends.com/computing/the-us-militarys-cyber-defenders-just-got-hacked-its-software-work-is-offline-too/",
@@ -160,6 +160,14 @@
     }
   ],
   "world_news": [
+    {
+      "title": "פיצוץ ענק במפעל חומרי נפץ בסרביה, עיירה שלמה פונתה",
+      "summary": "שרשרת פיצוצים במפעל Prva Iskra בעיירה בריץ', כ-30 ק\"מ מבלגרד, הרגה לפחות 11 בני אדם ופצעה יותר מ-1,600 לפי הדיווחים העדכניים, וכל תושבי העיירה פונו מחשש לפיצוצים נוספים.",
+      "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070",
+      "source": "ABC News",
+      "image": "https://live-production.wcms.abc-cdn.net.au/0b494b13b0438477fd46d556705d2aab?impolicy=wcms_watermark_news&cropH=1950&cropW=3467&xPos=347&yPos=0&width=862&height=485&imformat=generic",
+      "added_at": "2026-12-12T18:53:00+02:00"
+    },
     {
       "title": "מודי בקנדה: ביקור ראשון מאז 2015 וניסיון לסגור הסכם סחר",
       "summary": "אחרי שנים של משבר סביב רצח הפעיל הסיקי נִיג'אר, מודי נפגש היום באוטווה עם קרני, והשניים מקווים להכריז על סיום המשא ומתן להסכם שותפות כלכלית מקיף.",
@@ -175,14 +183,6 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/02/97/78/1200x675_cmsv2_932ec893-5bba-55b3-a622-23cba059caae-10029778.jpg",
       "added_at": "2026-12-12T06:55:00+02:00"
-    },
-    {
-      "title": "דיווח: ארה\"ב הציעה למנהיגי קובה גלות בטורקיה",
-      "summary": "לפי ה-New York Times, ממשל טראמפ הציע לנשיא דיאס-קאנל, לראול קסטרו ולארבעה נוספים לעבור לטורקיה או להסתכן בגורל דומה לזה של מדורו, אך רק בכיר קובני אחד הסכים עד כה.",
-      "url": "https://en.apa.az/america/nyt-us-offers-cuban-leaders-exile-in-turkiye-or-risk-of-military-operation-541655",
-      "source": "APA (NYT)",
-      "image": "https://en.apa.az/storage/news/2026/december/11/big/6b1bdb2dbe0b86b1bdb2dbe0b917969876936b1bdb2dbe0b56b1bdb2dbe0b7.jfif",
-      "added_at": "2026-12-11T18:55:00+02:00"
     }
   ],
   "ai_notes": [
