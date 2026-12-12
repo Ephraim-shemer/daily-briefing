@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T18:55:00+02:00",
+  "last_updated": "2026-12-12T06:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -96,6 +96,29 @@
   ],
   "tech_news": [
     {
+      "title": "Microsoft הוציאה עדכון חירום לפרצה ב-IIS שכבר מנוצלת בתקיפות",
+      "summary": "יומיים אחרי Patch Tuesday פרסמה Microsoft תיקון חירום לחולשה CVE-2026-105519 בשרת IIS, שמאפשרת לתוקף לא מזוהה לעקוף הגבלות גישה ובמקרים מסוימים להריץ קוד מרחוק, והיא כבר מנוצלת בפועל. החולשה התגלתה בזמן החקירה של מתקפות NemesIIS, ומי שמנהל שרתי IIS שפתוחים לאינטרנט צריך להתקין את העדכון ולהפעיל מחדש, ולבדוק אם מפתחות ASP.NET נגנבו.",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "added_at": "2026-12-12T06:55:00+02:00"
+    },
+    {
+      "title": "Meta חוסמת את עוזר ה-AI המתחרה Instinct ב-WhatsApp",
+      "summary": "החל מ-14 בדצמבר Meta תגביל עוזרי AI אישיים של חברות אחרות ב-WhatsApp, ו-Instinct יפסיק לפעול בארה\"ב ובהודו, ממש כשהעוזר של Meta עצמה, Muse, מתפשט לעוד מדינות. באירופה, ברזיל וטורקיה Instinct נשאר, והנציבות האירופית כבר חוקרת את Meta בחשד להגבלת תחרות בדיוק על הנקודה הזו.",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/meta-blocks-ai-assistant-instinct-from-whatsapp-ahead-of-muse-s-launch-126121101028_1.html",
+      "source": "Business Standard",
+      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/07/thumb/fitandfill/1200X628/1796664635-0269.jpg",
+      "added_at": "2026-12-12T06:55:00+02:00"
+    },
+    {
+      "title": "מתקפות סייבר מבוססות AI פגעו באתרי דמי האבטלה של 17 מדינות בארה\"ב",
+      "summary": "לפחות 17 מדינות בארה\"ב ספגו מתקפות על אתרי דמי האבטלה שלהן, ושבע מהן, בהן טקסס, ניו ג'רזי ומרילנד, הורידו את המערכות מהאוויר. המתקפות מתוארות כמונעות בבינה מלאכותית, וזה אחד המקרים הראשונים שבהם תקיפה כזו פוגעת ישירות ביכולת של אנשים לקבל קצבאות.",
+      "url": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/",
+      "source": "Stateline",
+      "image": "https://stateline.org/wp-content/uploads/2026/12/IMG_9368-2048x1536.jpg",
+      "added_at": "2026-12-12T06:55:00+02:00"
+    },
+    {
       "title": "ג'נסן הואנג שוב בקונגרס, והמחוקקים יצאו מודאגים עוד יותר",
       "summary": "מנכ\"ל Nvidia העיד בישיבה חסויה של ועדת המודיעין של בית הנבחרים, הפעם השלישית בשבועיים, ומחוקקים משתי המפלגות יצאו ממנה בביקורת חריפה; ח\"כ פט פאלון אמר שהוא לא יודע אם מדובר \"בפעילות פלילית או ברשלנות מדהימה\". לפי WSJ, הפרשה משמשת עכשיו בסיס לחקירה רחבה יותר של אופן אכיפת מגבלות הייצוא על שבבים, וזה מאיים ישירות על העסקים של Nvidia.",
       "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
@@ -134,32 +157,17 @@
       "source": "Cloudflare Blog",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
       "added_at": "2026-12-11T12:55:00+02:00"
-    },
-    {
-      "title": "Claude Duet יוצא מגרסת מחקר וזמין לכולם בלי רשימת המתנה",
-      "summary": "Anthropic הודיעה ש-Claude Duet, סוכן עבודה יזום שבודק אימייל, יומן וכלים מחוברים ולוקח משימות בלי שמבקשים ממנו, יצא מגרסת המחקר. הוא זמין עכשיו ביותר מ-150 מדינות למנויי Pro, Max, Ultra ו-Team, צעד נוסף ממודלים שעונים לשאלות לסוכנים שפועלים בעצמם.",
-      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-      "source": "Anthropic",
-      "image": "https://claude.com/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og",
-      "added_at": "2026-12-11T12:55:00+02:00"
-    },
-    {
-      "title": "מניות ה-AI צנחו: וול סטריט ירדה בכ-3% ביום אחד",
-      "summary": "המדדים המרכזיים בארה\"ב נפלו ביום חמישי בכ-3%, ו-Nvidia ירדה ב-5.5%, אחרי ש-Nscale השהתה את בניית מרכז הנתונים שנועד ל-Anthropic ו-Nvidia אמרה ששותפיה מתקשים להשיג מימון, קרקע וחשמל. העלאת הריבית של הפד והצפי להעלאות נוספות הוסיפו לחץ, כך שהשאלה כבר לא רק כמה ביקוש יש ל-AI אלא מי יממן את התשתית.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
-      "source": "Reuters via Yahoo Finance",
-      "added_at": "2026-12-11T06:55:00+02:00"
-    },
-    {
-      "title": "דריו אמודיי, מנכ\"ל Anthropic, נבחר לאיש השנה של TIME",
-      "summary": "מגזין TIME בחר במייסד ומנכ\"ל Anthropic, יצרנית Claude, לאיש השנה 2026, כשלושה שבועות אחרי ההנפקה של החברה בנאסד\"ק. העורך הראשי כינה אותו \"המחבר של הרגע המסחרר הזה\", בחירה שמסמנת עד כמה ה-AI הפך לסיפור המרכזי של השנה.",
-      "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382",
-      "source": "ABC News",
-      "image": "https://i.abcnewsfe.com/a/0d9536bd-a6f9-4d71-b4c9-7ceafceb5d3b/time-cover-ht-jef-261210_1796915517562_hpMain_16x9.jpg?w=1600",
-      "added_at": "2026-12-11T06:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "האו\"ם: שני מעברים חדשים בין שני חלקי קפריסין",
+      "summary": "רגע לפני סיום כהונתו השיג גוטרש הסכמה על פתיחת מעברים במיה מיליה ובאזור אתיינו-פירוי ליד ניקוסיה, אבל שיחות האיחוד עצמן עדיין תקועות.",
+      "url": "https://www.euronews.com/2026/12/11/guterres-secures-deal-on-two-new-cyprus-crossing-points-before-leaving-the-un",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/02/97/78/1200x675_cmsv2_932ec893-5bba-55b3-a622-23cba059caae-10029778.jpg",
+      "added_at": "2026-12-12T06:55:00+02:00"
+    },
     {
       "title": "דיווח: ארה\"ב הציעה למנהיגי קובה גלות בטורקיה",
       "summary": "לפי ה-New York Times, ממשל טראמפ הציע לנשיא דיאס-קאנל, לראול קסטרו ולארבעה נוספים לעבור לטורקיה או להסתכן בגורל דומה לזה של מדורו, אך רק בכיר קובני אחד הסכים עד כה.",
@@ -175,14 +183,6 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/03/05/94/1200x675_cmsv2_74956446-c556-5270-84e4-f812f16c4f6f-10030594.jpg",
       "added_at": "2026-12-11T18:55:00+02:00"
-    },
-    {
-      "title": "לראשונה בדרום קוריאה: נשיא בית המשפט העליון הודח בפרלמנט",
-      "summary": "האספה הלאומית הצביעה ברוב של 169 להדחת נשיא העליון ג'ו הי-דה בשל הטיפול בתיקי משטר הצבאי של 2024, והמפלגה השמרנית החרימה את ההצבעה; בית המשפט החוקתי יכריע תוך 180 יום.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a74b7-1796895927.jpg?resize=1200%2C675",
-      "added_at": "2026-12-11T12:55:00+02:00"
     }
   ],
   "ai_notes": [
