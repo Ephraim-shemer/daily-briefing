@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T06:55:00+02:00",
+  "last_updated": "2026-12-12T12:54:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -96,6 +96,22 @@
   ],
   "tech_news": [
     {
+      "title": "OpenAI השיקה את GPT-6.3 Astra, שמסווג כ\"קריטי\" ביכולות סייבר",
+      "summary": "הדגם החדש מתגלגל ל-ChatGPT ול-Codex ולמשתמשי ה-API באותו מחיר כמו הקודם, מעבד אודיו ווידאו ישירות ומקבל מצב \"Persistent\" שמאפשר לו לעבוד על משימה אחת שעות ואף יותר מיום. לפי OpenAI הוא נמצא ברמת \"Critical\" בסייבר וברמת \"High\" בשיפור-עצמי של AI, וב-Artificial Analysis דורג שני, נקודה אחת אחרי Claude Fable 5.2 ובעלות נמוכה בערך פי 4 למשימה.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI",
+      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+      "added_at": "2026-12-12T12:54:00+02:00"
+    },
+    {
+      "title": "מייסד-שותף של Anthropic יחלק את מניותיו לכ-20 מיליון ילדים בארה\"ב",
+      "summary": "טום בראון ואשתו מתכננים להעביר את מניות Anthropic האישיות שלהם, מניה לכל ילד שנולד בין 2022 ל-2026, דרך \"Trump Accounts\", אחרי ההנפקה של החברה ובעקבות התחייבות דומה של אילון מאסק. לפי Axios, המהלך מסמן גם התחממות ביחסים בין Anthropic לממשל טראמפ.",
+      "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
+      "source": "Axios",
+      "image": "https://images.axios.com/EaXuMS3Wr9tAu48i_eDhcOKlae0=/0x0:1920x1080/1366x768/2026/10/26/1793038045621.jpeg",
+      "added_at": "2026-12-12T12:54:00+02:00"
+    },
+    {
       "title": "Microsoft הוציאה עדכון חירום לפרצה ב-IIS שכבר מנוצלת בתקיפות",
       "summary": "יומיים אחרי Patch Tuesday פרסמה Microsoft תיקון חירום לחולשה CVE-2026-105519 בשרת IIS, שמאפשרת לתוקף לא מזוהה לעקוף הגבלות גישה ובמקרים מסוימים להריץ קוד מרחוק, והיא כבר מנוצלת בפועל. החולשה התגלתה בזמן החקירה של מתקפות NemesIIS, ומי שמנהל שרתי IIS שפתוחים לאינטרנט צריך להתקין את העדכון ולהפעיל מחדש, ולבדוק אם מפתחות ASP.NET נגנבו.",
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
@@ -141,25 +157,17 @@
       "source": "Digital Trends (NBC News)",
       "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/cyber-command-member-at-work-in-the-joint-operations-center-at-fort-meade.jpg?resize=1200%2C630&ssl=1",
       "added_at": "2026-12-11T18:55:00+02:00"
-    },
-    {
-      "title": "DeepSeek מכוונת להנפקה בשנגחאי לפי שווי של 250 מיליארד דולר",
-      "summary": "לפי Reuters, חברת ה-AI הסינית DeepSeek שוקלת להגיש תשקיף עד תחילת פברואר ולהיכנס למסחר באמצע 2027, לפי שווי של כ-250 מיליארד דולר. זה כמעט פי שלושה מהשווי של כ-90 מיליארד דולר בסבב הגיוס שלה באוקטובר, סימן לכך שהתחרות על כסף ציבורי לחברות AI עוברת גם לסין.",
-      "url": "https://www.calcalistech.com/ctechnews/article/dl3kxtvs4",
-      "source": "Calcalist Tech (Reuters)",
-      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/01/27/rJKcx1SOyg/rJKcx1SOyg_1_20_801_451_0_large.jpg",
-      "added_at": "2026-12-11T12:55:00+02:00"
-    },
-    {
-      "title": "Cloudflare תפסיק להפעיל את 1.1.1.1 בבלגיה במקום לחסום אתרי פיראטיות",
-      "summary": "מ-2 בינואר 2027 שירות ה-DNS הציבורי 1.1.1.1 יחזיר שגיאות למשתמשים בבלגיה, אחרי שבית משפט בבריסל חייב חסימת אתרים דרכו בקנס של 100 אלף יורו ליום, לבקשת DAZN. Cloudflare ערערה ואומרת שחסימה ברמת ה-DNS אינה ישימה; זה תקדים לכך שצווי חסימה יכולים לנתק שירותי תשתית שלמים במדינה.",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "source": "Cloudflare Blog",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
-      "added_at": "2026-12-11T12:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "מודי בקנדה: ביקור ראשון מאז 2015 וניסיון לסגור הסכם סחר",
+      "summary": "אחרי שנים של משבר סביב רצח הפעיל הסיקי נִיג'אר, מודי נפגש היום באוטווה עם קרני, והשניים מקווים להכריז על סיום המשא ומתן להסכם שותפות כלכלית מקיף.",
+      "url": "https://lowyinstitute.org/the-interpreter/modi-in-canada-trade-warms-trust-lags",
+      "source": "Lowy Institute",
+      "image": "https://cdn.sanity.io/images/5dcouzig/production/cc9901b34b946537c53a3ef88bf15893abfcc0cc-6780x4090.jpg?rect=0,265,6780,3560&w=1200&h=630&fm=webp&q=85&fit=crop",
+      "added_at": "2026-12-12T12:54:00+02:00"
+    },
     {
       "title": "האו\"ם: שני מעברים חדשים בין שני חלקי קפריסין",
       "summary": "רגע לפני סיום כהונתו השיג גוטרש הסכמה על פתיחת מעברים במיה מיליה ובאזור אתיינו-פירוי ליד ניקוסיה, אבל שיחות האיחוד עצמן עדיין תקועות.",
@@ -174,14 +182,6 @@
       "url": "https://en.apa.az/america/nyt-us-offers-cuban-leaders-exile-in-turkiye-or-risk-of-military-operation-541655",
       "source": "APA (NYT)",
       "image": "https://en.apa.az/storage/news/2026/december/11/big/6b1bdb2dbe0b86b1bdb2dbe0b917969876936b1bdb2dbe0b56b1bdb2dbe0b7.jfif",
-      "added_at": "2026-12-11T18:55:00+02:00"
-    },
-    {
-      "title": "ארבעה הרוגים בפיצוץ מכונית במרכז קייב",
-      "summary": "הפיצוץ אירע בזמן מתקפה אווירית רוסית ברובע של שגרירויות ומסעדות, אבל החוקרים עדיין לא קבעו שיש קשר בין השניים.",
-      "url": "https://www.euronews.com/video/2026/12/11/ukraine-four-killed-in-car-explosion-in-central-kyiv",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/03/05/94/1200x675_cmsv2_74956446-c556-5270-84e4-f812f16c4f6f-10030594.jpg",
       "added_at": "2026-12-11T18:55:00+02:00"
     }
   ],
