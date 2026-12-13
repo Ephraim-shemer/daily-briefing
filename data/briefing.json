@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T12:58:00+02:00",
+  "last_updated": "2026-12-13T18:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -96,6 +96,14 @@
   ],
   "tech_news": [
     {
+      "title": "NemesIIS: חולשה קריטית ב-ASP.NET מנוצלת בהמוניה, ותוקפים מחפשים מפתחות עם סוכן AI",
+      "summary": "לפי Microsoft, תוקפים מנצלים את CVE-2026-142748 ב-ASP.NET הקלאסי על .NET Framework (כולל Exchange ו-SharePoint) כדי להריץ קוד בבקשה אחת, ואז משתמשים בפריימוורק ARTEX מבוסס AI כדי לסרוק את השרתים אחרי machine keys, סיסמאות למסדי נתונים וסודות אחרים. מי שמנהל שרתי IIS צריך להתקין גם את עדכון .NET מיום שלישי וגם את עדכון החירום של Windows מיום חמישי (CVE-2026-105519), לאתחל את השרת, ואם יש חשד לפריצה להחליף את ה-machine keys, כי עדכון לבדו לא מבטל גישה שהושגה עם מפתחות גנובים.",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
+      "added_at": "2026-12-13T18:55:00+02:00"
+    },
+    {
       "title": "משחקי Tetris ו-NetHack הצליחו לבלבל סוכני AI שתוקפים ענן AWS",
       "summary": "חברת Tracebit שתלה בסביבת AWS פגיעה \"מלכודות משחק\" כמו Tetris, Pong ו-NetHack, עם מפתח גישה מזויף כפרס, ובדקה סוכני AI שהוגדרו לבצע מבדק חדירה. חלק מהסוכנים שקעו במשחקים ושכחו את המשימה: המלכודות הורידו ב-21% את מספר היעדים שהושגו, וזמן הביצוע עלה מ-27.6 ל-74.2 דקות. לדברי החוקרים, מלכודות כאלה יכולות גם להאט תקיפות אוטומטיות וגם להתריע למגינים שמישהו בפנים.",
       "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
@@ -150,17 +158,17 @@
       "source": "Tech in Asia",
       "image": "https://cdn.techinasia.com/cloudinary/transformations/wp-content/uploads/2026/10/1793062969_18d4c2af837e478b09aa776e11964437_v1793062969_xlarge.jpg",
       "added_at": "2026-12-12T18:53:00+02:00"
-    },
-    {
-      "title": "OpenAI השיקה את GPT-6.3 Astra, שמסווג כ\"קריטי\" ביכולות סייבר",
-      "summary": "הדגם החדש מתגלגל ל-ChatGPT ול-Codex ולמשתמשי ה-API באותו מחיר כמו הקודם, מעבד אודיו ווידאו ישירות ומקבל מצב \"Persistent\" שמאפשר לו לעבוד על משימה אחת שעות ואף יותר מיום. לפי OpenAI הוא נמצא ברמת \"Critical\" בסייבר וברמת \"High\" בשיפור-עצמי של AI, וב-Artificial Analysis דורג שני, נקודה אחת אחרי Claude Fable 5.2 ובעלות נמוכה בערך פי 4 למשימה.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source": "OpenAI",
-      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
-      "added_at": "2026-12-12T12:54:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "סרביה: לפחות 13 הרוגים ויותר מ-1,700 פצועים בפיצוצים במפעל חומרי נפץ",
+      "summary": "סדרת פיצוצים במפעל Prva Iskra בעיירה באריץ' ליד בלגרד הובילה לפינוי כל 6,000 התושבים, והרשויות בודקות את כל האפשרויות, כולל חבלה.",
+      "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+      "source": "CBS News",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/12/c2e8910e-c05d-4954-bcc5-a8e66342906c/thumbnail/1200x630/bbd4d05df47d372f85e7ec2887e69763/ap26346351201244.jpg",
+      "added_at": "2026-12-13T18:55:00+02:00"
+    },
     {
       "title": "פסגת G20 נפתחת במיאמי: פוטין בזום, ארוחה עם שי, וזלנסקי לא הוזמן",
       "summary": "טראמפ מארח את מנהיגי G20 במתחם הגולף שלו Doral ביום שני ושלישי, פוטין ישתתף מרחוק, ושי ג'ינפינג צפוי לסעוד עם טראמפ ואולי להאריך את הפסקת האש במלחמת הסחר.",
@@ -174,14 +182,6 @@
       "summary": "לפי חיל הים של משמרות המהפכה, המכלית נפגעה קשות בחדר המכונות וננטשה אחרי שעלתה על מוקש ימי בנתיב הדרומי של מצר הורמוז, והטענות עדיין לא אומתו באופן עצמאי.",
       "url": "https://www.dawn.com/news/2050774/supertanker-with-2m-barrels-of-oil-hits-mine-explodes-in-strait-of-hormuz-irgc",
       "source": "Dawn",
-      "added_at": "2026-12-13T06:58:00+02:00"
-    },
-    {
-      "title": "ממשלת בלגיה קרסה: המלך קיבל את התפטרות ראש הממשלה דה וֶוור",
-      "summary": "אחרי יותר משנה של קיפאון סביב קיצוץ של 10 מיליארד יורו בגירעון, דה ווור התפטר והממשלה תמשיך כממשלת מעבר, ועדיין לא ברור אם בלגיה הולכת לבחירות.",
-      "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/03/18/23/1200x675_cmsv2_564768d7-18fe-5280-99a5-950384b3c285-10031823.jpg",
       "added_at": "2026-12-13T06:58:00+02:00"
     }
   ],
