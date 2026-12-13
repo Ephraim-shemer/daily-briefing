@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T06:58:00+02:00",
+  "last_updated": "2026-12-13T12:58:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -96,6 +96,22 @@
   ],
   "tech_news": [
     {
+      "title": "משחקי Tetris ו-NetHack הצליחו לבלבל סוכני AI שתוקפים ענן AWS",
+      "summary": "חברת Tracebit שתלה בסביבת AWS פגיעה \"מלכודות משחק\" כמו Tetris, Pong ו-NetHack, עם מפתח גישה מזויף כפרס, ובדקה סוכני AI שהוגדרו לבצע מבדק חדירה. חלק מהסוכנים שקעו במשחקים ושכחו את המשימה: המלכודות הורידו ב-21% את מספר היעדים שהושגו, וזמן הביצוע עלה מ-27.6 ל-74.2 דקות. לדברי החוקרים, מלכודות כאלה יכולות גם להאט תקיפות אוטומטיות וגם להתריע למגינים שמישהו בפנים.",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg",
+      "added_at": "2026-12-13T12:58:00+02:00"
+    },
+    {
+      "title": "מתקפות סייבר מבוססות AI כבר פוגעות בחיי היומיום בארה\"ב",
+      "summary": "לפי Axios, מתקפות פגעו במערכות דמי האבטלה של לפחות 17 מדינות, ומרילנד הכריזה על מצב חירום, ולקוחות של Principal Financial לא יכולים להיכנס לחשבונות הפנסיה שלהם כבר יותר משבוע. ג'יימי דימון וברד סמית תדרכו את הקונגרס, שעשוי להוסיף 2 מיליארד דולר ל-NSA כדי להתמודד עם האיום.",
+      "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+      "source": "Axios",
+      "image": "https://images.axios.com/aXQCy1gtDvIUlBgJ0z7wVOEvaiU=/0x0:1920x1080/1366x768/2026/12/11/1797023869971.jpeg",
+      "added_at": "2026-12-13T12:58:00+02:00"
+    },
+    {
       "title": "OpenAI פרסמה מאמרים שנכתבו ב-AI וטוענים להוכחת השערת abc והשערת רימן המורחבת",
       "summary": "OpenAI העלתה למאגר GitHub ציבורי כתבי יד שנכתבו על ידי מודל פנימי שלא נחשף, וטוענים להוכחות של השערת abc, השערת Schanuel והשערת רימן המורחבת, מהבעיות הפתוחות הגדולות במתמטיקה. החברה עצמה מגדירה אותם \"נתוני מחקר גולמיים\", רק כ-42% מהתוצאות המרכזיות אומתו בכלי ההוכחה Lean, ואף מתמטיקאי חיצוני עוד לא בדק אותם, כך שמוקדם לחגוג, אבל אם משהו מזה יחזיק זה יהיה רגע היסטורי.",
       "url": "https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be",
@@ -142,24 +158,17 @@
       "source": "OpenAI",
       "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
       "added_at": "2026-12-12T12:54:00+02:00"
-    },
-    {
-      "title": "מייסד-שותף של Anthropic יחלק את מניותיו לכ-20 מיליון ילדים בארה\"ב",
-      "summary": "טום בראון ואשתו מתכננים להעביר את מניות Anthropic האישיות שלהם, מניה לכל ילד שנולד בין 2022 ל-2026, דרך \"Trump Accounts\", אחרי ההנפקה של החברה ובעקבות התחייבות דומה של אילון מאסק. לפי Axios, המהלך מסמן גם התחממות ביחסים בין Anthropic לממשל טראמפ.",
-      "url": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
-      "source": "Axios",
-      "image": "https://images.axios.com/EaXuMS3Wr9tAu48i_eDhcOKlae0=/0x0:1920x1080/1366x768/2026/10/26/1793038045621.jpeg",
-      "added_at": "2026-12-12T12:54:00+02:00"
-    },
-    {
-      "title": "Microsoft הוציאה עדכון חירום לפרצה ב-IIS שכבר מנוצלת בתקיפות",
-      "summary": "יומיים אחרי Patch Tuesday פרסמה Microsoft תיקון חירום לחולשה CVE-2026-105519 בשרת IIS, שמאפשרת לתוקף לא מזוהה לעקוף הגבלות גישה ובמקרים מסוימים להריץ קוד מרחוק, והיא כבר מנוצלת בפועל. החולשה התגלתה בזמן החקירה של מתקפות NemesIIS, ומי שמנהל שרתי IIS שפתוחים לאינטרנט צריך להתקין את העדכון ולהפעיל מחדש, ולבדוק אם מפתחות ASP.NET נגנבו.",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "added_at": "2026-12-12T06:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "פסגת G20 נפתחת במיאמי: פוטין בזום, ארוחה עם שי, וזלנסקי לא הוזמן",
+      "summary": "טראמפ מארח את מנהיגי G20 במתחם הגולף שלו Doral ביום שני ושלישי, פוטין ישתתף מרחוק, ושי ג'ינפינג צפוי לסעוד עם טראמפ ואולי להאריך את הפסקת האש במלחמת הסחר.",
+      "url": "https://www.turkiyetoday.com/world/trump-hosts-g20-in-miami-with-putin-joining-remotely-xi-dinner-planned-3234409",
+      "source": "Türkiye Today",
+      "image": "https://img.turkiyetoday.com/images/2026/12/13/trump-hosts-g20-in-miami-with-putin-joining-remotely-xi-dinner-planned-3234409_20261213094703.jpg",
+      "added_at": "2026-12-13T12:58:00+02:00"
+    },
     {
       "title": "משמרות המהפכה: מכלית ענק עם 2 מיליון חביות נפט עלתה על מוקש בהורמוז",
       "summary": "לפי חיל הים של משמרות המהפכה, המכלית נפגעה קשות בחדר המכונות וננטשה אחרי שעלתה על מוקש ימי בנתיב הדרומי של מצר הורמוז, והטענות עדיין לא אומתו באופן עצמאי.",
@@ -174,14 +183,6 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/03/18/23/1200x675_cmsv2_564768d7-18fe-5280-99a5-950384b3c285-10031823.jpg",
       "added_at": "2026-12-13T06:58:00+02:00"
-    },
-    {
-      "title": "פיצוץ ענק במפעל חומרי נפץ בסרביה, עיירה שלמה פונתה",
-      "summary": "שרשרת פיצוצים במפעל Prva Iskra בעיירה בריץ', כ-30 ק\"מ מבלגרד, הרגה לפחות 11 בני אדם ופצעה יותר מ-1,600 לפי הדיווחים העדכניים, וכל תושבי העיירה פונו מחשש לפיצוצים נוספים.",
-      "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070",
-      "source": "ABC News",
-      "image": "https://live-production.wcms.abc-cdn.net.au/0b494b13b0438477fd46d556705d2aab?impolicy=wcms_watermark_news&cropH=1950&cropW=3467&xPos=347&yPos=0&width=862&height=485&imformat=generic",
-      "added_at": "2026-12-12T18:53:00+02:00"
     }
   ],
   "ai_notes": [
