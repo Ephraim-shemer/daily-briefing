@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T18:53:00+02:00",
+  "last_updated": "2026-12-13T06:58:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -96,6 +96,30 @@
   ],
   "tech_news": [
     {
+      "title": "OpenAI פרסמה מאמרים שנכתבו ב-AI וטוענים להוכחת השערת abc והשערת רימן המורחבת",
+      "summary": "OpenAI העלתה למאגר GitHub ציבורי כתבי יד שנכתבו על ידי מודל פנימי שלא נחשף, וטוענים להוכחות של השערת abc, השערת Schanuel והשערת רימן המורחבת, מהבעיות הפתוחות הגדולות במתמטיקה. החברה עצמה מגדירה אותם \"נתוני מחקר גולמיים\", רק כ-42% מהתוצאות המרכזיות אומתו בכלי ההוכחה Lean, ואף מתמטיקאי חיצוני עוד לא בדק אותם, כך שמוקדם לחגוג, אבל אם משהו מזה יחזיק זה יהיה רגע היסטורי.",
+      "url": "https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be",
+      "source": "Let's Data Science",
+      "image": "https://opengraph.githubassets.com/dad4b50c9253934644862b22cef1668d484cd18e0a88cc03e6e84718a9e0e295/openai/math",
+      "added_at": "2026-12-13T06:58:00+02:00"
+    },
+    {
+      "title": "חולשה קריטית ב-Vite מנוצלת בפועל: מי שמריץ שרת פיתוח חשוף צריך לעדכן",
+      "summary": "CISA הוסיפה לרשימת החולשות המנוצלות את CVE-2026-140097 בשרת הפיתוח של Vite, שמאפשרת לתוקף בלי הזדהות לקרוא קבצים ולהריץ פקודות כשהשרת פתוח לרשת (למשל עם --host). תוקפים כבר משתילים דרכה נוזקות, והתיקון נמצא בגרסאות 6.4.6, 7.3.8, 8.1.7, 8.2.5 ו-8.3.7; אם אי אפשר לעדכן מיד, כדאי להסיר את --host כדי שהשרת יאזין רק ל-localhost.",
+      "url": "https://securityonline.info/cve-2026-140097-vite-dev-server-rce-exploited/",
+      "source": "SecurityOnline",
+      "image": "https://securityonline.info/wp-content/uploads/2026/12/cve-2026-140097-vite-dev-server-rce-exploited.webp",
+      "added_at": "2026-12-13T06:58:00+02:00"
+    },
+    {
+      "title": "RISC-V הפכה לתקן בינלאומי רשמי של ISO",
+      "summary": "ועדת ISO/IEC JTC 1 אישרה פה אחד את שני מדריכי ארכיטקטורת הפקודות של RISC-V כתקנים בינלאומיים, ISO/IEC 26791-1 ו-26791-2. לפי RISC-V International זו ארכיטקטורת המעבדים היחידה עם מעמד כזה, מה שמחזק את מעמדה כחלופה פתוחה ל-x86 ול-Arm, במיוחד אצל ממשלות ובסין.",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard",
+      "source": "RISC-V International",
+      "image": "https://riscv.org/wp-content/uploads/2026/12/riscv-ratified.webp",
+      "added_at": "2026-12-13T06:58:00+02:00"
+    },
+    {
       "title": "GitHub: ההאקרים פרצו ל-4,300 מאגרי קוד פנימיים, יותר ממה שדווח",
       "summary": "בעדכון לחקירת הפריצה ממאי, GitHub אומרת שהתוקפים הגיעו לכ-4,300 מאגרים פנימיים, 500 יותר מההערכה הראשונה, בעזרת טוקן OAuth שנגנב ממחשב של עובד דרך גרסה זדונית של התוסף Nx Console ל-VS Code. לדברי החברה, נתוני לקוחות לא נפגעו, אבל המקרה ממחיש שוב כמה מסוכנות מתקפות שרשרת אספקה דרך חבילות npm ותוספים לעורכי קוד.",
       "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
@@ -133,33 +157,24 @@
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
       "source": "BleepingComputer",
       "added_at": "2026-12-12T06:55:00+02:00"
-    },
-    {
-      "title": "Meta חוסמת את עוזר ה-AI המתחרה Instinct ב-WhatsApp",
-      "summary": "החל מ-14 בדצמבר Meta תגביל עוזרי AI אישיים של חברות אחרות ב-WhatsApp, ו-Instinct יפסיק לפעול בארה\"ב ובהודו, ממש כשהעוזר של Meta עצמה, Muse, מתפשט לעוד מדינות. באירופה, ברזיל וטורקיה Instinct נשאר, והנציבות האירופית כבר חוקרת את Meta בחשד להגבלת תחרות בדיוק על הנקודה הזו.",
-      "url": "https://www.business-standard.com/technology/artificial-intelligence/meta-blocks-ai-assistant-instinct-from-whatsapp-ahead-of-muse-s-launch-126121101028_1.html",
-      "source": "Business Standard",
-      "image": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/07/thumb/fitandfill/1200X628/1796664635-0269.jpg",
-      "added_at": "2026-12-12T06:55:00+02:00"
-    },
-    {
-      "title": "מתקפות סייבר מבוססות AI פגעו באתרי דמי האבטלה של 17 מדינות בארה\"ב",
-      "summary": "לפחות 17 מדינות בארה\"ב ספגו מתקפות על אתרי דמי האבטלה שלהן, ושבע מהן, בהן טקסס, ניו ג'רזי ומרילנד, הורידו את המערכות מהאוויר. המתקפות מתוארות כמונעות בבינה מלאכותית, וזה אחד המקרים הראשונים שבהם תקיפה כזו פוגעת ישירות ביכולת של אנשים לקבל קצבאות.",
-      "url": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/",
-      "source": "Stateline",
-      "image": "https://stateline.org/wp-content/uploads/2026/12/IMG_9368-2048x1536.jpg",
-      "added_at": "2026-12-12T06:55:00+02:00"
-    },
-    {
-      "title": "דיווח: גורם זר פרץ לשתי רשתות של פיקוד הסייבר האמריקאי",
-      "summary": "לפי NBC News, תוקף מטעם מדינה זרה חדר לשתי רשתות פנימיות של US Cyber Command, הגוף שאחראי על הגנת הפנטגון. במקביל משרד ההגנה ניתק ובודד את כל פעילות פיתוח התוכנה שלו אחרי שספק דיווח על שינוי זדוני בקוד המקור שלו, ו-Reuters דיווחה שבפלטפורמת התוכנה של חיל האוויר נמצא קוד של חברות סיניות.",
-      "url": "https://www.digitaltrends.com/computing/the-us-militarys-cyber-defenders-just-got-hacked-its-software-work-is-offline-too/",
-      "source": "Digital Trends (NBC News)",
-      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/cyber-command-member-at-work-in-the-joint-operations-center-at-fort-meade.jpg?resize=1200%2C630&ssl=1",
-      "added_at": "2026-12-11T18:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "משמרות המהפכה: מכלית ענק עם 2 מיליון חביות נפט עלתה על מוקש בהורמוז",
+      "summary": "לפי חיל הים של משמרות המהפכה, המכלית נפגעה קשות בחדר המכונות וננטשה אחרי שעלתה על מוקש ימי בנתיב הדרומי של מצר הורמוז, והטענות עדיין לא אומתו באופן עצמאי.",
+      "url": "https://www.dawn.com/news/2050774/supertanker-with-2m-barrels-of-oil-hits-mine-explodes-in-strait-of-hormuz-irgc",
+      "source": "Dawn",
+      "added_at": "2026-12-13T06:58:00+02:00"
+    },
+    {
+      "title": "ממשלת בלגיה קרסה: המלך קיבל את התפטרות ראש הממשלה דה וֶוור",
+      "summary": "אחרי יותר משנה של קיפאון סביב קיצוץ של 10 מיליארד יורו בגירעון, דה ווור התפטר והממשלה תמשיך כממשלת מעבר, ועדיין לא ברור אם בלגיה הולכת לבחירות.",
+      "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/03/18/23/1200x675_cmsv2_564768d7-18fe-5280-99a5-950384b3c285-10031823.jpg",
+      "added_at": "2026-12-13T06:58:00+02:00"
+    },
     {
       "title": "פיצוץ ענק במפעל חומרי נפץ בסרביה, עיירה שלמה פונתה",
       "summary": "שרשרת פיצוצים במפעל Prva Iskra בעיירה בריץ', כ-30 ק\"מ מבלגרד, הרגה לפחות 11 בני אדם ופצעה יותר מ-1,600 לפי הדיווחים העדכניים, וכל תושבי העיירה פונו מחשש לפיצוצים נוספים.",
@@ -167,22 +182,6 @@
       "source": "ABC News",
       "image": "https://live-production.wcms.abc-cdn.net.au/0b494b13b0438477fd46d556705d2aab?impolicy=wcms_watermark_news&cropH=1950&cropW=3467&xPos=347&yPos=0&width=862&height=485&imformat=generic",
       "added_at": "2026-12-12T18:53:00+02:00"
-    },
-    {
-      "title": "מודי בקנדה: ביקור ראשון מאז 2015 וניסיון לסגור הסכם סחר",
-      "summary": "אחרי שנים של משבר סביב רצח הפעיל הסיקי נִיג'אר, מודי נפגש היום באוטווה עם קרני, והשניים מקווים להכריז על סיום המשא ומתן להסכם שותפות כלכלית מקיף.",
-      "url": "https://lowyinstitute.org/the-interpreter/modi-in-canada-trade-warms-trust-lags",
-      "source": "Lowy Institute",
-      "image": "https://cdn.sanity.io/images/5dcouzig/production/cc9901b34b946537c53a3ef88bf15893abfcc0cc-6780x4090.jpg?rect=0,265,6780,3560&w=1200&h=630&fm=webp&q=85&fit=crop",
-      "added_at": "2026-12-12T12:54:00+02:00"
-    },
-    {
-      "title": "האו\"ם: שני מעברים חדשים בין שני חלקי קפריסין",
-      "summary": "רגע לפני סיום כהונתו השיג גוטרש הסכמה על פתיחת מעברים במיה מיליה ובאזור אתיינו-פירוי ליד ניקוסיה, אבל שיחות האיחוד עצמן עדיין תקועות.",
-      "url": "https://www.euronews.com/2026/12/11/guterres-secures-deal-on-two-new-cyprus-crossing-points-before-leaving-the-un",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/02/97/78/1200x675_cmsv2_932ec893-5bba-55b3-a622-23cba059caae-10029778.jpg",
-      "added_at": "2026-12-12T06:55:00+02:00"
     }
   ],
   "ai_notes": [
