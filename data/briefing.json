@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T12:55:00+02:00",
+  "last_updated": "2026-12-14T18:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -92,9 +92,36 @@
     {
       "date": "2026-12-11",
       "rate": 3.326
+    },
+    {
+      "date": "2026-12-14",
+      "rate": 3.314
     }
   ],
   "tech_news": [
+    {
+      "title": "תקלה עולמית השביתה את Instagram, WhatsApp ו-Facebook",
+      "summary": "הבוקר, החל מסביבות 06:45 שעון ישראל, משתמשים ברחבי העולם דיווחו שלא הצליחו להתחבר ל-Instagram ול-Facebook ושהודעות WhatsApp נתקעו, וב-Downdetector נרשמו יותר מ-34 אלף דיווחים מארה\"ב לבדה בחצי השעה הראשונה. השירותים חזרו לפעול בהמשך, אבל Meta לא מסרה מה גרם לתקלה, שפגעה גם בכלי העסקים שלה כמו WhatsApp Business ו-Ads Manager.",
+      "url": "https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/03/31/44/1200x675_cmsv2_d270f919-6474-5006-839c-97bcdac49a56-10033144.jpg",
+      "added_at": "2026-12-14T18:55:00+02:00"
+    },
+    {
+      "title": "Fujifilm מזהירה: קושחה שנכתבה עם AI עלולה להרוס את המצלמה ולבטל את האחריות",
+      "summary": "צלמים התחילו להשתמש בכלי קוד מבוססי AI כדי להוסיף פיצ'רים למצלמות ישנות, למשל סימולציות פילם למצלמת X70 בת עשור, ו-Fujifilm פרסמה אזהרה שקושחה לא רשמית עלולה לגרום לאובדן תמונות ולנזק קבוע ותבטל את האחריות. Ricoh פרסמה אזהרה דומה מוקדם יותר החודש, וברדיט כבר יש דיווחים על מצלמות ש\"נלבנו\". זו דוגמה טרייה לוויכוח על זכות הבעלים להאריך את חיי החומרה שלהם, עכשיו כשכל אחד יכול לכתוב קושחה.",
+      "url": "https://gizmodo.com/fujifilm-firmware-vibe-code-warranty-2000852302",
+      "source": "Gizmodo",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Fujifilm-X-T6-hands-on-19-1200x675.jpg",
+      "added_at": "2026-12-14T18:55:00+02:00"
+    },
+    {
+      "title": "Google מכניסה את TensorFlow למצב תחזוקה: אין יותר פיצ'רים חדשים",
+      "summary": "עם שחרור TensorFlow 2.22 הודיעה Google שהספרייה תקבל מעכשיו רק תיקוני באגים קריטיים ואבטחה, והמליצה לעבור ל-Keras עם JAX או PyTorch, ול-LiteRT במקום TensorFlow Lite. זה למעשה סוף עידן: PyTorch ניצחה במלחמת הספריות, ומי שעדיין מחזיק קוד TensorFlow צריך להתחיל לתכנן הגירה.",
+      "url": "https://www.techzine.eu/news/applications/146514/google-ends-tensorflow-development-after-losing-out-to-pytorch/",
+      "source": "Techzine",
+      "added_at": "2026-12-14T18:55:00+02:00"
+    },
     {
       "title": "דריו אמודיי ב-60 Minutes: \"לא צריך לעצור את המכונית\", אבל כן להאט",
       "summary": "מנכ\"ל Anthropic אמר בראיון ל-CBS שבינה מלאכותית אינה צפויה כמו תוכנה רגילה ולכן התעשייה צריכה תרבות בטיחות כמו בתרופות, ותמך במעקות בטיחות ובהאטת השיפור העצמי של מודלים ל\"קצב אנושי\" במקום עצירה מלאה. הוא גם קרא לארה\"ב לשמור על היתרון מול סין, והביע תקווה שבקרות הייצוא על שבבים יעזרו להגיע להסכמות בטיחות עם בייג'ינג.",
@@ -134,33 +161,17 @@
       "source": "The Hacker News",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
       "added_at": "2026-12-13T18:55:00+02:00"
-    },
-    {
-      "title": "משחקי Tetris ו-NetHack הצליחו לבלבל סוכני AI שתוקפים ענן AWS",
-      "summary": "חברת Tracebit שתלה בסביבת AWS פגיעה \"מלכודות משחק\" כמו Tetris, Pong ו-NetHack, עם מפתח גישה מזויף כפרס, ובדקה סוכני AI שהוגדרו לבצע מבדק חדירה. חלק מהסוכנים שקעו במשחקים ושכחו את המשימה: המלכודות הורידו ב-21% את מספר היעדים שהושגו, וזמן הביצוע עלה מ-27.6 ל-74.2 דקות. לדברי החוקרים, מלכודות כאלה יכולות גם להאט תקיפות אוטומטיות וגם להתריע למגינים שמישהו בפנים.",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "source": "BleepingComputer",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg",
-      "added_at": "2026-12-13T12:58:00+02:00"
-    },
-    {
-      "title": "מתקפות סייבר מבוססות AI כבר פוגעות בחיי היומיום בארה\"ב",
-      "summary": "לפי Axios, מתקפות פגעו במערכות דמי האבטלה של לפחות 17 מדינות, ומרילנד הכריזה על מצב חירום, ולקוחות של Principal Financial לא יכולים להיכנס לחשבונות הפנסיה שלהם כבר יותר משבוע. ג'יימי דימון וברד סמית תדרכו את הקונגרס, שעשוי להוסיף 2 מיליארד דולר ל-NSA כדי להתמודד עם האיום.",
-      "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
-      "source": "Axios",
-      "image": "https://images.axios.com/aXQCy1gtDvIUlBgJ0z7wVOEvaiU=/0x0:1920x1080/1366x768/2026/12/11/1797023869971.jpeg",
-      "added_at": "2026-12-13T12:58:00+02:00"
-    },
-    {
-      "title": "חולשה קריטית ב-Vite מנוצלת בפועל: מי שמריץ שרת פיתוח חשוף צריך לעדכן",
-      "summary": "CISA הוסיפה לרשימת החולשות המנוצלות את CVE-2026-140097 בשרת הפיתוח של Vite, שמאפשרת לתוקף בלי הזדהות לקרוא קבצים ולהריץ פקודות כשהשרת פתוח לרשת (למשל עם --host). תוקפים כבר משתילים דרכה נוזקות, והתיקון נמצא בגרסאות 6.4.6, 7.3.8, 8.1.7, 8.2.5 ו-8.3.7; אם אי אפשר לעדכן מיד, כדאי להסיר את --host כדי שהשרת יאזין רק ל-localhost.",
-      "url": "https://securityonline.info/cve-2026-140097-vite-dev-server-rce-exploited/",
-      "source": "SecurityOnline",
-      "image": "https://securityonline.info/wp-content/uploads/2026/12/cve-2026-140097-vite-dev-server-rce-exploited.webp",
-      "added_at": "2026-12-13T06:58:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "פסגת G20 נפתחה במיאמי: 34 משלחות, ושי ג'ינפינג כבר נחת",
+      "summary": "טראמפ פתח את הפסגה במתחם Doral עם 34 משלחות, קרא לסעודיה להצטרף להסכמי אברהם, והבית הלבן אומר שהוא קרוב להסכם סחר, בעוד שי ג'ינפינג נחת לקראת ארוחה עם טראמפ ביום שלישי.",
+      "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/",
+      "source": "CBS Miami",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/14/b95da1dc-2cc9-4ec3-aa11-c18942976489/thumbnail/1200x630/a276db2d4af508ca02af8fab5c785676/e67fd6b42bd83ed058042ed0a5dc1140.jpg",
+      "added_at": "2026-12-14T18:55:00+02:00"
+    },
     {
       "title": "טראמפ: ארה\"ב \"עשויה לעבור להתקפה ולגמור עם זה\" מול איראן",
       "summary": "טראמפ הודיע שיטיל וטו על כל חוק תקציב ביטחון שיגביל פעולות נגד איראן, ואמר שארה\"ב עשויה לעבור להתקפה ו\"לגמור עם הכל\", ובמקביל החות'ים שיגרו ארבעה טילים לעבר מאריב שבתימן.",
@@ -176,21 +187,7 @@
       "source": "CBS News",
       "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/12/c2e8910e-c05d-4954-bcc5-a8e66342906c/thumbnail/1200x630/bbd4d05df47d372f85e7ec2887e69763/ap26346351201244.jpg",
       "added_at": "2026-12-13T18:55:00+02:00"
-    },
-    {
-      "title": "פסגת G20 נפתחת במיאמי: פוטין בזום, ארוחה עם שי, וזלנסקי לא הוזמן",
-      "summary": "טראמפ מארח את מנהיגי G20 במתחם הגולף שלו Doral ביום שני ושלישי, פוטין ישתתף מרחוק, ושי ג'ינפינג צפוי לסעוד עם טראמפ ואולי להאריך את הפסקת האש במלחמת הסחר.",
-      "url": "https://www.turkiyetoday.com/world/trump-hosts-g20-in-miami-with-putin-joining-remotely-xi-dinner-planned-3234409",
-      "source": "Türkiye Today",
-      "image": "https://img.turkiyetoday.com/images/2026/12/13/trump-hosts-g20-in-miami-with-putin-joining-remotely-xi-dinner-planned-3234409_20261213094703.jpg",
-      "added_at": "2026-12-13T12:58:00+02:00"
     }
   ],
-  "ai_notes": [
-    {
-      "text": "הדולר קפץ היום ב-1.25% לשער יציג של 3.326, והסיבה כנראה בוול סטריט ולא בישראל: אחרי הצניחה של מניות ה-AI, המוסדיים קונים דולרים כדי להחזיר את החשיפה המטבעית שלהם ליעד. לפי Bizportal, בשנה האחרונה הדולר התחזק מול השקל בכל אחת מחמש הנפילות הגדולות (2% ומעלה) של S&P 500, כך שאם אתם מתכננים המרה, שווה לעקוב אחרי וול סטריט ולא רק אחרי החדשות המקומיות.",
-      "reason": "קפיצה של יותר מ-1% בדולר",
-      "added_at": "2026-12-11T18:55:00+02:00"
-    }
-  ]
+  "ai_notes": []
 }
