@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T06:58:00+02:00",
+  "last_updated": "2026-12-14T12:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -96,6 +96,22 @@
   ],
   "tech_news": [
     {
+      "title": "דריו אמודיי ב-60 Minutes: \"לא צריך לעצור את המכונית\", אבל כן להאט",
+      "summary": "מנכ\"ל Anthropic אמר בראיון ל-CBS שבינה מלאכותית אינה צפויה כמו תוכנה רגילה ולכן התעשייה צריכה תרבות בטיחות כמו בתרופות, ותמך במעקות בטיחות ובהאטת השיפור העצמי של מודלים ל\"קצב אנושי\" במקום עצירה מלאה. הוא גם קרא לארה\"ב לשמור על היתרון מול סין, והביע תקווה שבקרות הייצוא על שבבים יעזרו להגיע להסכמות בטיחות עם בייג'ינג.",
+      "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+      "source": "CBS News",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/2e28a4f8-ff68-4a0b-9510-49c513252fdf/thumbnail/1200x630/7d88b778a1ab51a14d8b6a74484eca25/dario-amodei-video-takeaways.jpg",
+      "added_at": "2026-12-14T12:55:00+02:00"
+    },
+    {
+      "title": "מייסד-שותף של SMIC: סין מפגרת 5-6 שנים אחרי TSMC, והפער גדל",
+      "summary": "שיה ז'יפנג, ממייסדי יצרנית השבבים הגדולה בסין, אמר ל-Tencent News שהפער מול TSMC גדל משנה אחת בשיאו לחמש-שש שנים, בגלל מגבלות הייצוא שמונעות מסין מכונות EUV של ASML. הוא גם העריך שמחסור הזיכרון יימשך עשור, ושרוב סטארטאפי שבבי ה-AI הסיניים הם בועה שרק שניים-שלושה מהם ישרדו.",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+      "source": "Tom's Hardware",
+      "image": "https://cdn.mos.cms.futurecdn.net/RSn2ANs3fmrEwYFfVNm3fg-1811-80.jpg",
+      "added_at": "2026-12-14T12:55:00+02:00"
+    },
+    {
       "title": "דיווח: Baidu אימנה מודל AI על 6,144 שבבי Nvidia B300 שאסורים לייצוא לסין",
       "summary": "לפי Tom's Hardware, שורות שנמחקו מדיווחי באגים ב-GitHub של PaddlePaddle מראות ש-ERNIE-5.5-Omni-Flash אומן על 768 שרתים של שבבי \"B30Z\", וסימנים טכניים מרמזים שזה כינוי ל-B300 של Nvidia, שמכירתו לסין אסורה. מדובר בפי שלושה מהשבבים ש-DeepSeek השתמשה בהם לאימון V3, אבל עדיין לא ברור איפה השבבים נמצאים, ושכירת שרתים בחו\"ל אינה בהכרח הפרה.",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
@@ -136,27 +152,11 @@
       "added_at": "2026-12-13T12:58:00+02:00"
     },
     {
-      "title": "OpenAI פרסמה מאמרים שנכתבו ב-AI וטוענים להוכחת השערת abc והשערת רימן המורחבת",
-      "summary": "OpenAI העלתה למאגר GitHub ציבורי כתבי יד שנכתבו על ידי מודל פנימי שלא נחשף, וטוענים להוכחות של השערת abc, השערת Schanuel והשערת רימן המורחבת, מהבעיות הפתוחות הגדולות במתמטיקה. החברה עצמה מגדירה אותם \"נתוני מחקר גולמיים\", רק כ-42% מהתוצאות המרכזיות אומתו בכלי ההוכחה Lean, ואף מתמטיקאי חיצוני עוד לא בדק אותם, כך שמוקדם לחגוג, אבל אם משהו מזה יחזיק זה יהיה רגע היסטורי.",
-      "url": "https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be",
-      "source": "Let's Data Science",
-      "image": "https://opengraph.githubassets.com/dad4b50c9253934644862b22cef1668d484cd18e0a88cc03e6e84718a9e0e295/openai/math",
-      "added_at": "2026-12-13T06:58:00+02:00"
-    },
-    {
       "title": "חולשה קריטית ב-Vite מנוצלת בפועל: מי שמריץ שרת פיתוח חשוף צריך לעדכן",
       "summary": "CISA הוסיפה לרשימת החולשות המנוצלות את CVE-2026-140097 בשרת הפיתוח של Vite, שמאפשרת לתוקף בלי הזדהות לקרוא קבצים ולהריץ פקודות כשהשרת פתוח לרשת (למשל עם --host). תוקפים כבר משתילים דרכה נוזקות, והתיקון נמצא בגרסאות 6.4.6, 7.3.8, 8.1.7, 8.2.5 ו-8.3.7; אם אי אפשר לעדכן מיד, כדאי להסיר את --host כדי שהשרת יאזין רק ל-localhost.",
       "url": "https://securityonline.info/cve-2026-140097-vite-dev-server-rce-exploited/",
       "source": "SecurityOnline",
       "image": "https://securityonline.info/wp-content/uploads/2026/12/cve-2026-140097-vite-dev-server-rce-exploited.webp",
-      "added_at": "2026-12-13T06:58:00+02:00"
-    },
-    {
-      "title": "RISC-V הפכה לתקן בינלאומי רשמי של ISO",
-      "summary": "ועדת ISO/IEC JTC 1 אישרה פה אחד את שני מדריכי ארכיטקטורת הפקודות של RISC-V כתקנים בינלאומיים, ISO/IEC 26791-1 ו-26791-2. לפי RISC-V International זו ארכיטקטורת המעבדים היחידה עם מעמד כזה, מה שמחזק את מעמדה כחלופה פתוחה ל-x86 ול-Arm, במיוחד אצל ממשלות ובסין.",
-      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard",
-      "source": "RISC-V International",
-      "image": "https://riscv.org/wp-content/uploads/2026/12/riscv-ratified.webp",
       "added_at": "2026-12-13T06:58:00+02:00"
     }
   ],
