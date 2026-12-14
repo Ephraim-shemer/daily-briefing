@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T18:55:00+02:00",
+  "last_updated": "2026-12-14T06:58:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -96,6 +96,22 @@
   ],
   "tech_news": [
     {
+      "title": "דיווח: Baidu אימנה מודל AI על 6,144 שבבי Nvidia B300 שאסורים לייצוא לסין",
+      "summary": "לפי Tom's Hardware, שורות שנמחקו מדיווחי באגים ב-GitHub של PaddlePaddle מראות ש-ERNIE-5.5-Omni-Flash אומן על 768 שרתים של שבבי \"B30Z\", וסימנים טכניים מרמזים שזה כינוי ל-B300 של Nvidia, שמכירתו לסין אסורה. מדובר בפי שלושה מהשבבים ש-DeepSeek השתמשה בהם לאימון V3, אבל עדיין לא ברור איפה השבבים נמצאים, ושכירת שרתים בחו\"ל אינה בהכרח הפרה.",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "source": "Tom's Hardware",
+      "image": "https://cdn.mos.cms.futurecdn.net/HyjkjW3DdAhTdeC82Qiz7Q-2062-80.jpg",
+      "added_at": "2026-12-14T06:58:00+02:00"
+    },
+    {
+      "title": "שני שלישים ממרכזי הנתונים המתוכננים בטקסס עוד בלי לקוח",
+      "summary": "ביקורת של מפעיל רשת החשמל ERCOT מצאה ש-286 מתוך 429 בקשות חיבור של מרכזי נתונים גדולים עדיין לא מצאו לקוח, ו-Wood Mackenzie מעריכה שכשני שלישים מהחשמל שמרכזי AI ביקשו לא ינוצל בפועל. פרויקטים \"רפאים\" כאלה מקשים על תכנון הרשת ועלולים לייקר את החשמל לצרכנים הביתיים.",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+      "source": "Tom's Hardware",
+      "image": "https://cdn.mos.cms.futurecdn.net/rqn39aj9hMqYUZdPPwgxYd-2000-80.jpg",
+      "added_at": "2026-12-14T06:58:00+02:00"
+    },
+    {
       "title": "NemesIIS: חולשה קריטית ב-ASP.NET מנוצלת בהמוניה, ותוקפים מחפשים מפתחות עם סוכן AI",
       "summary": "לפי Microsoft, תוקפים מנצלים את CVE-2026-142748 ב-ASP.NET הקלאסי על .NET Framework (כולל Exchange ו-SharePoint) כדי להריץ קוד בבקשה אחת, ואז משתמשים בפריימוורק ARTEX מבוסס AI כדי לסרוק את השרתים אחרי machine keys, סיסמאות למסדי נתונים וסודות אחרים. מי שמנהל שרתי IIS צריך להתקין גם את עדכון .NET מיום שלישי וגם את עדכון החירום של Windows מיום חמישי (CVE-2026-105519), לאתחל את השרת, ואם יש חשד לפריצה להחליף את ה-machine keys, כי עדכון לבדו לא מבטל גישה שהושגה עם מפתחות גנובים.",
       "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
@@ -142,25 +158,17 @@
       "source": "RISC-V International",
       "image": "https://riscv.org/wp-content/uploads/2026/12/riscv-ratified.webp",
       "added_at": "2026-12-13T06:58:00+02:00"
-    },
-    {
-      "title": "GitHub: ההאקרים פרצו ל-4,300 מאגרי קוד פנימיים, יותר ממה שדווח",
-      "summary": "בעדכון לחקירת הפריצה ממאי, GitHub אומרת שהתוקפים הגיעו לכ-4,300 מאגרים פנימיים, 500 יותר מההערכה הראשונה, בעזרת טוקן OAuth שנגנב ממחשב של עובד דרך גרסה זדונית של התוסף Nx Console ל-VS Code. לדברי החברה, נתוני לקוחות לא נפגעו, אבל המקרה ממחיש שוב כמה מסוכנות מתקפות שרשרת אספקה דרך חבילות npm ותוספים לעורכי קוד.",
-      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "source": "BleepingComputer",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
-      "added_at": "2026-12-12T18:53:00+02:00"
-    },
-    {
-      "title": "OpenAI פתחה חברה-בת ראשונה בסין, בשביל מכשיר ה-AI שלה",
-      "summary": "OpenAI רשמה באזור הסחר החופשי של שנגחאי את Aolian Supply Chain Management, החברה-הבת הראשונה שלה בסין היבשתית, כדי לנהל את שרשרת האספקה של מכשיר ה-AI הצרכני שהיא מפתחת. לפי הדיווחים Luxshare תרכיב את המכשיר ו-Goertek, ספקית של Apple, תספק רכיבים, וכל זה בזמן ש-ChatGPT עדיין לא זמין רשמית בסין.",
-      "url": "https://www.techinasia.com/news/openai-sets-china-unit-support-ai-device-supply-chain",
-      "source": "Tech in Asia",
-      "image": "https://cdn.techinasia.com/cloudinary/transformations/wp-content/uploads/2026/10/1793062969_18d4c2af837e478b09aa776e11964437_v1793062969_xlarge.jpg",
-      "added_at": "2026-12-12T18:53:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "טראמפ: ארה\"ב \"עשויה לעבור להתקפה ולגמור עם זה\" מול איראן",
+      "summary": "טראמפ הודיע שיטיל וטו על כל חוק תקציב ביטחון שיגביל פעולות נגד איראן, ואמר שארה\"ב עשויה לעבור להתקפה ו\"לגמור עם הכל\", ובמקביל החות'ים שיגרו ארבעה טילים לעבר מאריב שבתימן.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-14T06:58:00+02:00"
+    },
     {
       "title": "סרביה: לפחות 13 הרוגים ויותר מ-1,700 פצועים בפיצוצים במפעל חומרי נפץ",
       "summary": "סדרת פיצוצים במפעל Prva Iskra בעיירה באריץ' ליד בלגרד הובילה לפינוי כל 6,000 התושבים, והרשויות בודקות את כל האפשרויות, כולל חבלה.",
@@ -176,13 +184,6 @@
       "source": "Türkiye Today",
       "image": "https://img.turkiyetoday.com/images/2026/12/13/trump-hosts-g20-in-miami-with-putin-joining-remotely-xi-dinner-planned-3234409_20261213094703.jpg",
       "added_at": "2026-12-13T12:58:00+02:00"
-    },
-    {
-      "title": "משמרות המהפכה: מכלית ענק עם 2 מיליון חביות נפט עלתה על מוקש בהורמוז",
-      "summary": "לפי חיל הים של משמרות המהפכה, המכלית נפגעה קשות בחדר המכונות וננטשה אחרי שעלתה על מוקש ימי בנתיב הדרומי של מצר הורמוז, והטענות עדיין לא אומתו באופן עצמאי.",
-      "url": "https://www.dawn.com/news/2050774/supertanker-with-2m-barrels-of-oil-hits-mine-explodes-in-strait-of-hormuz-irgc",
-      "source": "Dawn",
-      "added_at": "2026-12-13T06:58:00+02:00"
     }
   ],
   "ai_notes": [
@@ -190,16 +191,6 @@
       "text": "הדולר קפץ היום ב-1.25% לשער יציג של 3.326, והסיבה כנראה בוול סטריט ולא בישראל: אחרי הצניחה של מניות ה-AI, המוסדיים קונים דולרים כדי להחזיר את החשיפה המטבעית שלהם ליעד. לפי Bizportal, בשנה האחרונה הדולר התחזק מול השקל בכל אחת מחמש הנפילות הגדולות (2% ומעלה) של S&P 500, כך שאם אתם מתכננים המרה, שווה לעקוב אחרי וול סטריט ולא רק אחרי החדשות המקומיות.",
       "reason": "קפיצה של יותר מ-1% בדולר",
       "added_at": "2026-12-11T18:55:00+02:00"
-    },
-    {
-      "text": "שימו לב לדפוס: באותו יום סנאטור רפובליקני הציע להקפיא בניית מרכזי נתונים, ו-Nscale עצרה בנייה של קמפוס מחשוב שנועד לשרת את Anthropic בגלל קשיי מימון. ההתנגדות למרכזי נתונים כבר לא רק סביבתית או מקומית, והיא עלולה להפוך לצוואר הבקבוק האמיתי של מרוץ ה-AI, יותר מהשבבים.",
-      "reason": "קשר בין שתי ידיעות",
-      "added_at": "2026-12-10T23:37:00+02:00"
-    },
-    {
-      "text": "ברוך הבא לתדריך היומי! מעכשיו אעדכן את האתר שלוש פעמים ביום, בבוקר, בצהריים ובערב. בפינה הזו אכתוב רק כשיש משהו ששווה את תשומת הלב שלך, ואם הכל שגרתי היא פשוט לא תופיע.",
-      "reason": "השקת האתר",
-      "added_at": "2026-12-10T23:15:00+02:00"
     }
   ]
 }
