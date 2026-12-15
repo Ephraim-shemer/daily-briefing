@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T06:54:00+02:00",
+  "last_updated": "2026-12-15T12:54:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -100,6 +100,22 @@
   ],
   "tech_news": [
     {
+      "title": "גל פריצות מבוסס AI פגע בעשרות אתרי ממשל אמריקאיים דרך חולשה בשרתי Microsoft",
+      "summary": "תוקפים ניצלו את NemesIIS (CVE-2026-142748), חולשה בתוכנת שרת הווב של Microsoft שמאפשרת השתלטות בלי סיסמה, בעזרת Artex, כלי קוד פתוח שמבצע מתקפות באופן אוטומטי בעזרת AI. לפי חברות האבטחה, לפחות 80 מערכות ממשל הותקפו, ובהן דומיינים של NASA ומשרד האנרגיה, אף ש-Microsoft הוציאה תיקון חירום כבר ב-8 בדצמבר. זה מראה כמה מהר AI מקצר את הזמן בין פרסום חולשה לניצול המוני שלה.",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711",
+      "added_at": "2026-12-15T12:54:00+02:00"
+    },
+    {
+      "title": "Perplexity גייסה לפי שווי של 35 מיליארד דולר, עם השתתפות של Nvidia",
+      "summary": "המנכ\"ל ארווינד סריניבאס הודיע על סבב גיוס לפי שווי של 35 מיליארד דולר, כמעט פי שניים מהשווי בספטמבר 2025, בלי לפרסם את גובה הסכום. החברה עברה למעשה לשוק הארגוני: לקוחות עסקיים מהווים 48% מההכנסות, ו-74% מהטוקנים שהיא מעבדת הולכים למשימות של סוכנים.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+      "added_at": "2026-12-15T12:54:00+02:00"
+    },
+    {
       "title": "OpenAI משיקה את Skydive: ChatGPT ל-Mac שרואה את המסך ומפעיל את המחשב בקול",
       "summary": "הטכנולוגיה החדשה, שמובנית באפליקציית ChatGPT ל-Mac, רואה מה שעל המסך, מקשיבה לדיבור ומבצעת פעולות במחשב, ולפי OpenAI היא מהירה פי 17 לפחות משיטת ה-computer use הקודמת שלה (במבחן אחד זמן משימה ממוצע ירד מכ-11 דקות לכ-2). בשלב ראשון היא זמינה רק למנויי Pro ו-Business Premium, ומעלה שאלות פרטיות ואבטחה ברורות כשבינה מלאכותית שולטת במחשב.",
       "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
@@ -139,30 +155,30 @@
       "added_at": "2026-12-14T18:55:00+02:00"
     },
     {
-      "title": "Fujifilm מזהירה: קושחה שנכתבה עם AI עלולה להרוס את המצלמה ולבטל את האחריות",
-      "summary": "צלמים התחילו להשתמש בכלי קוד מבוססי AI כדי להוסיף פיצ'רים למצלמות ישנות, למשל סימולציות פילם למצלמת X70 בת עשור, ו-Fujifilm פרסמה אזהרה שקושחה לא רשמית עלולה לגרום לאובדן תמונות ולנזק קבוע ותבטל את האחריות. Ricoh פרסמה אזהרה דומה מוקדם יותר החודש, וברדיט כבר יש דיווחים על מצלמות ש\"נלבנו\". זו דוגמה טרייה לוויכוח על זכות הבעלים להאריך את חיי החומרה שלהם, עכשיו כשכל אחד יכול לכתוב קושחה.",
-      "url": "https://gizmodo.com/fujifilm-firmware-vibe-code-warranty-2000852302",
-      "source": "Gizmodo",
-      "image": "https://gizmodo.com/app/uploads/2026/12/Fujifilm-X-T6-hands-on-19-1200x675.jpg",
-      "added_at": "2026-12-14T18:55:00+02:00"
-    },
-    {
       "title": "Google מכניסה את TensorFlow למצב תחזוקה: אין יותר פיצ'רים חדשים",
       "summary": "עם שחרור TensorFlow 2.22 הודיעה Google שהספרייה תקבל מעכשיו רק תיקוני באגים קריטיים ואבטחה, והמליצה לעבור ל-Keras עם JAX או PyTorch, ול-LiteRT במקום TensorFlow Lite. זה למעשה סוף עידן: PyTorch ניצחה במלחמת הספריות, ומי שעדיין מחזיק קוד TensorFlow צריך להתחיל לתכנן הגירה.",
       "url": "https://www.techzine.eu/news/applications/146514/google-ends-tensorflow-development-after-losing-out-to-pytorch/",
       "source": "Techzine",
       "added_at": "2026-12-14T18:55:00+02:00"
-    },
-    {
-      "title": "דריו אמודיי ב-60 Minutes: \"לא צריך לעצור את המכונית\", אבל כן להאט",
-      "summary": "מנכ\"ל Anthropic אמר בראיון ל-CBS שבינה מלאכותית אינה צפויה כמו תוכנה רגילה ולכן התעשייה צריכה תרבות בטיחות כמו בתרופות, ותמך במעקות בטיחות ובהאטת השיפור העצמי של מודלים ל\"קצב אנושי\" במקום עצירה מלאה. הוא גם קרא לארה\"ב לשמור על היתרון מול סין, והביע תקווה שבקרות הייצוא על שבבים יעזרו להגיע להסכמות בטיחות עם בייג'ינג.",
-      "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
-      "source": "CBS News",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/2e28a4f8-ff68-4a0b-9510-49c513252fdf/thumbnail/1200x630/7d88b778a1ab51a14d8b6a74484eca25/dario-amodei-video-takeaways.jpg",
-      "added_at": "2026-12-14T12:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "טראמפ הכריז בפסגת G20 על הפסקת אש מלאה בין רוסיה לאוקראינה בחג המולד",
+      "summary": "לפי טראמפ, ההפסקה תחול בין 24 ל-26 בדצמבר, משרד ההגנה הרוסי אמר שהיא תעצור את כל ההפגזות והתקיפות האוויריות, וזלנסקי אישר אותה וקרא לה הזדמנות לדבר על שלום.",
+      "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
+      "source": "ABC News",
+      "image": "https://i.abcnewsfe.com/a/f0f026cc-d55d-4709-b554-698f93c150cc/g20-summit-21-gty-gmh-261214_1797265639307_hpMain_16x9.jpg?w=1600",
+      "added_at": "2026-12-15T12:54:00+02:00"
+    },
+    {
+      "title": "רעידת אדמה בצפון-מערב סין: לפחות 62 הרוגים",
+      "summary": "רעידה בעוצמה 5.8 פגעה במחוז גאנסו מוקדם בבוקר יום שני, יותר מ-120 בני אדם נפצעו ויותר מ-6,300 בתים נפגעו או נהרסו.",
+      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1f671e-1797220126.jpg?resize=1200%2C675",
+      "added_at": "2026-12-15T12:54:00+02:00"
+    },
     {
       "title": "ממשלת אייזנקוט אישרה ועדת חקירה ממלכתית ל-7 באוקטובר",
       "summary": "הממשלה החדשה אישרה פה אחד ועדה ממלכתית בת חמישה חברים שתבדוק את החלטות הדרג המדיני והצבאי מאז מבצע צוק איתן ועד המלחמה, עם דוח ביניים תוך שנה, בעוד הליכוד מכנה אותה מוטה.",
@@ -170,22 +186,6 @@
       "source": "The Standard (Reuters)",
       "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/95a02f080efc55844cf83568294e4d26/2026-12/2026-12-14T144937Z_1626674135_RC2Q7PAV8TIG_RTRMADP_3_ISRAEL-POLITICS.JPG",
       "added_at": "2026-12-15T06:54:00+02:00"
-    },
-    {
-      "title": "פסגת G20 נפתחה במיאמי: 34 משלחות, ושי ג'ינפינג כבר נחת",
-      "summary": "טראמפ פתח את הפסגה במתחם Doral עם 34 משלחות, קרא לסעודיה להצטרף להסכמי אברהם, והבית הלבן אומר שהוא קרוב להסכם סחר, בעוד שי ג'ינפינג נחת לקראת ארוחה עם טראמפ ביום שלישי.",
-      "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/",
-      "source": "CBS Miami",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/14/b95da1dc-2cc9-4ec3-aa11-c18942976489/thumbnail/1200x630/a276db2d4af508ca02af8fab5c785676/e67fd6b42bd83ed058042ed0a5dc1140.jpg",
-      "added_at": "2026-12-14T18:55:00+02:00"
-    },
-    {
-      "title": "טראמפ: ארה\"ב \"עשויה לעבור להתקפה ולגמור עם זה\" מול איראן",
-      "summary": "טראמפ הודיע שיטיל וטו על כל חוק תקציב ביטחון שיגביל פעולות נגד איראן, ואמר שארה\"ב עשויה לעבור להתקפה ו\"לגמור עם הכל\", ובמקביל החות'ים שיגרו ארבעה טילים לעבר מאריב שבתימן.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-14T06:58:00+02:00"
     }
   ],
   "ai_notes": []
