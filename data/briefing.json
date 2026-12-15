@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T12:54:00+02:00",
+  "last_updated": "2026-12-15T18:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -96,9 +96,37 @@
     {
       "date": "2026-12-14",
       "rate": 3.314
+    },
+    {
+      "date": "2026-12-15",
+      "rate": 3.356
     }
   ],
   "tech_news": [
+    {
+      "title": "Nvidia עוצרת משלוחים לסין של שבבי AI שעומדים בכללי הייצוא האמריקאיים",
+      "summary": "לפי Reuters, Nvidia הודיעה ללקוחות בסין שהיא משעה משלוחים של ארבעה שבבים שתוכננו במיוחד כדי לעמוד במגבלות הייצוא, בהם L20, RTX Pro 5000 ו-RTX Pro 6000D, וביטלה גם משלוחי RTX Pro 5500 שתוכננו לדצמבר. זה היפוך חד באסטרטגיה של החברה בסין, בדיוק כשההכנסות משם זינקו ל-11.05 מיליארד דולר ברבעון האחרון, על רקע לחץ גובר בוושינגטון בטענה ששבבים מוברחים לסין.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
+      "source": "Reuters (Yahoo Finance)",
+      "image": "https://s.yimg.com/lo/mysterio/api/c9ce0a0c12db328dd0507e83c454377736f73730747a184f4f66fa7a64466771/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fe01617857cf366f7ccc9eaba34589855.jpg_up.jpg",
+      "added_at": "2026-12-15T18:55:00+02:00"
+    },
+    {
+      "title": "App Store מאפשר מעכשיו לקנות מנוי לאפליקציה לקבוצה שלמה",
+      "summary": "Apple השיקה את Group Purchases: רכישה אחת בתוך האפליקציה שכוללת כמה מושבים במנוי, לקבוצות של עד 100 איש, עם אפשרות להעביר מושב כשחבר צוות מתחלף. הפיצ'ר מופעל כברירת מחדל למפתחים, ולצדו הגיעה גם אפשרות App Replacement להעברת משתמשים מאפליקציה ישנה לחדשה. זה צעד של Apple לעבר השוק העסקי, בזמן שצמיחת הכנסות השירותים שלה מאטה.",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/12/app-of-the-year.jpg?resize=1200,722",
+      "added_at": "2026-12-15T18:55:00+02:00"
+    },
+    {
+      "title": "Oracle מכרה מחדש, בפרמיה של 12%, את אשכול ה-GPU ש-Microsoft נטשה",
+      "summary": "בשיחת הדוחות אישרה Oracle ש-Microsoft ביטלה חוזה גדול לשימוש בענן שלה, אבל לדבריה אשכול ה-GPU שהתפנה נמכר ללקוח חדש במחיר גבוה ב-12% וחזר לפעול תוך כשש וחצי שעות. החברה דיווחה גם על חוזים חדשים בהיקף 42 מיליארד דולר ברבעון, נתון שמחזק את הטענה שהביקוש לכוח מחשוב ל-AI עדיין עולה על ההיצע.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/dollar-signs-data-center.png?w=1024",
+      "added_at": "2026-12-15T18:55:00+02:00"
+    },
     {
       "title": "גל פריצות מבוסס AI פגע בעשרות אתרי ממשל אמריקאיים דרך חולשה בשרתי Microsoft",
       "summary": "תוקפים ניצלו את NemesIIS (CVE-2026-142748), חולשה בתוכנת שרת הווב של Microsoft שמאפשרת השתלטות בלי סיסמה, בעזרת Artex, כלי קוד פתוח שמבצע מתקפות באופן אוטומטי בעזרת AI. לפי חברות האבטחה, לפחות 80 מערכות ממשל הותקפו, ובהן דומיינים של NASA ומשרד האנרגיה, אף ש-Microsoft הוציאה תיקון חירום כבר ב-8 בדצמבר. זה מראה כמה מהר AI מקצר את הזמן בין פרסום חולשה לניצול המוני שלה.",
@@ -138,31 +166,17 @@
       "source": "9to5Mac",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-hero.jpg?quality=82&strip=all&resize=1200,628",
       "added_at": "2026-12-15T06:54:00+02:00"
-    },
-    {
-      "title": "DeepSeek משחררת את V4.1-Flash: מודל פתוח ברישיון MIT",
-      "summary": "DeepSeek פרסמה את V4.1-Flash-1214, מודל MoE של כ-550 מיליארד פרמטרים ברישיון MIT, עם שיפורים מתונים במדדים ובעיקר בקוד. לפי Interconnects הוא צפוי להיות המודל הפתוח השני או השלישי בחוזקו, אבל עדיין מפגר אחרי המודלים הסגורים במשימות מדעיות.",
-      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-      "source": "Interconnects",
-      "added_at": "2026-12-15T06:54:00+02:00"
-    },
-    {
-      "title": "תקלה עולמית השביתה את Instagram, WhatsApp ו-Facebook",
-      "summary": "הבוקר, החל מסביבות 06:45 שעון ישראל, משתמשים ברחבי העולם דיווחו שלא הצליחו להתחבר ל-Instagram ול-Facebook ושהודעות WhatsApp נתקעו, וב-Downdetector נרשמו יותר מ-34 אלף דיווחים מארה\"ב לבדה בחצי השעה הראשונה. השירותים חזרו לפעול בהמשך, אבל Meta לא מסרה מה גרם לתקלה, שפגעה גם בכלי העסקים שלה כמו WhatsApp Business ו-Ads Manager.",
-      "url": "https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/03/31/44/1200x675_cmsv2_d270f919-6474-5006-839c-97bcdac49a56-10033144.jpg",
-      "added_at": "2026-12-14T18:55:00+02:00"
-    },
-    {
-      "title": "Google מכניסה את TensorFlow למצב תחזוקה: אין יותר פיצ'רים חדשים",
-      "summary": "עם שחרור TensorFlow 2.22 הודיעה Google שהספרייה תקבל מעכשיו רק תיקוני באגים קריטיים ואבטחה, והמליצה לעבור ל-Keras עם JAX או PyTorch, ול-LiteRT במקום TensorFlow Lite. זה למעשה סוף עידן: PyTorch ניצחה במלחמת הספריות, ומי שעדיין מחזיק קוד TensorFlow צריך להתחיל לתכנן הגירה.",
-      "url": "https://www.techzine.eu/news/applications/146514/google-ends-tensorflow-development-after-losing-out-to-pytorch/",
-      "source": "Techzine",
-      "added_at": "2026-12-14T18:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "קולומביה ניתקה את היחסים הדיפלומטיים עם קובה וניקרגואה",
+      "summary": "הנשיא החדש אבלרדו דה לה אספריה, שנתמך על ידי טראמפ, נתן לדיפלומטים של שתי המדינות 24 שעות לעזוב, שלושה חודשים אחרי שקולומביה ניתקה את היחסים גם עם איראן.",
+      "url": "https://www.euronews.com/2026/12/15/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-president-de-la-espriella-says",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/03/50/56/1200x675_cmsv2_24f09f19-611c-5540-a196-4f402381865c-10035056.jpg",
+      "added_at": "2026-12-15T18:55:00+02:00"
+    },
     {
       "title": "טראמפ הכריז בפסגת G20 על הפסקת אש מלאה בין רוסיה לאוקראינה בחג המולד",
       "summary": "לפי טראמפ, ההפסקה תחול בין 24 ל-26 בדצמבר, משרד ההגנה הרוסי אמר שהיא תעצור את כל ההפגזות והתקיפות האוויריות, וזלנסקי אישר אותה וקרא לה הזדמנות לדבר על שלום.",
@@ -178,15 +192,13 @@
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1f671e-1797220126.jpg?resize=1200%2C675",
       "added_at": "2026-12-15T12:54:00+02:00"
-    },
-    {
-      "title": "ממשלת אייזנקוט אישרה ועדת חקירה ממלכתית ל-7 באוקטובר",
-      "summary": "הממשלה החדשה אישרה פה אחד ועדה ממלכתית בת חמישה חברים שתבדוק את החלטות הדרג המדיני והצבאי מאז מבצע צוק איתן ועד המלחמה, עם דוח ביניים תוך שנה, בעוד הליכוד מכנה אותה מוטה.",
-      "url": "https://www.thestandard.com.hk/world/article/351380/Israels-new-govt-launches-inquiry-into-Oct-7-security-lapses",
-      "source": "The Standard (Reuters)",
-      "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/95a02f080efc55844cf83568294e4d26/2026-12/2026-12-14T144937Z_1626674135_RC2Q7PAV8TIG_RTRMADP_3_ISRAEL-POLITICS.JPG",
-      "added_at": "2026-12-15T06:54:00+02:00"
     }
   ],
-  "ai_notes": []
+  "ai_notes": [
+    {
+      "text": "הדולר קפץ היום ב-1.27% ל-3.356 שקל, קרוב לשיא השנתי של 3.38 מסוף נובמבר ובערך 18% מעל השפל של מאי. הסיבה העיקרית היא העלאת הריבית של הפד ל-4%-4.25%, שהופכת את הפער מול הריבית בישראל (3.25%) לרחב יותר. אם אתה מתכנן הוצאה גדולה בדולרים, שווה לעקוב בימים הקרובים.",
+      "reason": "קפיצה של יותר מ-1% ביום בדולר",
+      "added_at": "2026-12-15T18:55:00+02:00"
+    }
+  ]
 }
