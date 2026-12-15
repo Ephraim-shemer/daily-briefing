@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T18:55:00+02:00",
+  "last_updated": "2026-12-15T06:54:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -100,6 +100,37 @@
   ],
   "tech_news": [
     {
+      "title": "OpenAI משיקה את Skydive: ChatGPT ל-Mac שרואה את המסך ומפעיל את המחשב בקול",
+      "summary": "הטכנולוגיה החדשה, שמובנית באפליקציית ChatGPT ל-Mac, רואה מה שעל המסך, מקשיבה לדיבור ומבצעת פעולות במחשב, ולפי OpenAI היא מהירה פי 17 לפחות משיטת ה-computer use הקודמת שלה (במבחן אחד זמן משימה ממוצע ירד מכ-11 דקות לכ-2). בשלב ראשון היא זמינה רק למנויי Pro ו-Business Premium, ומעלה שאלות פרטיות ואבטחה ברורות כשבינה מלאכותית שולטת במחשב.",
+      "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
+      "source": "Axios",
+      "image": "https://images.axios.com/ZQayBDl80m-Hj2MCWkokvLPDMtQ=/0x0:3840x2160/1366x768/2026/12/14/1797265957756.png",
+      "added_at": "2026-12-15T06:54:00+02:00"
+    },
+    {
+      "title": "Google משיקה סוכן Gemini חינמי שמתקשר, קונה ומנהל את Gmail ו-Calendar",
+      "summary": "לשונית Agent חדשה ב-Gemini פועלת כשיחה מתמשכת: הסוכן שולח תדריך בוקר והתראות דחופות, משתמש ב-Gmail, Photos, Calendar ו-Drive, גולש באינטרנט, ובארה\"ב גם מתקשר לעסקים וקונה עם Google Pay בתקציב שהמשתמש קובע. הוא חינמי ומתחיל להגיע לארה\"ב, קנדה, אוסטרליה ודרום קוריאה, וההרחבה למדינות נוספות מתוכננת לתחילת השנה הבאה.",
+      "url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
+      "source": "9to5Google",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-1.jpg?quality=82&strip=all&resize=1200,628",
+      "added_at": "2026-12-15T06:54:00+02:00"
+    },
+    {
+      "title": "iOS 27.3 יצא: אפליקציית Health חדשה ופעולות חדשות ל-Siri",
+      "summary": "Apple שחררה את iOS 27.3 עם אפליקציית Health שעוצבה מחדש (לשוניות Insights, Longevity ו-Browse, דורשת מכשיר עם Apple Intelligence), ו-Siri שיודעת עכשיו לתזמן, לערוך ולבטל שליחת הודעות. יש גם Adaptive Dark Mode ב-Safari, שיפורים ל-iPhone Duo ומגבלות שימוש חדשות לפיצ'רי ה-AI המתקדמים של Siri.",
+      "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/",
+      "source": "9to5Mac",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-hero.jpg?quality=82&strip=all&resize=1200,628",
+      "added_at": "2026-12-15T06:54:00+02:00"
+    },
+    {
+      "title": "DeepSeek משחררת את V4.1-Flash: מודל פתוח ברישיון MIT",
+      "summary": "DeepSeek פרסמה את V4.1-Flash-1214, מודל MoE של כ-550 מיליארד פרמטרים ברישיון MIT, עם שיפורים מתונים במדדים ובעיקר בקוד. לפי Interconnects הוא צפוי להיות המודל הפתוח השני או השלישי בחוזקו, אבל עדיין מפגר אחרי המודלים הסגורים במשימות מדעיות.",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "source": "Interconnects",
+      "added_at": "2026-12-15T06:54:00+02:00"
+    },
+    {
       "title": "תקלה עולמית השביתה את Instagram, WhatsApp ו-Facebook",
       "summary": "הבוקר, החל מסביבות 06:45 שעון ישראל, משתמשים ברחבי העולם דיווחו שלא הצליחו להתחבר ל-Instagram ול-Facebook ושהודעות WhatsApp נתקעו, וב-Downdetector נרשמו יותר מ-34 אלף דיווחים מארה\"ב לבדה בחצי השעה הראשונה. השירותים חזרו לפעול בהמשך, אבל Meta לא מסרה מה גרם לתקלה, שפגעה גם בכלי העסקים שלה כמו WhatsApp Business ו-Ads Manager.",
       "url": "https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage",
@@ -129,41 +160,17 @@
       "source": "CBS News",
       "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/2e28a4f8-ff68-4a0b-9510-49c513252fdf/thumbnail/1200x630/7d88b778a1ab51a14d8b6a74484eca25/dario-amodei-video-takeaways.jpg",
       "added_at": "2026-12-14T12:55:00+02:00"
-    },
-    {
-      "title": "מייסד-שותף של SMIC: סין מפגרת 5-6 שנים אחרי TSMC, והפער גדל",
-      "summary": "שיה ז'יפנג, ממייסדי יצרנית השבבים הגדולה בסין, אמר ל-Tencent News שהפער מול TSMC גדל משנה אחת בשיאו לחמש-שש שנים, בגלל מגבלות הייצוא שמונעות מסין מכונות EUV של ASML. הוא גם העריך שמחסור הזיכרון יימשך עשור, ושרוב סטארטאפי שבבי ה-AI הסיניים הם בועה שרק שניים-שלושה מהם ישרדו.",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
-      "source": "Tom's Hardware",
-      "image": "https://cdn.mos.cms.futurecdn.net/RSn2ANs3fmrEwYFfVNm3fg-1811-80.jpg",
-      "added_at": "2026-12-14T12:55:00+02:00"
-    },
-    {
-      "title": "דיווח: Baidu אימנה מודל AI על 6,144 שבבי Nvidia B300 שאסורים לייצוא לסין",
-      "summary": "לפי Tom's Hardware, שורות שנמחקו מדיווחי באגים ב-GitHub של PaddlePaddle מראות ש-ERNIE-5.5-Omni-Flash אומן על 768 שרתים של שבבי \"B30Z\", וסימנים טכניים מרמזים שזה כינוי ל-B300 של Nvidia, שמכירתו לסין אסורה. מדובר בפי שלושה מהשבבים ש-DeepSeek השתמשה בהם לאימון V3, אבל עדיין לא ברור איפה השבבים נמצאים, ושכירת שרתים בחו\"ל אינה בהכרח הפרה.",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
-      "source": "Tom's Hardware",
-      "image": "https://cdn.mos.cms.futurecdn.net/HyjkjW3DdAhTdeC82Qiz7Q-2062-80.jpg",
-      "added_at": "2026-12-14T06:58:00+02:00"
-    },
-    {
-      "title": "שני שלישים ממרכזי הנתונים המתוכננים בטקסס עוד בלי לקוח",
-      "summary": "ביקורת של מפעיל רשת החשמל ERCOT מצאה ש-286 מתוך 429 בקשות חיבור של מרכזי נתונים גדולים עדיין לא מצאו לקוח, ו-Wood Mackenzie מעריכה שכשני שלישים מהחשמל שמרכזי AI ביקשו לא ינוצל בפועל. פרויקטים \"רפאים\" כאלה מקשים על תכנון הרשת ועלולים לייקר את החשמל לצרכנים הביתיים.",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
-      "source": "Tom's Hardware",
-      "image": "https://cdn.mos.cms.futurecdn.net/rqn39aj9hMqYUZdPPwgxYd-2000-80.jpg",
-      "added_at": "2026-12-14T06:58:00+02:00"
-    },
-    {
-      "title": "NemesIIS: חולשה קריטית ב-ASP.NET מנוצלת בהמוניה, ותוקפים מחפשים מפתחות עם סוכן AI",
-      "summary": "לפי Microsoft, תוקפים מנצלים את CVE-2026-142748 ב-ASP.NET הקלאסי על .NET Framework (כולל Exchange ו-SharePoint) כדי להריץ קוד בבקשה אחת, ואז משתמשים בפריימוורק ARTEX מבוסס AI כדי לסרוק את השרתים אחרי machine keys, סיסמאות למסדי נתונים וסודות אחרים. מי שמנהל שרתי IIS צריך להתקין גם את עדכון .NET מיום שלישי וגם את עדכון החירום של Windows מיום חמישי (CVE-2026-105519), לאתחל את השרת, ואם יש חשד לפריצה להחליף את ה-machine keys, כי עדכון לבדו לא מבטל גישה שהושגה עם מפתחות גנובים.",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "source": "The Hacker News",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
-      "added_at": "2026-12-13T18:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "ממשלת אייזנקוט אישרה ועדת חקירה ממלכתית ל-7 באוקטובר",
+      "summary": "הממשלה החדשה אישרה פה אחד ועדה ממלכתית בת חמישה חברים שתבדוק את החלטות הדרג המדיני והצבאי מאז מבצע צוק איתן ועד המלחמה, עם דוח ביניים תוך שנה, בעוד הליכוד מכנה אותה מוטה.",
+      "url": "https://www.thestandard.com.hk/world/article/351380/Israels-new-govt-launches-inquiry-into-Oct-7-security-lapses",
+      "source": "The Standard (Reuters)",
+      "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/95a02f080efc55844cf83568294e4d26/2026-12/2026-12-14T144937Z_1626674135_RC2Q7PAV8TIG_RTRMADP_3_ISRAEL-POLITICS.JPG",
+      "added_at": "2026-12-15T06:54:00+02:00"
+    },
     {
       "title": "פסגת G20 נפתחה במיאמי: 34 משלחות, ושי ג'ינפינג כבר נחת",
       "summary": "טראמפ פתח את הפסגה במתחם Doral עם 34 משלחות, קרא לסעודיה להצטרף להסכמי אברהם, והבית הלבן אומר שהוא קרוב להסכם סחר, בעוד שי ג'ינפינג נחת לקראת ארוחה עם טראמפ ביום שלישי.",
@@ -179,14 +186,6 @@
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=1920%2C1440",
       "added_at": "2026-12-14T06:58:00+02:00"
-    },
-    {
-      "title": "סרביה: לפחות 13 הרוגים ויותר מ-1,700 פצועים בפיצוצים במפעל חומרי נפץ",
-      "summary": "סדרת פיצוצים במפעל Prva Iskra בעיירה באריץ' ליד בלגרד הובילה לפינוי כל 6,000 התושבים, והרשויות בודקות את כל האפשרויות, כולל חבלה.",
-      "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
-      "source": "CBS News",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/12/c2e8910e-c05d-4954-bcc5-a8e66342906c/thumbnail/1200x630/bbd4d05df47d372f85e7ec2887e69763/ap26346351201244.jpg",
-      "added_at": "2026-12-13T18:55:00+02:00"
     }
   ],
   "ai_notes": []
