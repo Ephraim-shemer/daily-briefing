@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T18:55:00+02:00",
+  "last_updated": "2026-12-16T06:52:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -104,6 +104,30 @@
   ],
   "tech_news": [
     {
+      "title": "מדינות האיחוד האירופי אישרו את מערכת הנהיגה המסייעת של Tesla",
+      "summary": "ועדת הרכב הטכנית של האיחוד אישרה ברוב מיוחד את Tesla Assisted Driving, הגרסה האירופית של FSD (Supervised), אחרי ש-Tesla שינתה את השם, הגבילה את החריגה מהמהירות המותרת ל-10% והוסיפה חובת ידיים על ההגה מעל 130 קמ\"ש. הנציבות צפויה לפרסם את ההחלטה הרשמית בינואר, ואז המערכת תגיע גם ל-15 מדינות שעוד לא אישרו אותה, בהן גרמניה וצרפת, במנוי של 99 יורו לחודש ולרכבים עם HW4 בלבד.",
+      "url": "https://teslant.com/en/news/eu-member-states-approve-tesla-assisted-driving-tcmv-2026-12",
+      "source": "TeslAnt",
+      "image": "https://images.teslant.com/article/1790371119298827824.jpg",
+      "added_at": "2026-12-16T06:52:00+02:00"
+    },
+    {
+      "title": "חוקר פרסם חולשת zero-day לא מתוקנת ב-iOS שמאפשרת לאפליקציה לקרוא נתונים של אפליקציות אחרות",
+      "summary": "החולשה, שזכתה לשם hotd0g, מאפשרת לאפליקציה זדונית לצאת מה-sandbox ולקרוא ולשנות נתונים של אפליקציות אחרות, ולדברי החוקר היא קיימת מ-iOS 15 ועד ה-RC של iOS 27.3. הוא דיווח עליה ל-Apple ביולי ופרסם אחרי כחמישה חודשים בלי תיקון. היא דורשת שאפליקציה כבר תותקן במכשיר ולא ידוע על ניצול בפועל, אבל עד שיגיע עדכון כדאי להיזהר מאפליקציות לא מוכרות.",
+      "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/",
+      "source": "CyberInsider",
+      "image": "https://cyberinsider.com/wp-content/uploads/2026/12/iOS-zero-day-lets-apps-escape-sandbox-and-access-private-data.jpg",
+      "added_at": "2026-12-16T06:52:00+02:00"
+    },
+    {
+      "title": "Google משיקה את Lyria 4: מודל מוזיקה שמתכנן את מבנה השיר לפני שהוא מלחין",
+      "summary": "לפני יצירת האודיו, Lyria 4 בונה מתווה עם קצב, כלים, מעברים ומילים לכל חלק, ומפיק שירים באורך של עד חמש דקות. אפשר להעלות לו לופ תופים או מנגינה מזומזמת כנקודת מוצא, לשכתב קטע אחד בלי לגעת בשאר ולתרגם מילים לשש שפות תוך שמירה על קול הזמר. הוא זמין כבר ב-Flow Music וב-Gemini API, ובתצוגה מוקדמת למנויי AI Ultra באפליקציית Gemini.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "source": "Google Blog",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+      "added_at": "2026-12-16T06:52:00+02:00"
+    },
+    {
       "title": "Nvidia עוצרת משלוחים לסין של שבבי AI שעומדים בכללי הייצוא האמריקאיים",
       "summary": "לפי Reuters, Nvidia הודיעה ללקוחות בסין שהיא משעה משלוחים של ארבעה שבבים שתוכננו במיוחד כדי לעמוד במגבלות הייצוא, בהם L20, RTX Pro 5000 ו-RTX Pro 6000D, וביטלה גם משלוחי RTX Pro 5500 שתוכננו לדצמבר. זה היפוך חד באסטרטגיה של החברה בסין, בדיוק כשההכנסות משם זינקו ל-11.05 מיליארד דולר ברבעון האחרון, על רקע לחץ גובר בוושינגטון בטענה ששבבים מוברחים לסין.",
       "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
@@ -142,33 +166,17 @@
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
       "added_at": "2026-12-15T12:54:00+02:00"
-    },
-    {
-      "title": "OpenAI משיקה את Skydive: ChatGPT ל-Mac שרואה את המסך ומפעיל את המחשב בקול",
-      "summary": "הטכנולוגיה החדשה, שמובנית באפליקציית ChatGPT ל-Mac, רואה מה שעל המסך, מקשיבה לדיבור ומבצעת פעולות במחשב, ולפי OpenAI היא מהירה פי 17 לפחות משיטת ה-computer use הקודמת שלה (במבחן אחד זמן משימה ממוצע ירד מכ-11 דקות לכ-2). בשלב ראשון היא זמינה רק למנויי Pro ו-Business Premium, ומעלה שאלות פרטיות ואבטחה ברורות כשבינה מלאכותית שולטת במחשב.",
-      "url": "https://www.axios.com/2026/12/14/openai-skydive-speech-computing",
-      "source": "Axios",
-      "image": "https://images.axios.com/ZQayBDl80m-Hj2MCWkokvLPDMtQ=/0x0:3840x2160/1366x768/2026/12/14/1797265957756.png",
-      "added_at": "2026-12-15T06:54:00+02:00"
-    },
-    {
-      "title": "Google משיקה סוכן Gemini חינמי שמתקשר, קונה ומנהל את Gmail ו-Calendar",
-      "summary": "לשונית Agent חדשה ב-Gemini פועלת כשיחה מתמשכת: הסוכן שולח תדריך בוקר והתראות דחופות, משתמש ב-Gmail, Photos, Calendar ו-Drive, גולש באינטרנט, ובארה\"ב גם מתקשר לעסקים וקונה עם Google Pay בתקציב שהמשתמש קובע. הוא חינמי ומתחיל להגיע לארה\"ב, קנדה, אוסטרליה ודרום קוריאה, וההרחבה למדינות נוספות מתוכננת לתחילת השנה הבאה.",
-      "url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
-      "source": "9to5Google",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-agent-cover-1.jpg?quality=82&strip=all&resize=1200,628",
-      "added_at": "2026-12-15T06:54:00+02:00"
-    },
-    {
-      "title": "iOS 27.3 יצא: אפליקציית Health חדשה ופעולות חדשות ל-Siri",
-      "summary": "Apple שחררה את iOS 27.3 עם אפליקציית Health שעוצבה מחדש (לשוניות Insights, Longevity ו-Browse, דורשת מכשיר עם Apple Intelligence), ו-Siri שיודעת עכשיו לתזמן, לערוך ולבטל שליחת הודעות. יש גם Adaptive Dark Mode ב-Safari, שיפורים ל-iPhone Duo ומגבלות שימוש חדשות לפיצ'רי ה-AI המתקדמים של Siri.",
-      "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/",
-      "source": "9to5Mac",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-hero.jpg?quality=82&strip=all&resize=1200,628",
-      "added_at": "2026-12-15T06:54:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "מרוקו מינתה לראשונה שגרירה בישראל",
+      "summary": "המלך מוחמד השישי מינה את הדיפלומטית זינב בנטהילה, וכך הנציגות המרוקאית בישראל עולה מלשכת קישור לשגרירות מלאה במסגרת הסכמי אברהם.",
+      "url": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/03/45/65/1200x675_cmsv2_6911f7d0-8f3d-5497-8474-b91b032d26c6-10034565.jpg",
+      "added_at": "2026-12-16T06:52:00+02:00"
+    },
     {
       "title": "קולומביה ניתקה את היחסים הדיפלומטיים עם קובה וניקרגואה",
       "summary": "הנשיא החדש אבלרדו דה לה אספריה, שנתמך על ידי טראמפ, נתן לדיפלומטים של שתי המדינות 24 שעות לעזוב, שלושה חודשים אחרי שקולומביה ניתקה את היחסים גם עם איראן.",
@@ -183,14 +191,6 @@
       "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
       "source": "ABC News",
       "image": "https://i.abcnewsfe.com/a/f0f026cc-d55d-4709-b554-698f93c150cc/g20-summit-21-gty-gmh-261214_1797265639307_hpMain_16x9.jpg?w=1600",
-      "added_at": "2026-12-15T12:54:00+02:00"
-    },
-    {
-      "title": "רעידת אדמה בצפון-מערב סין: לפחות 62 הרוגים",
-      "summary": "רעידה בעוצמה 5.8 פגעה במחוז גאנסו מוקדם בבוקר יום שני, יותר מ-120 בני אדם נפצעו ויותר מ-6,300 בתים נפגעו או נהרסו.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1f671e-1797220126.jpg?resize=1200%2C675",
       "added_at": "2026-12-15T12:54:00+02:00"
     }
   ],
