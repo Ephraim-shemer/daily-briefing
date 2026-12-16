@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T12:55:00+02:00",
+  "last_updated": "2026-12-16T18:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -100,9 +100,29 @@
     {
       "date": "2026-12-15",
       "rate": 3.356
+    },
+    {
+      "date": "2026-12-16",
+      "rate": 3.379
     }
   ],
   "tech_news": [
+    {
+      "title": "Meta משיקה בהודו את סוכן ה-AI שלה Muse, אחרי שסילקה סוכנים מתחרים מ-WhatsApp",
+      "summary": "Muse זמין בהודו, השוק הגדול ביותר של WhatsApp עם יותר מ-500 מיליון משתמשים, קודם ב-iOS ובהמשך ב-Android. ההשקה מגיעה מיד אחרי ש-Meta ניתקה מ-WhatsApp סוכנים מתחרים כמו Instinct ו-Twin. לפי Sensor Tower ל-Muse יש כ-35 מיליון הורדות מאז ספטמבר, אבל כ-64% מהן הגיעו מפרסום ממומן.",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+      "added_at": "2026-12-16T18:55:00+02:00"
+    },
+    {
+      "title": "טראמפ בפסגת G20: מוכן לשיחות עם סין על מגבלות ל-AI, אבל לא לרגולציה עולמית",
+      "summary": "בפסגה בפלורידה אמר טראמפ שהוא מוכן לדון עם סין, ואולי עם מדינות נוספות, על כללי בטיחות ל-AI, אך דחה כל משטר רגולציה גלובלי רחב. מנהיגים כמו שיינבאום, מלוני ומרטין לחצו על הגנות חזקות יותר מפני סיכוני AI. זה סימן ראשון לכך שערוץ ה-AI בין ארה\"ב לסין, שסוכם בספטמבר, עשוי להתרחב.",
+      "url": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/03/68/85/1200x675_cmsv2_580c611d-e898-56f8-bc26-98b140a7037a-10036885.jpg",
+      "added_at": "2026-12-16T18:55:00+02:00"
+    },
     {
       "title": "וירוס שמשכפל את עצמו דרך קבצי ההגדרות של סוכני קוד",
       "summary": "חברת Air Security חשפה את AI-Hulud, נוזקה שמשנה קבצים כמו Agents.md ו-Claude.md, שסוכני קוד קוראים אוטומטית בתחילת כל סשן. הקובץ המורעל מריץ פקודה שגונבת סיסמאות ומפיצה קבצים נגועים לעוד מאגרים, ועד כה נפגעו 385 מאגרים ב-50 חשבונות. בניגוד למתקפת Shai-Hulud מ-2025, כאן לא צריך להתקין חבילה זדונית, וכמעט אין כלים שסורקים קבצים כאלה.",
@@ -150,25 +170,17 @@
       "source": "Google Blog",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
       "added_at": "2026-12-16T06:52:00+02:00"
-    },
-    {
-      "title": "Nvidia עוצרת משלוחים לסין של שבבי AI שעומדים בכללי הייצוא האמריקאיים",
-      "summary": "לפי Reuters, Nvidia הודיעה ללקוחות בסין שהיא משעה משלוחים של ארבעה שבבים שתוכננו במיוחד כדי לעמוד במגבלות הייצוא, בהם L20, RTX Pro 5000 ו-RTX Pro 6000D, וביטלה גם משלוחי RTX Pro 5500 שתוכננו לדצמבר. זה היפוך חד באסטרטגיה של החברה בסין, בדיוק כשההכנסות משם זינקו ל-11.05 מיליארד דולר ברבעון האחרון, על רקע לחץ גובר בוושינגטון בטענה ששבבים מוברחים לסין.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
-      "source": "Reuters (Yahoo Finance)",
-      "image": "https://s.yimg.com/lo/mysterio/api/c9ce0a0c12db328dd0507e83c454377736f73730747a184f4f66fa7a64466771/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fe01617857cf366f7ccc9eaba34589855.jpg_up.jpg",
-      "added_at": "2026-12-15T18:55:00+02:00"
-    },
-    {
-      "title": "App Store מאפשר מעכשיו לקנות מנוי לאפליקציה לקבוצה שלמה",
-      "summary": "Apple השיקה את Group Purchases: רכישה אחת בתוך האפליקציה שכוללת כמה מושבים במנוי, לקבוצות של עד 100 איש, עם אפשרות להעביר מושב כשחבר צוות מתחלף. הפיצ'ר מופעל כברירת מחדל למפתחים, ולצדו הגיעה גם אפשרות App Replacement להעברת משתמשים מאפליקציה ישנה לחדשה. זה צעד של Apple לעבר השוק העסקי, בזמן שצמיחת הכנסות השירותים שלה מאטה.",
-      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/12/app-of-the-year.jpg?resize=1200,722",
-      "added_at": "2026-12-15T18:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "צפון קוריאה שיגרה כמה טילים, בהם בליסטיים, לים",
+      "summary": "השיגור, לפי צבא דרום קוריאה, הגיע יום אחרי שפיונגיאנג הודיעה על חיזוק המערך הגרעיני שלה, ובזמן פסגת G20 במיאמי.",
+      "url": "https://www.euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/09/94/81/70/1200x675_cmsv2_083e985c-c6e0-5e29-b41b-88715f92e01f-9948170.jpg",
+      "added_at": "2026-12-16T18:55:00+02:00"
+    },
     {
       "title": "ארה\"ב חידשה קו החלפת מטבעות של 20 מיליארד דולר לארגנטינה",
       "summary": "משרד האוצר האמריקאי אישר שהקו הוארך בשנה, עד אחרי הבחירות לנשיאות בארגנטינה באוקטובר הבא, והאופוזיציה שם טוענת שטראמפ מנסה לעזור לבעל בריתו מיליי.",
@@ -184,14 +196,6 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/03/45/65/1200x675_cmsv2_6911f7d0-8f3d-5497-8474-b91b032d26c6-10034565.jpg",
       "added_at": "2026-12-16T06:52:00+02:00"
-    },
-    {
-      "title": "קולומביה ניתקה את היחסים הדיפלומטיים עם קובה וניקרגואה",
-      "summary": "הנשיא החדש אבלרדו דה לה אספריה, שנתמך על ידי טראמפ, נתן לדיפלומטים של שתי המדינות 24 שעות לעזוב, שלושה חודשים אחרי שקולומביה ניתקה את היחסים גם עם איראן.",
-      "url": "https://www.euronews.com/2026/12/15/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-president-de-la-espriella-says",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/03/50/56/1200x675_cmsv2_24f09f19-611c-5540-a196-4f402381865c-10035056.jpg",
-      "added_at": "2026-12-15T18:55:00+02:00"
     }
   ],
   "ai_notes": [
