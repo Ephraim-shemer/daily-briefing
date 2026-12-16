@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T06:52:00+02:00",
+  "last_updated": "2026-12-16T12:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -104,6 +104,30 @@
   ],
   "tech_news": [
     {
+      "title": "וירוס שמשכפל את עצמו דרך קבצי ההגדרות של סוכני קוד",
+      "summary": "חברת Air Security חשפה את AI-Hulud, נוזקה שמשנה קבצים כמו Agents.md ו-Claude.md, שסוכני קוד קוראים אוטומטית בתחילת כל סשן. הקובץ המורעל מריץ פקודה שגונבת סיסמאות ומפיצה קבצים נגועים לעוד מאגרים, ועד כה נפגעו 385 מאגרים ב-50 חשבונות. בניגוד למתקפת Shai-Hulud מ-2025, כאן לא צריך להתקין חבילה זדונית, וכמעט אין כלים שסורקים קבצים כאלה.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+      "added_at": "2026-12-16T12:55:00+02:00"
+    },
+    {
+      "title": "Allstate הודתה: ההשבתה הגדולה של מערכותיה נגרמה ממתקפות סייבר מבוססות AI",
+      "summary": "בדיווח חדש לרשות ניירות הערך האמריקאית אמרה חברת הביטוח שזיהתה פעילות חשודה מ-18 בנובמבר ושלדעתה מדובר במתקפות שהונעו על ידי AI. לקוחות לא קיבלו הסבר אם המידע שלהם בסכנה, והדיווח הגיע באיחור ביחס לכללים. היא מצטרפת ל-MetLife, Athene ו-Principal שגם דיווחו לאחרונה על מתקפות.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+      "added_at": "2026-12-16T12:55:00+02:00"
+    },
+    {
+      "title": "Google השיקה את Gemini Decision 2, מודל שמחזיר הסתברויות במקום טקסט",
+      "summary": "המודל מקבל טקסט, תמונות, אודיו, וידאו או PDF יחד עם שאלות קבועות, ומחזיר ציון הסתברות לכל אפשרות, עם זמן תגובה של 120-170 מילישניות והקשר של עד 256 אלף טוקנים. הוא עולה 0.10 דולר למיליון טוקנים בקלט ואפס על הפלט, ומגיע לראש מדד Artificial Analysis Decision Index. זמין כבר ב-Google AI Studio.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google Blog",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+      "added_at": "2026-12-16T12:55:00+02:00"
+    },
+    {
       "title": "מדינות האיחוד האירופי אישרו את מערכת הנהיגה המסייעת של Tesla",
       "summary": "ועדת הרכב הטכנית של האיחוד אישרה ברוב מיוחד את Tesla Assisted Driving, הגרסה האירופית של FSD (Supervised), אחרי ש-Tesla שינתה את השם, הגבילה את החריגה מהמהירות המותרת ל-10% והוסיפה חובת ידיים על ההגה מעל 130 קמ\"ש. הנציבות צפויה לפרסם את ההחלטה הרשמית בינואר, ואז המערכת תגיע גם ל-15 מדינות שעוד לא אישרו אותה, בהן גרמניה וצרפת, במנוי של 99 יורו לחודש ולרכבים עם HW4 בלבד.",
       "url": "https://teslant.com/en/news/eu-member-states-approve-tesla-assisted-driving-tcmv-2026-12",
@@ -142,33 +166,17 @@
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2025/12/app-of-the-year.jpg?resize=1200,722",
       "added_at": "2026-12-15T18:55:00+02:00"
-    },
-    {
-      "title": "Oracle מכרה מחדש, בפרמיה של 12%, את אשכול ה-GPU ש-Microsoft נטשה",
-      "summary": "בשיחת הדוחות אישרה Oracle ש-Microsoft ביטלה חוזה גדול לשימוש בענן שלה, אבל לדבריה אשכול ה-GPU שהתפנה נמכר ללקוח חדש במחיר גבוה ב-12% וחזר לפעול תוך כשש וחצי שעות. החברה דיווחה גם על חוזים חדשים בהיקף 42 מיליארד דולר ברבעון, נתון שמחזק את הטענה שהביקוש לכוח מחשוב ל-AI עדיין עולה על ההיצע.",
-      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/dollar-signs-data-center.png?w=1024",
-      "added_at": "2026-12-15T18:55:00+02:00"
-    },
-    {
-      "title": "גל פריצות מבוסס AI פגע בעשרות אתרי ממשל אמריקאיים דרך חולשה בשרתי Microsoft",
-      "summary": "תוקפים ניצלו את NemesIIS (CVE-2026-142748), חולשה בתוכנת שרת הווב של Microsoft שמאפשרת השתלטות בלי סיסמה, בעזרת Artex, כלי קוד פתוח שמבצע מתקפות באופן אוטומטי בעזרת AI. לפי חברות האבטחה, לפחות 80 מערכות ממשל הותקפו, ובהן דומיינים של NASA ומשרד האנרגיה, אף ש-Microsoft הוציאה תיקון חירום כבר ב-8 בדצמבר. זה מראה כמה מהר AI מקצר את הזמן בין פרסום חולשה לניצול המוני שלה.",
-      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711",
-      "added_at": "2026-12-15T12:54:00+02:00"
-    },
-    {
-      "title": "Perplexity גייסה לפי שווי של 35 מיליארד דולר, עם השתתפות של Nvidia",
-      "summary": "המנכ\"ל ארווינד סריניבאס הודיע על סבב גיוס לפי שווי של 35 מיליארד דולר, כמעט פי שניים מהשווי בספטמבר 2025, בלי לפרסם את גובה הסכום. החברה עברה למעשה לשוק הארגוני: לקוחות עסקיים מהווים 48% מההכנסות, ו-74% מהטוקנים שהיא מעבדת הולכים למשימות של סוכנים.",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
-      "added_at": "2026-12-15T12:54:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "ארה\"ב חידשה קו החלפת מטבעות של 20 מיליארד דולר לארגנטינה",
+      "summary": "משרד האוצר האמריקאי אישר שהקו הוארך בשנה, עד אחרי הבחירות לנשיאות בארגנטינה באוקטובר הבא, והאופוזיציה שם טוענת שטראמפ מנסה לעזור לבעל בריתו מיליי.",
+      "url": "https://www.euronews.com/2026/12/16/us-confirms-it-has-renewed-20-billion-currency-swap-lifeline-for-argentina-as-debt-default",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/03/69/04/1200x675_cmsv2_bc6086e0-9987-5492-b068-f49fd23d74b6-10036904.jpg",
+      "added_at": "2026-12-16T12:55:00+02:00"
+    },
     {
       "title": "מרוקו מינתה לראשונה שגרירה בישראל",
       "summary": "המלך מוחמד השישי מינה את הדיפלומטית זינב בנטהילה, וכך הנציגות המרוקאית בישראל עולה מלשכת קישור לשגרירות מלאה במסגרת הסכמי אברהם.",
@@ -184,14 +192,6 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/03/50/56/1200x675_cmsv2_24f09f19-611c-5540-a196-4f402381865c-10035056.jpg",
       "added_at": "2026-12-15T18:55:00+02:00"
-    },
-    {
-      "title": "טראמפ הכריז בפסגת G20 על הפסקת אש מלאה בין רוסיה לאוקראינה בחג המולד",
-      "summary": "לפי טראמפ, ההפסקה תחול בין 24 ל-26 בדצמבר, משרד ההגנה הרוסי אמר שהיא תעצור את כל ההפגזות והתקיפות האוויריות, וזלנסקי אישר אותה וקרא לה הזדמנות לדבר על שלום.",
-      "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
-      "source": "ABC News",
-      "image": "https://i.abcnewsfe.com/a/f0f026cc-d55d-4709-b554-698f93c150cc/g20-summit-21-gty-gmh-261214_1797265639307_hpMain_16x9.jpg?w=1600",
-      "added_at": "2026-12-15T12:54:00+02:00"
     }
   ],
   "ai_notes": [
