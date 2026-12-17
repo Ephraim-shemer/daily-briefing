@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T18:55:00+02:00",
+  "last_updated": "2026-12-17T06:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -108,6 +108,30 @@
   ],
   "tech_news": [
     {
+      "title": "Google חשפה את Gemini Titanium, מודל AI לאבטחת סייבר שמצא יותר מ-100 חולשות zero-day",
+      "summary": "המודל מיועד לגילוי חולשות, כתיבת exploits, בדיקות חדירה, תיקון קוד וניתוח נוזקות, וזמין בשלב ראשון רק לשותפים מאושרים כמו מפעילי תשתיות קריטיות, ממשלות בעלות ברית וצוותי red team. לפי Google, בודקים מוקדמים מצאו בעזרתו יותר מ-100 חולשות zero-day שנמצאות בתהליך דיווח. המחיר הוא 6 דולר למיליון טוקנים בקלט ו-30 דולר בפלט.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google Blog",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+      "added_at": "2026-12-17T06:55:00+02:00"
+    },
+    {
+      "title": "Physical Intelligence גייסה 1.5 מיליארד דולר והציגה את π1, מודל בסיס לרובוטים",
+      "summary": "הסטארט-אפ, שבונה \"מוח\" AI לרובוטים קיימים במקום חומרה משלו, גייס לפי פורבס לפי שווי של 20.6 מיליארד דולר, כמעט כפול מהשווי של 11.5 מיליארד מתחילת השנה. π1, עם 8 מיליארד פרמטרים, אומן על טקסט, תמונות, וידאו ונתוני רובוטים, ולדברי החברה מבצע משימות של עד 30 דקות ומתאושש מטעויות. זה עוד סימן לזרם הכסף לתחום ה-physical AI, שגייס 50.4 מיליארד דולר בתשעת החודשים הראשונים של 2026.",
+      "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+      "source": "Forbes",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b22e05b3ab9804464145d62/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "added_at": "2026-12-17T06:55:00+02:00"
+    },
+    {
+      "title": "Adobe תאפשר לכבות את כל כלי ה-AI הגנרטיבי ב-Photoshop וב-Lightroom",
+      "summary": "הגדרה חדשה מכבה את Generative Fill, Generative Remove ו-Generative Expand, בזמן שכלים לא גנרטיביים כמו בחירת אובייקט ממשיכים לעבוד. המהלך בא אחרי תלונות של צלמים, ואחרי שה-New York Times הנחה צלמים פרילנסרים לא לעדכן לגרסה האחרונה של Photoshop. ההגדרה זמינה מ-Photoshop 28.1 ו-Lightroom Classic 16.1, ותגיע ל-Illustrator ו-InDesign בינואר.",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
+      "added_at": "2026-12-17T06:55:00+02:00"
+    },
+    {
       "title": "Meta משיקה בהודו את סוכן ה-AI שלה Muse, אחרי שסילקה סוכנים מתחרים מ-WhatsApp",
       "summary": "Muse זמין בהודו, השוק הגדול ביותר של WhatsApp עם יותר מ-500 מיליון משתמשים, קודם ב-iOS ובהמשך ב-Android. ההשקה מגיעה מיד אחרי ש-Meta ניתקה מ-WhatsApp סוכנים מתחרים כמו Instinct ו-Twin. לפי Sensor Tower ל-Muse יש כ-35 מיליון הורדות מאז ספטמבר, אבל כ-64% מהן הגיעו מפרסום ממומן.",
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
@@ -146,33 +170,17 @@
       "source": "Google Blog",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
       "added_at": "2026-12-16T12:55:00+02:00"
-    },
-    {
-      "title": "מדינות האיחוד האירופי אישרו את מערכת הנהיגה המסייעת של Tesla",
-      "summary": "ועדת הרכב הטכנית של האיחוד אישרה ברוב מיוחד את Tesla Assisted Driving, הגרסה האירופית של FSD (Supervised), אחרי ש-Tesla שינתה את השם, הגבילה את החריגה מהמהירות המותרת ל-10% והוסיפה חובת ידיים על ההגה מעל 130 קמ\"ש. הנציבות צפויה לפרסם את ההחלטה הרשמית בינואר, ואז המערכת תגיע גם ל-15 מדינות שעוד לא אישרו אותה, בהן גרמניה וצרפת, במנוי של 99 יורו לחודש ולרכבים עם HW4 בלבד.",
-      "url": "https://teslant.com/en/news/eu-member-states-approve-tesla-assisted-driving-tcmv-2026-12",
-      "source": "TeslAnt",
-      "image": "https://images.teslant.com/article/1790371119298827824.jpg",
-      "added_at": "2026-12-16T06:52:00+02:00"
-    },
-    {
-      "title": "חוקר פרסם חולשת zero-day לא מתוקנת ב-iOS שמאפשרת לאפליקציה לקרוא נתונים של אפליקציות אחרות",
-      "summary": "החולשה, שזכתה לשם hotd0g, מאפשרת לאפליקציה זדונית לצאת מה-sandbox ולקרוא ולשנות נתונים של אפליקציות אחרות, ולדברי החוקר היא קיימת מ-iOS 15 ועד ה-RC של iOS 27.3. הוא דיווח עליה ל-Apple ביולי ופרסם אחרי כחמישה חודשים בלי תיקון. היא דורשת שאפליקציה כבר תותקן במכשיר ולא ידוע על ניצול בפועל, אבל עד שיגיע עדכון כדאי להיזהר מאפליקציות לא מוכרות.",
-      "url": "https://cyberinsider.com/hotd0g-ios-sandbox-escape-zero-day-exploit/",
-      "source": "CyberInsider",
-      "image": "https://cyberinsider.com/wp-content/uploads/2026/12/iOS-zero-day-lets-apps-escape-sandbox-and-access-private-data.jpg",
-      "added_at": "2026-12-16T06:52:00+02:00"
-    },
-    {
-      "title": "Google משיקה את Lyria 4: מודל מוזיקה שמתכנן את מבנה השיר לפני שהוא מלחין",
-      "summary": "לפני יצירת האודיו, Lyria 4 בונה מתווה עם קצב, כלים, מעברים ומילים לכל חלק, ומפיק שירים באורך של עד חמש דקות. אפשר להעלות לו לופ תופים או מנגינה מזומזמת כנקודת מוצא, לשכתב קטע אחד בלי לגעת בשאר ולתרגם מילים לשש שפות תוך שמירה על קול הזמר. הוא זמין כבר ב-Flow Music וב-Gemini API, ובתצוגה מוקדמת למנויי AI Ultra באפליקציית Gemini.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-      "source": "Google Blog",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
-      "added_at": "2026-12-16T06:52:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "מדפים ריקים ברשת Woolworths באוסטרליה אחרי מתקפת סייבר",
+      "summary": "הרשת סגרה את החנות המקוונת לפני כשבוע בעקבות פריצה, ועכשיו עובדת ידנית ומתקשה לקלוט משלוחי מזון טרי, כך שבחלק מהסניפים המדפים ריקים לקראת חג המולד.",
+      "url": "https://www.euronews.com/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/03/75/94/1200x675_cmsv2_124871b2-40d7-568a-8837-31c4af8cdf95-10037594.jpg",
+      "added_at": "2026-12-17T06:55:00+02:00"
+    },
     {
       "title": "צפון קוריאה שיגרה כמה טילים, בהם בליסטיים, לים",
       "summary": "השיגור, לפי צבא דרום קוריאה, הגיע יום אחרי שפיונגיאנג הודיעה על חיזוק המערך הגרעיני שלה, ובזמן פסגת G20 במיאמי.",
@@ -188,14 +196,6 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/03/69/04/1200x675_cmsv2_bc6086e0-9987-5492-b068-f49fd23d74b6-10036904.jpg",
       "added_at": "2026-12-16T12:55:00+02:00"
-    },
-    {
-      "title": "מרוקו מינתה לראשונה שגרירה בישראל",
-      "summary": "המלך מוחמד השישי מינה את הדיפלומטית זינב בנטהילה, וכך הנציגות המרוקאית בישראל עולה מלשכת קישור לשגרירות מלאה במסגרת הסכמי אברהם.",
-      "url": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/03/45/65/1200x675_cmsv2_6911f7d0-8f3d-5497-8474-b91b032d26c6-10034565.jpg",
-      "added_at": "2026-12-16T06:52:00+02:00"
     }
   ],
   "ai_notes": [
