@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T06:55:00+02:00",
+  "last_updated": "2026-12-17T12:54:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -108,6 +108,30 @@
   ],
   "tech_news": [
     {
+      "title": "Google תשלם מיליארד דולר ל-FTC ותאפשר לבתי ספר לכבות את ה-AI בחיפוש",
+      "summary": "ה-FTC האשימה את Google שפתחה את Gemini לילדים מתחת לגיל 13 בלי הסכמת הורים, בניגוד לחוק COPPA, וזה ההסדר הגדול ביותר אי פעם לפי החוק הזה (הקודם היה 400 מיליון של TikTok). במסגרת ההסדר מנהלי בתי ספר יוכלו לבחור גרסת חיפוש בלי AI Overviews, AI Mode ו-Google Lens, ובהמשך יגיעו שליטות דומות להורים. זה מהפך לעומת נובמבר, אז Google טענה שאי אפשר להפריד בין ה-AI לחיפוש.",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
+      "added_at": "2026-12-17T12:54:00+02:00"
+    },
+    {
+      "title": "מזכר של מחלקת המדינה: הברחת שבבי AI לסין בהיקף \"תעשייתי\"",
+      "summary": "לפי CBS, מברק מיוני שנשלח מטייוואן הזהיר מרשת הברחה שהעבירה לסין שבבים וחומרה בשווי 1.2 מיליארד דולר לפחות בתוך כ-18 חודשים. מחלקת המדינה הכינה רשימה של חברות חשודות, אבל משרד המסחר לא הוסיף אף אחת מהן לרשימה השחורה, ובמשך 13 חודשים לא הוסיף אליה אף חברה. השר לוטניק מכחיש ויעיד מחר בסנאט, וזה מחזק את הלחץ על פיקוח הייצוא של Nvidia.",
+      "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+      "source": "CBS News",
+      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/16/65fefb99-bf95-4de1-bb1d-e404f164fa6c/thumbnail/1200x630/25a4264ac67304a95218f0f88ae0f50b/gettyimages-2278839904.jpg",
+      "added_at": "2026-12-17T12:54:00+02:00"
+    },
+    {
+      "title": "Google השיקה את Gemini Live Duplex 1, מודל קול שמקשיב ומדבר בו זמנית",
+      "summary": "זה מודל ה-full-duplex הראשון של Google: הוא רואה, שומע ומדבר באותו זמן, מגיב באמצע משפט ומבין וידאו חי, ומדורג ראשון במדד Speech-to-Speech של Artificial Analysis. לצדו יצא Gemini Live 1 לסוכנים קוליים, עם יותר מ-70 שפות, שמתחיל להגיע גם לאפליקציית Gemini בנייד. שני המודלים זמינים ב-Google AI Studio, והאודיו שלהם מסומן בסימן מים בלתי נשמע (SynthID).",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Google Blog",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "added_at": "2026-12-17T12:54:00+02:00"
+    },
+    {
       "title": "Google חשפה את Gemini Titanium, מודל AI לאבטחת סייבר שמצא יותר מ-100 חולשות zero-day",
       "summary": "המודל מיועד לגילוי חולשות, כתיבת exploits, בדיקות חדירה, תיקון קוד וניתוח נוזקות, וזמין בשלב ראשון רק לשותפים מאושרים כמו מפעילי תשתיות קריטיות, ממשלות בעלות ברית וצוותי red team. לפי Google, בודקים מוקדמים מצאו בעזרתו יותר מ-100 חולשות zero-day שנמצאות בתהליך דיווח. המחיר הוא 6 דולר למיליון טוקנים בקלט ו-30 דולר בפלט.",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -140,39 +164,23 @@
       "added_at": "2026-12-16T18:55:00+02:00"
     },
     {
-      "title": "טראמפ בפסגת G20: מוכן לשיחות עם סין על מגבלות ל-AI, אבל לא לרגולציה עולמית",
-      "summary": "בפסגה בפלורידה אמר טראמפ שהוא מוכן לדון עם סין, ואולי עם מדינות נוספות, על כללי בטיחות ל-AI, אך דחה כל משטר רגולציה גלובלי רחב. מנהיגים כמו שיינבאום, מלוני ומרטין לחצו על הגנות חזקות יותר מפני סיכוני AI. זה סימן ראשון לכך שערוץ ה-AI בין ארה\"ב לסין, שסוכם בספטמבר, עשוי להתרחב.",
-      "url": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/03/68/85/1200x675_cmsv2_580c611d-e898-56f8-bc26-98b140a7037a-10036885.jpg",
-      "added_at": "2026-12-16T18:55:00+02:00"
-    },
-    {
       "title": "וירוס שמשכפל את עצמו דרך קבצי ההגדרות של סוכני קוד",
       "summary": "חברת Air Security חשפה את AI-Hulud, נוזקה שמשנה קבצים כמו Agents.md ו-Claude.md, שסוכני קוד קוראים אוטומטית בתחילת כל סשן. הקובץ המורעל מריץ פקודה שגונבת סיסמאות ומפיצה קבצים נגועים לעוד מאגרים, ועד כה נפגעו 385 מאגרים ב-50 חשבונות. בניגוד למתקפת Shai-Hulud מ-2025, כאן לא צריך להתקין חבילה זדונית, וכמעט אין כלים שסורקים קבצים כאלה.",
       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
       "added_at": "2026-12-16T12:55:00+02:00"
-    },
-    {
-      "title": "Allstate הודתה: ההשבתה הגדולה של מערכותיה נגרמה ממתקפות סייבר מבוססות AI",
-      "summary": "בדיווח חדש לרשות ניירות הערך האמריקאית אמרה חברת הביטוח שזיהתה פעילות חשודה מ-18 בנובמבר ושלדעתה מדובר במתקפות שהונעו על ידי AI. לקוחות לא קיבלו הסבר אם המידע שלהם בסכנה, והדיווח הגיע באיחור ביחס לכללים. היא מצטרפת ל-MetLife, Athene ו-Principal שגם דיווחו לאחרונה על מתקפות.",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
-      "added_at": "2026-12-16T12:55:00+02:00"
-    },
-    {
-      "title": "Google השיקה את Gemini Decision 2, מודל שמחזיר הסתברויות במקום טקסט",
-      "summary": "המודל מקבל טקסט, תמונות, אודיו, וידאו או PDF יחד עם שאלות קבועות, ומחזיר ציון הסתברות לכל אפשרות, עם זמן תגובה של 120-170 מילישניות והקשר של עד 256 אלף טוקנים. הוא עולה 0.10 דולר למיליון טוקנים בקלט ואפס על הפלט, ומגיע לראש מדד Artificial Analysis Decision Index. זמין כבר ב-Google AI Studio.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "source": "Google Blog",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
-      "added_at": "2026-12-16T12:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "מקרון נזף בטראמפ בזמן שזלנסקי מגייס את אירופה למערכת הגנה מטילים",
+      "summary": "בפריז דחה מקרון את טענת טראמפ שאוקראינה לא רוצה לנהל משא ומתן, וזלנסקי ביקש תמיכה ב-Freyja, מערכת שמפתחת Fire Point האוקראינית כדי להפחית תלות ב-Patriot האמריקאיות, עם ניסוי ראשון בקרוב ומבצעיות עד סוף 2027.",
+      "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris",
+      "source": "PBS NewsHour",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T132309Z_1098279498_RC209PAR1SDI_RTRMADP_3_UKRAINE-CRISIS-FRANCE-1024x683.jpg",
+      "added_at": "2026-12-17T12:54:00+02:00"
+    },
     {
       "title": "מדפים ריקים ברשת Woolworths באוסטרליה אחרי מתקפת סייבר",
       "summary": "הרשת סגרה את החנות המקוונת לפני כשבוע בעקבות פריצה, ועכשיו עובדת ידנית ומתקשה לקלוט משלוחי מזון טרי, כך שבחלק מהסניפים המדפים ריקים לקראת חג המולד.",
@@ -188,14 +196,6 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/09/94/81/70/1200x675_cmsv2_083e985c-c6e0-5e29-b41b-88715f92e01f-9948170.jpg",
       "added_at": "2026-12-16T18:55:00+02:00"
-    },
-    {
-      "title": "ארה\"ב חידשה קו החלפת מטבעות של 20 מיליארד דולר לארגנטינה",
-      "summary": "משרד האוצר האמריקאי אישר שהקו הוארך בשנה, עד אחרי הבחירות לנשיאות בארגנטינה באוקטובר הבא, והאופוזיציה שם טוענת שטראמפ מנסה לעזור לבעל בריתו מיליי.",
-      "url": "https://www.euronews.com/2026/12/16/us-confirms-it-has-renewed-20-billion-currency-swap-lifeline-for-argentina-as-debt-default",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/03/69/04/1200x675_cmsv2_bc6086e0-9987-5492-b068-f49fd23d74b6-10036904.jpg",
-      "added_at": "2026-12-16T12:55:00+02:00"
     }
   ],
   "ai_notes": [
