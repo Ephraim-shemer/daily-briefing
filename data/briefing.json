@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T06:55:00+02:00",
+  "last_updated": "2026-12-18T12:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -108,9 +108,37 @@
     {
       "date": "2026-12-17",
       "rate": 3.363
+    },
+    {
+      "date": "2026-12-18",
+      "rate": 3.321
     }
   ],
   "tech_news": [
+    {
+      "title": "האיחוד האירופי קנס את TikTok בכ-2 מיליארד דולר בגלל עיצוב ממכר",
+      "summary": "הנציבות האירופית הטילה על TikTok קנס של 1.91 מיליארד יורו, הגדול ביותר עד היום לפי חוק השירותים הדיגיטליים (DSA), בטענה שגלילה אינסופית וניגון אוטומטי מובילים לשימוש כפייתי, ושכלי הגבלת זמן המסך שלה לא אפקטיביים. לפי הנציבות, כ-15% מהקטינים מבלים באפליקציה יותר מארבע שעות ביום. TikTok תצטרך להגביל את הגלילה האינסופית, להוסיף הפסקות ולמנוע שימוש של קטינים בלילה, עם תוכנית פעולה עד סוף מאי 2027, והיא כבר הודיעה שתערער.",
+      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/GettyImages-2259084458.jpg?resize=1200,801",
+      "added_at": "2026-12-18T12:55:00+02:00"
+    },
+    {
+      "title": "GPT-6.3 Astra של OpenAI ניחש קודי נעילה של אייפון מסרטון של תנועות האגודל",
+      "summary": "בבדיקה של פלטפורמת Intelligence המודל זיהה קוד בן ארבע ספרות תוך עשרה ניסיונות ב-4 מתוך 5 סרטונים, אף שהמסך עצמו לא נראה בהם. Gemini 4 Neon הצליח רק באחד, ו-Claude Opus 5.5 סירב ואז לא זיהה אף קוד. OpenAI לא הגיבה, והבדיקה מעלה חשש ממשי לשימוש במודלי וידאו למעקב. קוד בן שש ספרות או סיסמה אלפאנומרית לא נבדקו.",
+      "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+      "source": "The Register",
+      "image": "https://image.theregister.com/5220288.jpg?imageId=5220288&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "added_at": "2026-12-18T12:55:00+02:00"
+    },
+    {
+      "title": "Spotify מאפשרת להעלות קבצי אודיו אישיים ולהאזין להם בכל המכשירים",
+      "summary": "עד עכשיו קבצים מקומיים התנגנו רק במכשיר שממנו הועלו, ועכשיו אפשר להאזין להם גם בטלפון, במחשב ובטלוויזיה, ולשתף אותם עם עד 10 אנשים. הפיצ'ר זמין למשתמשי Free ו-Premium מגיל 18 בשווקים נבחרים, עם מגבלת שימוש שלא פורסמה, והקבצים לא מופיעים בחיפוש ולא מניבים תמלוגים. בכך Spotify מדביקה את YouTube Music ו-Apple Music, שכבר מציעות ספרייה אישית בענן.",
+      "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/spotify-logo-phone-GettyImages-2236404299.jpg?w=1024",
+      "added_at": "2026-12-18T12:55:00+02:00"
+    },
     {
       "title": "Anthropic השיקה את Claude Conjectures: מאות השערות ביולוגיות של סוכני Claude, ועד 100 מיליון דולר במענקים לבדוק אותן",
       "summary": "צוותי סוכנים של Claude ניתחו במשך כחודשיים נתוני גנומיקה ציבוריים והפיקו עשרות אלפי מועמדים לתגליות, שמדעני Anthropic סיננו לקטלוג פתוח של כמה מאות השערות, כל אחת עם ראיות וניסויים מוצעים. מעבדות אקדמיות ומלכ\"רים יכולים לקבל 120 אלף דולר במזומן ועוד 100 אלף דולר בקרדיטים לכל השערה, בתנאי שיפרסמו את התוצאות, גם השליליות, תוך חצי שנה. לארבע השערות כבר יש ראיות מעבדה ראשוניות, והבדיקה של הבקשות מתחילה בשבוע הראשון של ינואר.",
@@ -150,33 +178,17 @@
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2024/11/north-korea-nuclear-crypto-theft.jpg?resize=1200,800",
       "added_at": "2026-12-17T18:54:00+02:00"
-    },
-    {
-      "title": "Google תשלם מיליארד דולר ל-FTC ותאפשר לבתי ספר לכבות את ה-AI בחיפוש",
-      "summary": "ה-FTC האשימה את Google שפתחה את Gemini לילדים מתחת לגיל 13 בלי הסכמת הורים, בניגוד לחוק COPPA, וזה ההסדר הגדול ביותר אי פעם לפי החוק הזה (הקודם היה 400 מיליון של TikTok). במסגרת ההסדר מנהלי בתי ספר יוכלו לבחור גרסת חיפוש בלי AI Overviews, AI Mode ו-Google Lens, ובהמשך יגיעו שליטות דומות להורים. זה מהפך לעומת נובמבר, אז Google טענה שאי אפשר להפריד בין ה-AI לחיפוש.",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800",
-      "added_at": "2026-12-17T12:54:00+02:00"
-    },
-    {
-      "title": "Google השיקה את Gemini Live Duplex 1, מודל קול שמקשיב ומדבר בו זמנית",
-      "summary": "זה מודל ה-full-duplex הראשון של Google: הוא רואה, שומע ומדבר באותו זמן, מגיב באמצע משפט ומבין וידאו חי, ומדורג ראשון במדד Speech-to-Speech של Artificial Analysis. לצדו יצא Gemini Live 1 לסוכנים קוליים, עם יותר מ-70 שפות, שמתחיל להגיע גם לאפליקציית Gemini בנייד. שני המודלים זמינים ב-Google AI Studio, והאודיו שלהם מסומן בסימן מים בלתי נשמע (SynthID).",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "source": "Google Blog",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
-      "added_at": "2026-12-17T12:54:00+02:00"
-    },
-    {
-      "title": "Google חשפה את Gemini Titanium, מודל AI לאבטחת סייבר שמצא יותר מ-100 חולשות zero-day",
-      "summary": "המודל מיועד לגילוי חולשות, כתיבת exploits, בדיקות חדירה, תיקון קוד וניתוח נוזקות, וזמין בשלב ראשון רק לשותפים מאושרים כמו מפעילי תשתיות קריטיות, ממשלות בעלות ברית וצוותי red team. לפי Google, בודקים מוקדמים מצאו בעזרתו יותר מ-100 חולשות zero-day שנמצאות בתהליך דיווח. המחיר הוא 6 דולר למיליון טוקנים בקלט ו-30 דולר בפלט.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google Blog",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
-      "added_at": "2026-12-17T06:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "הקונגרס עקף את הווטו של טראמפ על חוק תיקי אפשטיין השני",
+      "summary": "בית הנבחרים הצביע 415 מול 5 והסנאט הצטרף, והחוק החדש מאפשר לחברי קונגרס, לתובעים כלליים ולנפגעות לתבוע את משרד המשפטים אם לא יפרסם את תיקי אפשטיין כנדרש.",
+      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+      "source": "CBS News",
+      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/360db6c3-665d-4119-8663-aab56dd9c165/thumbnail/1200x630/fdb721d22cca4085595d22c268eb4291/gettyimages-2260273039.jpg",
+      "added_at": "2026-12-18T12:55:00+02:00"
+    },
     {
       "title": "ראש ממשלת בריטניה ברנהאם: בית הלורדים יבוטל לפני 2030",
       "summary": "במסגרת תוכנית רפורמה ל-10 שנים, אנדי ברנהאם הודיע שבית הלורדים הלא נבחר יוחלף אחרי הבחירות הבאות בסנאט נבחר של האומות והאזורים.",
@@ -192,17 +204,14 @@
       "source": "South China Morning Post",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/16/b50e354b-5270-4556-b090-31bf2325a47f_5d186fd4.jpg?itok=hgCap2di&v=1797366607",
       "added_at": "2026-12-17T18:54:00+02:00"
-    },
-    {
-      "title": "מקרון נזף בטראמפ בזמן שזלנסקי מגייס את אירופה למערכת הגנה מטילים",
-      "summary": "בפריז דחה מקרון את טענת טראמפ שאוקראינה לא רוצה לנהל משא ומתן, וזלנסקי ביקש תמיכה ב-Freyja, מערכת שמפתחת Fire Point האוקראינית כדי להפחית תלות ב-Patriot האמריקאיות, עם ניסוי ראשון בקרוב ומבצעיות עד סוף 2027.",
-      "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris",
-      "source": "PBS NewsHour",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T132309Z_1098279498_RC209PAR1SDI_RTRMADP_3_UKRAINE-CRISIS-FRANCE-1024x683.jpg",
-      "added_at": "2026-12-17T12:54:00+02:00"
     }
   ],
   "ai_notes": [
+    {
+      "text": "הדולר ירד היום ב-1.25% ל-3.321 שקל ומחק כמעט את כל העלייה של השבוע, יומיים אחרי שנגע ב-3.379, קרוב לשיא השנתי. התנודות בשבוע האחרון חדות במיוחד, אז אם אתה מתכנן לקנות דולרים, עדיף לפרוס את ההמרה על כמה ימים ולא לנחש את הכיוון.",
+      "reason": "ירידה של יותר מ-1% ביום בדולר",
+      "added_at": "2026-12-18T12:55:00+02:00"
+    },
     {
       "text": "הדולר קפץ היום ב-1.27% ל-3.356 שקל, קרוב לשיא השנתי של 3.38 מסוף נובמבר ובערך 18% מעל השפל של מאי. הסיבה העיקרית היא העלאת הריבית של הפד ל-4%-4.25%, שהופכת את הפער מול הריבית בישראל (3.25%) לרחב יותר. אם אתה מתכנן הוצאה גדולה בדולרים, שווה לעקוב בימים הקרובים.",
       "reason": "קפיצה של יותר מ-1% ביום בדולר",
