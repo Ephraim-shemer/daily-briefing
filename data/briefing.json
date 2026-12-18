@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T12:55:00+02:00",
+  "last_updated": "2026-12-18T18:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -116,6 +116,22 @@
   ],
   "tech_news": [
     {
+      "title": "Claude מקבל יכולות עבודה בקול: הפעלת משימות, הכתבה ותרגום בזמן אמת",
+      "summary": "Anthropic הרחיבה את מצב הקול של Claude כך שאפשר להפעיל בדיבור משימות כמו בניית מצגת, כתיבת מסמך או עדכון גיליון, בלי להפסיק לדבר. נוספו גם הכתבה, Quick Write לניסוח תשובות ו-Live Translate לשיחות דו-כיווניות ב-60 שפות: ההכתבה זמינה גם בחינם, הפעלת המשימות במסלולים בתשלום, והתרגום בבטא באנדרואיד וב-iOS. המהלך מגיע אחרי גל השקות קוליות של OpenAI, Google ו-Meta, ומזיז את הקול מעוזר שיחה לכלי עבודה.",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
+      "added_at": "2026-12-18T18:55:00+02:00"
+    },
+    {
+      "title": "Cybercab אוטונומי של Tesla התנגש במחסום בטקסס, בזמן שהחברה מרחיבה את שירות הרובוטקסי",
+      "summary": "רכב Cybercab בלי נוסעים התנגש ביום שלישי במחסום צפונית לאוסטין, לפי המשטרה אחרי תמרון התחמקות מהתנגשות אפשרית, ואיש לא נפגע. התאונה קרתה באזור שירות שהורחב לאחרונה, ולפי נתוני מעקב השירות שם הופסק מאז. רשות בטיחות הדרכים האמריקאית (NHTSA) בקשר עם Tesla אבל לא פתחה חקירה רשמית, וזה רגיש במיוחד כי ל-Cybercab אין הגה ודוושות.",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805",
+      "added_at": "2026-12-18T18:55:00+02:00"
+    },
+    {
       "title": "האיחוד האירופי קנס את TikTok בכ-2 מיליארד דולר בגלל עיצוב ממכר",
       "summary": "הנציבות האירופית הטילה על TikTok קנס של 1.91 מיליארד יורו, הגדול ביותר עד היום לפי חוק השירותים הדיגיטליים (DSA), בטענה שגלילה אינסופית וניגון אוטומטי מובילים לשימוש כפייתי, ושכלי הגבלת זמן המסך שלה לא אפקטיביים. לפי הנציבות, כ-15% מהקטינים מבלים באפליקציה יותר מארבע שעות ביום. TikTok תצטרך להגביל את הגלילה האינסופית, להוסיף הפסקות ולמנוע שימוש של קטינים בלילה, עם תוכנית פעולה עד סוף מאי 2027, והיא כבר הודיעה שתערער.",
       "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
@@ -162,25 +178,17 @@
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
       "added_at": "2026-12-18T06:55:00+02:00"
-    },
-    {
-      "title": "לוטניק בשימוע בסנאט על פרשת שבבי Nvidia: \"כתבי אישום יגיעו בקרוב מאוד\"",
-      "summary": "שר המסחר הווארד לוטניק העיד היום בוועדת הבנקאות של הסנאט, אחרי מברק של מחלקת המדינה שתיאר הברחת שבבים לסין בהיקף \"תעשייתי\" של 1.2 מיליארד דולר לפחות. הוא טען ש-Megaspeed כבר הייתה ברשימת סימון \"פרטית\", אמר שהוא מצפה שאליס הואנג וקאנג ויי יואשמו בקרוב, והסכים למסור לוועדה את ההתכתבות שלו עם ג'נסן הואנג, שלדבריו התלונן בפניו על הרישיונות. הסנאטורית וורן האשימה את משרדו בכך שהקל על Nvidia ואישר ייצוא לחברות הקשורות לתעשייה הביטחונית הסינית.",
-      "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
-      "source": "CBS News",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/ef6a5822-255b-4c0d-8d83-f123f1fe9cf7/thumbnail/1200x630/7cee2a30c76b626728fc512d759676c6/gettyimages-2310357925.jpg",
-      "added_at": "2026-12-17T18:54:00+02:00"
-    },
-    {
-      "title": "צפון קוריאה גנבה השנה שיא של 7.4 מיליארד דולר בקריפטו",
-      "summary": "לפי TRM Labs, האקרים צפון קוריאנים אחראים ליותר מ-83% מכל גניבות הקריפטו ב-2026, לעומת 63% ב-2025. רוב הסכום מגיע מפריצה אחת לבורסת Binance בהיקף של כ-6.36 מיליארד דולר, שה-FBI ייחס לצפון קוריאה. הכסף מממן את תוכנית הנשק הגרעיני של המשטר, שמנותק מהמערכת הפיננסית העולמית.",
-      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/11/north-korea-nuclear-crypto-theft.jpg?resize=1200,800",
-      "added_at": "2026-12-17T18:54:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "סגנית נשיא הפיליפינים שרה דוטרטה הודחה בהליך הדחה בסנאט",
+      "summary": "בית הדין של הסנאט הרשיע אותה 15 מול 4 בצבירת עושר בלתי מוסבר, והיא מודחת מיד ומנועה מלכהן בכל תפקיד ציבורי, מה שמסיים את סיכוייה להתמודד לנשיאות.",
+      "url": "https://newsinfo.inquirer.net/2359712/sara-duterte-convicted-ousted-barred-from-govt-posts",
+      "source": "Philippine Daily Inquirer",
+      "image": "https://newsinfo.inquirer.net/files/2026/12/sara-convicted-17dec2026.jpg",
+      "added_at": "2026-12-18T18:55:00+02:00"
+    },
     {
       "title": "הקונגרס עקף את הווטו של טראמפ על חוק תיקי אפשטיין השני",
       "summary": "בית הנבחרים הצביע 415 מול 5 והסנאט הצטרף, והחוק החדש מאפשר לחברי קונגרס, לתובעים כלליים ולנפגעות לתבוע את משרד המשפטים אם לא יפרסם את תיקי אפשטיין כנדרש.",
@@ -196,14 +204,6 @@
       "source": "PBS NewsHour",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1024x683.jpg",
       "added_at": "2026-12-18T06:55:00+02:00"
-    },
-    {
-      "title": "ה-G20 אימץ את \"הצהרת דורל\" במיאמי בלי חתימת ברזיל",
-      "summary": "בניגוד למסורת של הסכמה מלאה, ההצהרה שניסחה ארה\"ב על סחר ואנרגיה אומצה בלי ברזיל, שהתנגדה לנוסח, ובלי דרום אפריקה שלא הוזמנה, בעוד שסין שהתנגדה בהתחלה חתמה בסוף.",
-      "url": "https://scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
-      "source": "South China Morning Post",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/16/b50e354b-5270-4556-b090-31bf2325a47f_5d186fd4.jpg?itok=hgCap2di&v=1797366607",
-      "added_at": "2026-12-17T18:54:00+02:00"
     }
   ],
   "ai_notes": [
