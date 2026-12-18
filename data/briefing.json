@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T18:54:00+02:00",
+  "last_updated": "2026-12-18T06:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -112,6 +112,30 @@
   ],
   "tech_news": [
     {
+      "title": "Anthropic השיקה את Claude Conjectures: מאות השערות ביולוגיות של סוכני Claude, ועד 100 מיליון דולר במענקים לבדוק אותן",
+      "summary": "צוותי סוכנים של Claude ניתחו במשך כחודשיים נתוני גנומיקה ציבוריים והפיקו עשרות אלפי מועמדים לתגליות, שמדעני Anthropic סיננו לקטלוג פתוח של כמה מאות השערות, כל אחת עם ראיות וניסויים מוצעים. מעבדות אקדמיות ומלכ\"רים יכולים לקבל 120 אלף דולר במזומן ועוד 100 אלף דולר בקרדיטים לכל השערה, בתנאי שיפרסמו את התוצאות, גם השליליות, תוך חצי שנה. לארבע השערות כבר יש ראיות מעבדה ראשוניות, והבדיקה של הבקשות מתחילה בשבוע הראשון של ינואר.",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
+      "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+      "added_at": "2026-12-18T06:55:00+02:00"
+    },
+    {
+      "title": "Mistral השיקה שני מודלים פתוחים חדשים כדי להתחרות בדומיננטיות הסינית",
+      "summary": "Mistral Flash 5, עם 422 מיליארד פרמטרים, משתווה לפי החברה ל-DeepSeek V4.1 Flash, ו-Mistral Nano הקטן רץ על כרטיס H100 יחיד ומושווה ל-Claude Haiku 5.5. שני המודלים אומנו מאפס בשיתוף Nvidia, עם דגש על רצפים ארוכים של סוכנים. המסר של Mistral הוא שחברות באירופה כבר לא צריכות להסתמך על מודלים פתוחים מסין.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
+      "added_at": "2026-12-18T06:55:00+02:00"
+    },
+    {
+      "title": "Thinking Machines של מירה מוראטי פתחה תצוגה מקדימה למודל הזמן-אמת שלה",
+      "summary": "Inkling Interaction מקשיב ומדבר בו זמנית, מבין קול, וידאו ושיתוף מסך, ויכול להעביר משימות כבדות לסוכנים ברקע. דמו חינמי זמין בארה\"ב בלבד, ובמדדי החברה הוא עוקף בקושי את Gemini Live של Google אבל מתחיל לדבר לאט יותר. ההשקה מגיעה שבעה חודשים אחרי ההצגה הראשונה, בזמן שהחברה מגייסת לפי שווי נמוך מהיעד המקורי ואחרי עזיבה של כמה ממייסדיה.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+      "added_at": "2026-12-18T06:55:00+02:00"
+    },
+    {
       "title": "לוטניק בשימוע בסנאט על פרשת שבבי Nvidia: \"כתבי אישום יגיעו בקרוב מאוד\"",
       "summary": "שר המסחר הווארד לוטניק העיד היום בוועדת הבנקאות של הסנאט, אחרי מברק של מחלקת המדינה שתיאר הברחת שבבים לסין בהיקף \"תעשייתי\" של 1.2 מיליארד דולר לפחות. הוא טען ש-Megaspeed כבר הייתה ברשימת סימון \"פרטית\", אמר שהוא מצפה שאליס הואנג וקאנג ויי יואשמו בקרוב, והסכים למסור לוועדה את ההתכתבות שלו עם ג'נסן הואנג, שלדבריו התלונן בפניו על הרישיונות. הסנאטורית וורן האשימה את משרדו בכך שהקל על Nvidia ואישר ייצוא לחברות הקשורות לתעשייה הביטחונית הסינית.",
       "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
@@ -150,33 +174,17 @@
       "source": "Google Blog",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
       "added_at": "2026-12-17T06:55:00+02:00"
-    },
-    {
-      "title": "Physical Intelligence גייסה 1.5 מיליארד דולר והציגה את π1, מודל בסיס לרובוטים",
-      "summary": "הסטארט-אפ, שבונה \"מוח\" AI לרובוטים קיימים במקום חומרה משלו, גייס לפי פורבס לפי שווי של 20.6 מיליארד דולר, כמעט כפול מהשווי של 11.5 מיליארד מתחילת השנה. π1, עם 8 מיליארד פרמטרים, אומן על טקסט, תמונות, וידאו ונתוני רובוטים, ולדברי החברה מבצע משימות של עד 30 דקות ומתאושש מטעויות. זה עוד סימן לזרם הכסף לתחום ה-physical AI, שגייס 50.4 מיליארד דולר בתשעת החודשים הראשונים של 2026.",
-      "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
-      "source": "Forbes",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b22e05b3ab9804464145d62/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-      "added_at": "2026-12-17T06:55:00+02:00"
-    },
-    {
-      "title": "Adobe תאפשר לכבות את כל כלי ה-AI הגנרטיבי ב-Photoshop וב-Lightroom",
-      "summary": "הגדרה חדשה מכבה את Generative Fill, Generative Remove ו-Generative Expand, בזמן שכלים לא גנרטיביים כמו בחירת אובייקט ממשיכים לעבוד. המהלך בא אחרי תלונות של צלמים, ואחרי שה-New York Times הנחה צלמים פרילנסרים לא לעדכן לגרסה האחרונה של Photoshop. ההגדרה זמינה מ-Photoshop 28.1 ו-Lightroom Classic 16.1, ותגיע ל-Illustrator ו-InDesign בינואר.",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
-      "added_at": "2026-12-17T06:55:00+02:00"
-    },
-    {
-      "title": "Meta משיקה בהודו את סוכן ה-AI שלה Muse, אחרי שסילקה סוכנים מתחרים מ-WhatsApp",
-      "summary": "Muse זמין בהודו, השוק הגדול ביותר של WhatsApp עם יותר מ-500 מיליון משתמשים, קודם ב-iOS ובהמשך ב-Android. ההשקה מגיעה מיד אחרי ש-Meta ניתקה מ-WhatsApp סוכנים מתחרים כמו Instinct ו-Twin. לפי Sensor Tower ל-Muse יש כ-35 מיליון הורדות מאז ספטמבר, אבל כ-64% מהן הגיעו מפרסום ממומן.",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-      "added_at": "2026-12-16T18:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "ראש ממשלת בריטניה ברנהאם: בית הלורדים יבוטל לפני 2030",
+      "summary": "במסגרת תוכנית רפורמה ל-10 שנים, אנדי ברנהאם הודיע שבית הלורדים הלא נבחר יוחלף אחרי הבחירות הבאות בסנאט נבחר של האומות והאזורים.",
+      "url": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
+      "source": "PBS NewsHour",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1024x683.jpg",
+      "added_at": "2026-12-18T06:55:00+02:00"
+    },
     {
       "title": "ה-G20 אימץ את \"הצהרת דורל\" במיאמי בלי חתימת ברזיל",
       "summary": "בניגוד למסורת של הסכמה מלאה, ההצהרה שניסחה ארה\"ב על סחר ואנרגיה אומצה בלי ברזיל, שהתנגדה לנוסח, ובלי דרום אפריקה שלא הוזמנה, בעוד שסין שהתנגדה בהתחלה חתמה בסוף.",
@@ -192,14 +200,6 @@
       "source": "PBS NewsHour",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T132309Z_1098279498_RC209PAR1SDI_RTRMADP_3_UKRAINE-CRISIS-FRANCE-1024x683.jpg",
       "added_at": "2026-12-17T12:54:00+02:00"
-    },
-    {
-      "title": "מדפים ריקים ברשת Woolworths באוסטרליה אחרי מתקפת סייבר",
-      "summary": "הרשת סגרה את החנות המקוונת לפני כשבוע בעקבות פריצה, ועכשיו עובדת ידנית ומתקשה לקלוט משלוחי מזון טרי, כך שבחלק מהסניפים המדפים ריקים לקראת חג המולד.",
-      "url": "https://www.euronews.com/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/03/75/94/1200x675_cmsv2_124871b2-40d7-568a-8837-31c4af8cdf95-10037594.jpg",
-      "added_at": "2026-12-17T06:55:00+02:00"
     }
   ],
   "ai_notes": [
