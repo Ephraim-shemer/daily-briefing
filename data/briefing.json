@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T12:54:00+02:00",
+  "last_updated": "2026-12-19T18:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -116,6 +116,21 @@
   ],
   "tech_news": [
     {
+      "title": "Lovable מאפשרת עכשיו לבנות בפרומפט אפליקציות נייטיב ל-iOS ול-Android",
+      "summary": "פלטפורמת ה-vibe coding, שעד היום בנתה רק אפליקציות ווב, מייצרת עכשיו אפליקציות מובייל אמיתיות על בסיס Expo ו-React Native, כולל צד שרת, בדיקה על הטלפון והגשה לחנויות. היכולת כלולה בכל המסלולים וצורכת קרדיטים רגילים, ועד סוף השנה האפליקציה הראשונה בחינם (עד 20 קרדיטים). Lovable מצטרפת ל-Replit, שהוסיפה יכולת דומה בינואר, במרוץ על מי שרוצה אפליקציה בלי לכתוב קוד.",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch",
+      "added_at": "2026-12-19T18:55:00+02:00"
+    },
+    {
+      "title": "Mercor מודה: לקוחות הקפיאו פרויקטים אחרי אירוע אבטחה",
+      "summary": "סטארט-אפ הדאטה לאימון מודלי AI אישר שמתקפת סייבר בסוף נובמבר פגעה ב\"חלקים מוגבלים\" מהתשתית שלו ונבלמה בתוך 24 שעות, ושחלק מהלקוחות עצרו פרויקטים לבדיקת אבטחה. לפי Forbes גם Google השהתה את העבודה עם החברה. במקביל המנכ\"ל ברנדן פודי הודיע שהחברה מפסיקה החודש את המכירות לסין, שהיו פחות מ-1% מההכנסות, וזה מראה כמה ספקי הדאטה הפכו לנקודת תורפה רגישה של מעבדות ה-AI.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800",
+      "added_at": "2026-12-19T18:55:00+02:00"
+    },
+    {
       "title": "Thinking Machines של מירה מוראטי משיקה בתצוגה מוגבלת את Inkling Interaction, מודל שיחה בזמן אמת",
       "summary": "המודל מקשיב ומדבר בו-זמנית, מבין וידאו ושיתוף מסך, מחליט בעצמו מתי לדבר ויכול להעביר משימות קשות לסוכנים ברקע. בארה\"ב יש הדגמה חינמית בדפדפן (עד 6 דקות לשיחה ו-15 שיחות ביום), ומפתחים נרשמים לרשימת המתנה. לפי מדדי החברה הוא עוקף בקושי את Gemini 4 Live באיכות, אבל מגיב לאט יותר, וזה מצטרף לגל מודלי הקול של OpenAI, Google, Meta ו-Anthropic מהשבוע האחרון.",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -162,25 +177,17 @@
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
       "added_at": "2026-12-19T06:54:00+02:00"
-    },
-    {
-      "title": "Claude מקבל יכולות עבודה בקול: הפעלת משימות, הכתבה ותרגום בזמן אמת",
-      "summary": "Anthropic הרחיבה את מצב הקול של Claude כך שאפשר להפעיל בדיבור משימות כמו בניית מצגת, כתיבת מסמך או עדכון גיליון, בלי להפסיק לדבר. נוספו גם הכתבה, Quick Write לניסוח תשובות ו-Live Translate לשיחות דו-כיווניות ב-60 שפות: ההכתבה זמינה גם בחינם, הפעלת המשימות במסלולים בתשלום, והתרגום בבטא באנדרואיד וב-iOS. המהלך מגיע אחרי גל השקות קוליות של OpenAI, Google ו-Meta, ומזיז את הקול מעוזר שיחה לכלי עבודה.",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
-      "added_at": "2026-12-18T18:55:00+02:00"
-    },
-    {
-      "title": "Cybercab אוטונומי של Tesla התנגש במחסום בטקסס, בזמן שהחברה מרחיבה את שירות הרובוטקסי",
-      "summary": "רכב Cybercab בלי נוסעים התנגש ביום שלישי במחסום צפונית לאוסטין, לפי המשטרה אחרי תמרון התחמקות מהתנגשות אפשרית, ואיש לא נפגע. התאונה קרתה באזור שירות שהורחב לאחרונה, ולפי נתוני מעקב השירות שם הופסק מאז. רשות בטיחות הדרכים האמריקאית (NHTSA) בקשר עם Tesla אבל לא פתחה חקירה רשמית, וזה רגיש במיוחד כי ל-Cybercab אין הגה ודוושות.",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805",
-      "added_at": "2026-12-18T18:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "טראמפ מאיים להוציא את החיילים האמריקאים מדרום קוריאה בגלל הגירעון המסחרי",
+      "summary": "בפגישה עם נשיא דרום קוריאה לי ג'ה-מיונג במאר-א-לאגו הוא ציין גירעון של 90 מיליארד דולר ואיים על 28,500 החיילים בחצי האי, אבל לא סוכמו צעדים, והוא גם אמר שייפגש עם קים ג'ונג-און בשנה הבאה.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26352775202731-1797662067.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-19T18:55:00+02:00"
+    },
     {
       "title": "לראשונה מאז 1961: מועצת הביטחון לא הצליחה לבחור מזכ\"ל לאו\"ם, וימונה ממלא מקום",
       "summary": "אחרי 11 הצבעות כושלות מאז יולי אף מועמד לא קיבל את תמיכת חמש החברות הקבועות, והקדנציה של גוטרש נגמרת ב-31 בדצמבר, אז הבכירה הגיאנית קתרין פולארד הוצעה כממלאת מקום לחודשיים.",
@@ -195,13 +202,6 @@
       "url": "https://www.tpr.org/criminal-justice/2026-12-18/federal-judge-sentences-luigi-mangione-to-35-years-in-prison",
       "source": "Texas Public Radio (NPR)",
       "added_at": "2026-12-19T12:54:00+02:00"
-    },
-    {
-      "title": "מחירי הנפט זינקו ב-4% אחרי שאיראן תקפה לפחות שמונה מכליות ביממה",
-      "summary": "לפי מקורות ביטחון ימי זו ההתקפה הרחבה ביותר ביום אחד מאז תחילת המלחמה בפברואר, עם תקיפות ליד פוג'יירה, במצר הורמוז וליד בצרה, וברנט נסגר על 89.66 דולר לחבית.",
-      "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns",
-      "source": "Reuters (Euronext)",
-      "added_at": "2026-12-19T06:54:00+02:00"
     }
   ],
   "ai_notes": [
