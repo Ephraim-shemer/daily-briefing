@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T18:55:00+02:00",
+  "last_updated": "2026-12-19T06:54:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -116,6 +116,38 @@
   ],
   "tech_news": [
     {
+      "title": "ChatGPT מקבל וידאו חי: אפשר להראות לו את הסביבה דרך המצלמה או לשתף את מסך הטלפון",
+      "summary": "OpenAI השיקה את GPT-Live-1.2, גרסה חדשה של מודל הקול שמבין גם וידאו, והיא עכשיו מודל ברירת המחדל במצב הקול למנויי Plus, Pro, Business ו-Enterprise. משתמשי Free ו-Go מקבלים גרסה מצומצמת, נוספו 15 קולות חדשים, והמודל זמין גם למפתחים ב-API. זו תשובה ישירה ל-Gemini Live של Google, וגם הכנה סבירה למכשיר החומרה של OpenAI אם תהיה בו מצלמה.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
+      "added_at": "2026-12-19T06:54:00+02:00"
+    },
+    {
+      "title": "מערכת הרשומות הרפואיות AdvancedMD מושבתת כבר יומיים בגלל \"חשש אבטחה\"",
+      "summary": "התוכנה בענן, שמשמשת כ-65 אלף רופאים ביותר מ-14 אלף מרפאות בארה\"ב, מושבתת מאז 16 בדצמבר, כולל מרשמים אלקטרוניים, טלרפואה, פורטל מטופלים וזימון תורים. החברה לא אישרה מתקפת סייבר ומועד החזרה נדחה שוב ושוב, ומרפאות עובדות עם לוחות זמנים מודפסים ו-Google Docs. זו עוד תזכורת עד כמה תשתיות בריאות תלויות בספק ענן יחיד.",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800",
+      "added_at": "2026-12-19T06:54:00+02:00"
+    },
+    {
+      "title": "EFF דורשת מ-Google לאפשר לכולם לכבות את ה-AI בחיפוש, ומשיקה תוסף שמסיר אותו",
+      "summary": "במסגרת הסדר של מיליארד דולר עם ה-FTC, Google הסכימה לאפשר לבתי ספר לכבות את תכונות ה-AI בחיפוש, וה-EFF טוענת שזה מפריך את הטענה של Google שאי אפשר להפריד ביניהם. הארגון שחרר את Just the Links, תוסף חינמי שחוסם את AI Overviews ב-Google וב-Bing ועובד ב-Chrome, Safari, Firefox, Edge ועוד. מי שרוצה תוצאות חיפוש נקיות יכול להתקין אותו כבר עכשיו.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "added_at": "2026-12-19T06:54:00+02:00"
+    },
+    {
+      "title": "לוטניק: יצרניות השבבים יחויבו להשבית מרחוק שבבים שהוברחו לסין",
+      "summary": "שר המסחר האמריקאי הווארד לוטניק אמר בשימוע בסנאט שמשרדו מנסח כלל שיחייב את Nvidia, Intel ו-AMD להטמיע בשבבים המוגבלים ליצוא תוכנת מעקב מיקום, ושבבים שיגיעו לסין יפסיקו לעבוד. לדבריו הכלל יפורסם בתוך כחודש. זה צעד חריף בהרבה ממה ש-Nvidia הציעה עד היום, וצפויה התנגדות מהיצרניות, כי ללקוחות בחו\"ל לא נעים לדעת שממשלת ארה\"ב יכולה לכבות להם את החומרה.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
+      "added_at": "2026-12-19T06:54:00+02:00"
+    },
+    {
       "title": "Claude מקבל יכולות עבודה בקול: הפעלת משימות, הכתבה ותרגום בזמן אמת",
       "summary": "Anthropic הרחיבה את מצב הקול של Claude כך שאפשר להפעיל בדיבור משימות כמו בניית מצגת, כתיבת מסמך או עדכון גיליון, בלי להפסיק לדבר. נוספו גם הכתבה, Quick Write לניסוח תשובות ו-Live Translate לשיחות דו-כיווניות ב-60 שפות: ההכתבה זמינה גם בחינם, הפעלת המשימות במסלולים בתשלום, והתרגום בבטא באנדרואיד וב-iOS. המהלך מגיע אחרי גל השקות קוליות של OpenAI, Google ו-Meta, ומזיז את הקול מעוזר שיחה לכלי עבודה.",
       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
@@ -146,41 +178,23 @@
       "source": "The Register",
       "image": "https://image.theregister.com/5220288.jpg?imageId=5220288&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "added_at": "2026-12-18T12:55:00+02:00"
-    },
-    {
-      "title": "Spotify מאפשרת להעלות קבצי אודיו אישיים ולהאזין להם בכל המכשירים",
-      "summary": "עד עכשיו קבצים מקומיים התנגנו רק במכשיר שממנו הועלו, ועכשיו אפשר להאזין להם גם בטלפון, במחשב ובטלוויזיה, ולשתף אותם עם עד 10 אנשים. הפיצ'ר זמין למשתמשי Free ו-Premium מגיל 18 בשווקים נבחרים, עם מגבלת שימוש שלא פורסמה, והקבצים לא מופיעים בחיפוש ולא מניבים תמלוגים. בכך Spotify מדביקה את YouTube Music ו-Apple Music, שכבר מציעות ספרייה אישית בענן.",
-      "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/02/spotify-logo-phone-GettyImages-2236404299.jpg?w=1024",
-      "added_at": "2026-12-18T12:55:00+02:00"
-    },
-    {
-      "title": "Anthropic השיקה את Claude Conjectures: מאות השערות ביולוגיות של סוכני Claude, ועד 100 מיליון דולר במענקים לבדוק אותן",
-      "summary": "צוותי סוכנים של Claude ניתחו במשך כחודשיים נתוני גנומיקה ציבוריים והפיקו עשרות אלפי מועמדים לתגליות, שמדעני Anthropic סיננו לקטלוג פתוח של כמה מאות השערות, כל אחת עם ראיות וניסויים מוצעים. מעבדות אקדמיות ומלכ\"רים יכולים לקבל 120 אלף דולר במזומן ועוד 100 אלף דולר בקרדיטים לכל השערה, בתנאי שיפרסמו את התוצאות, גם השליליות, תוך חצי שנה. לארבע השערות כבר יש ראיות מעבדה ראשוניות, והבדיקה של הבקשות מתחילה בשבוע הראשון של ינואר.",
-      "url": "https://www.anthropic.com/conjectures",
-      "source": "Anthropic",
-      "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
-      "added_at": "2026-12-18T06:55:00+02:00"
-    },
-    {
-      "title": "Mistral השיקה שני מודלים פתוחים חדשים כדי להתחרות בדומיננטיות הסינית",
-      "summary": "Mistral Flash 5, עם 422 מיליארד פרמטרים, משתווה לפי החברה ל-DeepSeek V4.1 Flash, ו-Mistral Nano הקטן רץ על כרטיס H100 יחיד ומושווה ל-Claude Haiku 5.5. שני המודלים אומנו מאפס בשיתוף Nvidia, עם דגש על רצפים ארוכים של סוכנים. המסר של Mistral הוא שחברות באירופה כבר לא צריכות להסתמך על מודלים פתוחים מסין.",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
-      "added_at": "2026-12-18T06:55:00+02:00"
-    },
-    {
-      "title": "Thinking Machines של מירה מוראטי פתחה תצוגה מקדימה למודל הזמן-אמת שלה",
-      "summary": "Inkling Interaction מקשיב ומדבר בו זמנית, מבין קול, וידאו ושיתוף מסך, ויכול להעביר משימות כבדות לסוכנים ברקע. דמו חינמי זמין בארה\"ב בלבד, ובמדדי החברה הוא עוקף בקושי את Gemini Live של Google אבל מתחיל לדבר לאט יותר. ההשקה מגיעה שבעה חודשים אחרי ההצגה הראשונה, בזמן שהחברה מגייסת לפי שווי נמוך מהיעד המקורי ואחרי עזיבה של כמה ממייסדיה.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
-      "added_at": "2026-12-18T06:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "מחירי הנפט זינקו ב-4% אחרי שאיראן תקפה לפחות שמונה מכליות ביממה",
+      "summary": "לפי מקורות ביטחון ימי זו ההתקפה הרחבה ביותר ביום אחד מאז תחילת המלחמה בפברואר, עם תקיפות ליד פוג'יירה, במצר הורמוז וליד בצרה, וברנט נסגר על 89.66 דולר לחבית.",
+      "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns",
+      "source": "Reuters (Euronext)",
+      "added_at": "2026-12-19T06:54:00+02:00"
+    },
+    {
+      "title": "ה-FDA אישר את Glemway של Novo Nordisk, זריקה שבועית שהביאה לירידה של כ-20% במשקל",
+      "summary": "התרופה משלבת סמגלוטייד (Wegovy) עם קגרילינטייד, חומר שלא אושר קודם, ובניסוי של 68 שבועות המשתתפים ירדו בכ-20% ממשקלם לעומת 3% בפלצבו.",
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
+      "source": "FDA",
+      "added_at": "2026-12-19T06:54:00+02:00"
+    },
     {
       "title": "סגנית נשיא הפיליפינים שרה דוטרטה הודחה בהליך הדחה בסנאט",
       "summary": "בית הדין של הסנאט הרשיע אותה 15 מול 4 בצבירת עושר בלתי מוסבר, והיא מודחת מיד ומנועה מלכהן בכל תפקיד ציבורי, מה שמסיים את סיכוייה להתמודד לנשיאות.",
@@ -188,22 +202,6 @@
       "source": "Philippine Daily Inquirer",
       "image": "https://newsinfo.inquirer.net/files/2026/12/sara-convicted-17dec2026.jpg",
       "added_at": "2026-12-18T18:55:00+02:00"
-    },
-    {
-      "title": "הקונגרס עקף את הווטו של טראמפ על חוק תיקי אפשטיין השני",
-      "summary": "בית הנבחרים הצביע 415 מול 5 והסנאט הצטרף, והחוק החדש מאפשר לחברי קונגרס, לתובעים כלליים ולנפגעות לתבוע את משרד המשפטים אם לא יפרסם את תיקי אפשטיין כנדרש.",
-      "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
-      "source": "CBS News",
-      "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/17/360db6c3-665d-4119-8663-aab56dd9c165/thumbnail/1200x630/fdb721d22cca4085595d22c268eb4291/gettyimages-2260273039.jpg",
-      "added_at": "2026-12-18T12:55:00+02:00"
-    },
-    {
-      "title": "ראש ממשלת בריטניה ברנהאם: בית הלורדים יבוטל לפני 2030",
-      "summary": "במסגרת תוכנית רפורמה ל-10 שנים, אנדי ברנהאם הודיע שבית הלורדים הלא נבחר יוחלף אחרי הבחירות הבאות בסנאט נבחר של האומות והאזורים.",
-      "url": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030",
-      "source": "PBS NewsHour",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T104305Z_751065565_RC2L9PAOQAKC_RTRMADP_3_BRITAIN-POLITICS-BURNHAM-1024x683.jpg",
-      "added_at": "2026-12-18T06:55:00+02:00"
     }
   ],
   "ai_notes": [
@@ -211,11 +209,6 @@
       "text": "הדולר ירד היום ב-1.25% ל-3.321 שקל ומחק כמעט את כל העלייה של השבוע, יומיים אחרי שנגע ב-3.379, קרוב לשיא השנתי. התנודות בשבוע האחרון חדות במיוחד, אז אם אתה מתכנן לקנות דולרים, עדיף לפרוס את ההמרה על כמה ימים ולא לנחש את הכיוון.",
       "reason": "ירידה של יותר מ-1% ביום בדולר",
       "added_at": "2026-12-18T12:55:00+02:00"
-    },
-    {
-      "text": "הדולר קפץ היום ב-1.27% ל-3.356 שקל, קרוב לשיא השנתי של 3.38 מסוף נובמבר ובערך 18% מעל השפל של מאי. הסיבה העיקרית היא העלאת הריבית של הפד ל-4%-4.25%, שהופכת את הפער מול הריבית בישראל (3.25%) לרחב יותר. אם אתה מתכנן הוצאה גדולה בדולרים, שווה לעקוב בימים הקרובים.",
-      "reason": "קפיצה של יותר מ-1% ביום בדולר",
-      "added_at": "2026-12-15T18:55:00+02:00"
     }
   ]
 }
