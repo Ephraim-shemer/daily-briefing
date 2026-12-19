@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T06:54:00+02:00",
+  "last_updated": "2026-12-19T12:54:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -116,6 +116,22 @@
   ],
   "tech_news": [
     {
+      "title": "Thinking Machines של מירה מוראטי משיקה בתצוגה מוגבלת את Inkling Interaction, מודל שיחה בזמן אמת",
+      "summary": "המודל מקשיב ומדבר בו-זמנית, מבין וידאו ושיתוף מסך, מחליט בעצמו מתי לדבר ויכול להעביר משימות קשות לסוכנים ברקע. בארה\"ב יש הדגמה חינמית בדפדפן (עד 6 דקות לשיחה ו-15 שיחות ביום), ומפתחים נרשמים לרשימת המתנה. לפי מדדי החברה הוא עוקף בקושי את Gemini 4 Live באיכות, אבל מגיב לאט יותר, וזה מצטרף לגל מודלי הקול של OpenAI, Google, Meta ו-Anthropic מהשבוע האחרון.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+      "added_at": "2026-12-19T12:54:00+02:00"
+    },
+    {
+      "title": "Mistral משחררת שני מודלים פתוחים חדשים ומכוונת ישר לשליטה הסינית בתחום",
+      "summary": "Mistral Nano קטן מספיק לרוץ על כרטיס H100 יחיד, ולפי החברה הוא ברמה של Claude Haiku 5.5, ו-Mistral Flash 5 עם 422 מיליארד פרמטרים מתחרה ב-DeepSeek V4.1 Flash. שניהם אומנו מאפס בשיתוף Nvidia, והמשקולות זמינים להורדה. המסר של Mistral לחברות אירופיות: אין יותר צורך במודלים פתוחים מסין, והיא גם גייסה 229 מיליון יורו בחוב למרכזי נתונים בצרפת.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
+      "added_at": "2026-12-19T12:54:00+02:00"
+    },
+    {
       "title": "ChatGPT מקבל וידאו חי: אפשר להראות לו את הסביבה דרך המצלמה או לשתף את מסך הטלפון",
       "summary": "OpenAI השיקה את GPT-Live-1.2, גרסה חדשה של מודל הקול שמבין גם וידאו, והיא עכשיו מודל ברירת המחדל במצב הקול למנויי Plus, Pro, Business ו-Enterprise. משתמשי Free ו-Go מקבלים גרסה מצומצמת, נוספו 15 קולות חדשים, והמודל זמין גם למפתחים ב-API. זו תשובה ישירה ל-Gemini Live של Google, וגם הכנה סבירה למכשיר החומרה של OpenAI אם תהיה בו מצלמה.",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -162,46 +178,30 @@
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-austin-giga-getty.jpg?resize=1200,805",
       "added_at": "2026-12-18T18:55:00+02:00"
-    },
-    {
-      "title": "האיחוד האירופי קנס את TikTok בכ-2 מיליארד דולר בגלל עיצוב ממכר",
-      "summary": "הנציבות האירופית הטילה על TikTok קנס של 1.91 מיליארד יורו, הגדול ביותר עד היום לפי חוק השירותים הדיגיטליים (DSA), בטענה שגלילה אינסופית וניגון אוטומטי מובילים לשימוש כפייתי, ושכלי הגבלת זמן המסך שלה לא אפקטיביים. לפי הנציבות, כ-15% מהקטינים מבלים באפליקציה יותר מארבע שעות ביום. TikTok תצטרך להגביל את הגלילה האינסופית, להוסיף הפסקות ולמנוע שימוש של קטינים בלילה, עם תוכנית פעולה עד סוף מאי 2027, והיא כבר הודיעה שתערער.",
-      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/GettyImages-2259084458.jpg?resize=1200,801",
-      "added_at": "2026-12-18T12:55:00+02:00"
-    },
-    {
-      "title": "GPT-6.3 Astra של OpenAI ניחש קודי נעילה של אייפון מסרטון של תנועות האגודל",
-      "summary": "בבדיקה של פלטפורמת Intelligence המודל זיהה קוד בן ארבע ספרות תוך עשרה ניסיונות ב-4 מתוך 5 סרטונים, אף שהמסך עצמו לא נראה בהם. Gemini 4 Neon הצליח רק באחד, ו-Claude Opus 5.5 סירב ואז לא זיהה אף קוד. OpenAI לא הגיבה, והבדיקה מעלה חשש ממשי לשימוש במודלי וידאו למעקב. קוד בן שש ספרות או סיסמה אלפאנומרית לא נבדקו.",
-      "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
-      "source": "The Register",
-      "image": "https://image.theregister.com/5220288.jpg?imageId=5220288&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "added_at": "2026-12-18T12:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "לראשונה מאז 1961: מועצת הביטחון לא הצליחה לבחור מזכ\"ל לאו\"ם, וימונה ממלא מקום",
+      "summary": "אחרי 11 הצבעות כושלות מאז יולי אף מועמד לא קיבל את תמיכת חמש החברות הקבועות, והקדנציה של גוטרש נגמרת ב-31 בדצמבר, אז הבכירה הגיאנית קתרין פולארד הוצעה כממלאת מקום לחודשיים.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25e70cb082-1797646092.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-19T12:54:00+02:00"
+    },
+    {
+      "title": "לואיג'י מנג'יוני נידון ליותר מ-35 שנות מאסר על רצח מנכ\"ל UnitedHealthcare",
+      "summary": "העונש הפדרלי חורג מההנחיות אבל נמוך ממאסר העולם שביקשו התביעה והמשפחה, ובפברואר צפוי להיפתח נגדו גם משפט רצח במדינת ניו יורק.",
+      "url": "https://www.tpr.org/criminal-justice/2026-12-18/federal-judge-sentences-luigi-mangione-to-35-years-in-prison",
+      "source": "Texas Public Radio (NPR)",
+      "added_at": "2026-12-19T12:54:00+02:00"
+    },
     {
       "title": "מחירי הנפט זינקו ב-4% אחרי שאיראן תקפה לפחות שמונה מכליות ביממה",
       "summary": "לפי מקורות ביטחון ימי זו ההתקפה הרחבה ביותר ביום אחד מאז תחילת המלחמה בפברואר, עם תקיפות ליד פוג'יירה, במצר הורמוז וליד בצרה, וברנט נסגר על 89.66 דולר לחבית.",
       "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-4-middle-east-tanker-attacks-fan-supply-concerns",
       "source": "Reuters (Euronext)",
       "added_at": "2026-12-19T06:54:00+02:00"
-    },
-    {
-      "title": "ה-FDA אישר את Glemway של Novo Nordisk, זריקה שבועית שהביאה לירידה של כ-20% במשקל",
-      "summary": "התרופה משלבת סמגלוטייד (Wegovy) עם קגרילינטייד, חומר שלא אושר קודם, ובניסוי של 68 שבועות המשתתפים ירדו בכ-20% ממשקלם לעומת 3% בפלצבו.",
-      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
-      "source": "FDA",
-      "added_at": "2026-12-19T06:54:00+02:00"
-    },
-    {
-      "title": "סגנית נשיא הפיליפינים שרה דוטרטה הודחה בהליך הדחה בסנאט",
-      "summary": "בית הדין של הסנאט הרשיע אותה 15 מול 4 בצבירת עושר בלתי מוסבר, והיא מודחת מיד ומנועה מלכהן בכל תפקיד ציבורי, מה שמסיים את סיכוייה להתמודד לנשיאות.",
-      "url": "https://newsinfo.inquirer.net/2359712/sara-duterte-convicted-ousted-barred-from-govt-posts",
-      "source": "Philippine Daily Inquirer",
-      "image": "https://newsinfo.inquirer.net/files/2026/12/sara-convicted-17dec2026.jpg",
-      "added_at": "2026-12-18T18:55:00+02:00"
     }
   ],
   "ai_notes": [
