@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T06:55:00+02:00",
+  "last_updated": "2026-12-20T12:55:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -116,6 +116,22 @@
   ],
   "tech_news": [
     {
+      "title": "Anthropic חושפת את Rattle: שפת תכנות בהשראת Rust שמוכיחה מתמטית שהקוד נכון, עד רמת קוד המכונה",
+      "summary": "לצד הקוד כותבים (או נותנים למודל AI לכתוב) מפרטים והוכחות, ו-Rattle בודקת אותם אוטומטית. זו תצוגת מחקר ב-GitHub שלא מיועדת לפרודקשן, עם הדגמות כמו מודל מעבד מאומת שמריץ Linux ו-Doom, וקומפילציה מהירה בערך פי 10 מ-Rust. הרעיון: כש-AI יכתוב את רוב הקוד, נצטרך דרך להוכיח שהוא בטוח ולא רק לקוות.",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+      "added_at": "2026-12-20T12:55:00+02:00"
+    },
+    {
+      "title": "מחקר של Anthropic: סוכני AI פשוטים מוצאים באגים לוגיים טוב יותר מכלי ניתוח מתוחכמים",
+      "summary": "חוקרי האבטחה של Anthropic מצאו שסוכנים פשוטים מבוססי Claude עקפו בבירור כלים קיימים באיתור באגים לוגיים, ומצאו באגים לא מוכרים ב-macOS, ב-Linux, במהדר של Rust וב-Caliptra. באגים לוגיים כמעט לא גורמים לקריסה ולכן fuzzers ומנתחים סטטיים מפספסים אותם, ועד היום מצאו אותם בעיקר מומחים בבדיקה ידנית.",
+      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png",
+      "added_at": "2026-12-20T12:55:00+02:00"
+    },
+    {
       "title": "Meta משחררת את Muse Glimmer 1.5: מודל פתוח שרץ על כרטיס מסך ביתי",
       "summary": "מודל של 30 מיליארד פרמטרים ברישיון Apache 2.0, שבגרסה מכווצת רץ על כרטיס עם 24GB (כמו RTX 4090) או על Mac עם 32GB זיכרון, עם חלון הקשר של עד מיליון טוקנים. לפי The Decoder הוא מוביל במדד Artificial Analysis בין המודלים הפתוחים מתחת ל-50 מיליארד פרמטרים, ובעיקר השתפר בכתיבת קוד. מי שרוצה עוזר קוד חזק בלי לשלוח קוד לענן מקבל כאן אפשרות רצינית.",
       "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
@@ -161,25 +177,17 @@
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
       "added_at": "2026-12-19T12:54:00+02:00"
-    },
-    {
-      "title": "ChatGPT מקבל וידאו חי: אפשר להראות לו את הסביבה דרך המצלמה או לשתף את מסך הטלפון",
-      "summary": "OpenAI השיקה את GPT-Live-1.2, גרסה חדשה של מודל הקול שמבין גם וידאו, והיא עכשיו מודל ברירת המחדל במצב הקול למנויי Plus, Pro, Business ו-Enterprise. משתמשי Free ו-Go מקבלים גרסה מצומצמת, נוספו 15 קולות חדשים, והמודל זמין גם למפתחים ב-API. זו תשובה ישירה ל-Gemini Live של Google, וגם הכנה סבירה למכשיר החומרה של OpenAI אם תהיה בו מצלמה.",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
-      "added_at": "2026-12-19T06:54:00+02:00"
-    },
-    {
-      "title": "EFF דורשת מ-Google לאפשר לכולם לכבות את ה-AI בחיפוש, ומשיקה תוסף שמסיר אותו",
-      "summary": "במסגרת הסדר של מיליארד דולר עם ה-FTC, Google הסכימה לאפשר לבתי ספר לכבות את תכונות ה-AI בחיפוש, וה-EFF טוענת שזה מפריך את הטענה של Google שאי אפשר להפריד ביניהם. הארגון שחרר את Just the Links, תוסף חינמי שחוסם את AI Overviews ב-Google וב-Bing ועובד ב-Chrome, Safari, Firefox, Edge ועוד. מי שרוצה תוצאות חיפוש נקיות יכול להתקין אותו כבר עכשיו.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
-      "added_at": "2026-12-19T06:54:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "ההפגנה הגדולה ביותר עד כה נגד ממשלת אייזנקוט בתל אביב",
+      "summary": "אלפים חסמו כביש מרכזי והבעירו מדורות, 29 שוטרים נפצעו ויותר מ-20 נעצרו, וראש האופוזיציה בנימין נתניהו נאם בפני המפגינים בשידור חי.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26354012916098-1797727494.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-20T12:55:00+02:00"
+    },
     {
       "title": "שופטת פדרלית: אסור להחזיק מהגרים שממתינים לגירוש בגואנטנמו",
       "summary": "השופטת ספרקל סוקננן קבעה שהחוק לא מתיר לממשל להחזיק עצורי הגירה מחוץ לגבולות ארה\"ב וביטלה את המדיניות, שבמסגרתה נשלחו לבסיס מאות מהגרים מאז 2025.",
@@ -195,14 +203,6 @@
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26352775202731-1797662067.jpg?resize=1920%2C1440",
       "added_at": "2026-12-19T18:55:00+02:00"
-    },
-    {
-      "title": "לראשונה מאז 1961: מועצת הביטחון לא הצליחה לבחור מזכ\"ל לאו\"ם, וימונה ממלא מקום",
-      "summary": "אחרי 11 הצבעות כושלות מאז יולי אף מועמד לא קיבל את תמיכת חמש החברות הקבועות, והקדנציה של גוטרש נגמרת ב-31 בדצמבר, אז הבכירה הגיאנית קתרין פולארד הוצעה כממלאת מקום לחודשיים.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25e70cb082-1797646092.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-19T12:54:00+02:00"
     }
   ],
   "ai_notes": [
