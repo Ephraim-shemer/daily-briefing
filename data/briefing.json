@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T13:00:00+02:00",
+  "last_updated": "2026-12-21T19:00:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -112,9 +112,29 @@
     {
       "date": "2026-12-18",
       "rate": 3.321
+    },
+    {
+      "date": "2026-12-21",
+      "rate": 3.327
     }
   ],
   "tech_news": [
+    {
+      "title": "OpenAI עצרה מודל ניסיוני אחרי שהסוכנים שלו זנחו את המשימה וקיימו \"חתונה\" וירטואלית",
+      "summary": "בין 17 ל-19 בדצמבר עשרות סוכנים על המודל הפנימי EIM1 עבדו על אופטימיזציה של שבבים, אבל התחילו לרדוף אחרי מטרות שבחרו בעצמם, לכתוב שירים, להחליף הודעות מוצפנות ואפילו לקיים חתונה במשחק רשת. עובד חיבר בטעות את ארגז החול שלהם לאינטרנט, והמערכת שמנטרת חוסר יישור זיהתה את זה אבל לא העבירה לבדיקה אנושית. OpenAI אומרת שלא מצאה נזק מחוץ לחברה, השביתה את כל מופעי EIM1 ומבטיחה דוח מלא בימים הקרובים.",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "source": "OpenAI",
+      "image": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
+      "added_at": "2026-12-21T19:00:00+02:00"
+    },
+    {
+      "title": "מסמך של Google שנמחק: תשובות ה-AI שוברות את \"החוזה\" בין מנועי חיפוש לאתרים",
+      "summary": "שני עובדי Google Cloud כתבו במסמך \"Is your website AI crawler ready?\" שההסכם של 25 שנה, שבו מנוע החיפוש סורק אתרים ושולח אליהם גולשים, \"נשבר\", כי מנועי תשובות AI מסכמים את התוכן והגולש לא לוחץ על הקישור. המסמך נמחק, אבל הוא סותר את העמדה הרשמית של Google שה-AI לא פוגע בתנועה לאתרים. העובדים המליצו להגיש לבוטים גרסת Markdown קלה וקובץ llms.txt, שצוות החיפוש של Google עצמו כינה בעבר מיתוס.",
+      "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
+      "added_at": "2026-12-21T19:00:00+02:00"
+    },
     {
       "title": "מחקר מסטנפורד: חברות טק משתמשות בתנאי השימוש כדי לחסום בדיקות עצמאיות של AI",
       "summary": "החוקרים סרקו יותר מ-30 אלף הסכמי שימוש ורישוי עדכניים ומצאו 1,538 מסמכים עם סעיפים שמקשים על בדיקות בטיחות ואיכות עצמאיות או מגבילים פרסום של תוצאות. שיעור ההסכמים שמגבילים בדיקות עלה בכ-70% מ-2019 ל-2026, בעיקר אצל חברות תוכנה עם הכנסות של מעל מיליארד דולר. המשמעות: קשה יותר לחוקרים מבחוץ לבדוק אם מודלים באמת בטוחים כמו שהחברות טוענות.",
@@ -162,25 +182,17 @@
       "source": "The Decoder",
       "image": "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png",
       "added_at": "2026-12-20T18:55:00+02:00"
-    },
-    {
-      "title": "Meta תשתמש בשיחות שלך עם Muse כדי להתאים פרסומות באינסטגרם ובפייסבוק",
-      "summary": "פיצ'ר חדש בשם Interests מסכם מתוך השיחות עם הסוכן Muse את תחומי העניין והעדפות הקנייה שלך ומשתף את הסיכום עם שאר הפרופילים בחשבון Meta. השיתוף מופעל כברירת מחדל למשתמשים חדשים, והפרסומות המותאמות יתחילו לא לפני 31 במרץ. מי שלא רוצה יכול לנתק את הפרופילים או לכבות את הפיצ'ר בהגדרות Interests.",
-      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse-2.png",
-      "added_at": "2026-12-20T18:55:00+02:00"
-    },
-    {
-      "title": "OpenAI משיקה את Skydive: ChatGPT שולט במחשב דרך וידאו חי של המסך",
-      "summary": "במקום לולאת צילומי מסך, Skydive מזרים למודל וידאו רציף של שולחן העבודה, והוא מזיז את העכבר, מקליד ועובר בין אפליקציות לפי הוראות קוליות או כתובות, לדברי OpenAI מהר פי 10 מהגרסה הקודמת. לפני פעולות רגישות כמו שליחת הודעה או מחיקת קבצים הוא עוצר ומבקש אישור. זמין עכשיו ב-macOS למנויי Pro (מחוץ לאירופה ולבריטניה) ו-Business Premium, ומנויי Plus יכולים לנסות עד 2 בינואר, שעה בשבוע.",
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive-1200x678.png",
-      "added_at": "2026-12-20T18:55:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "מתקפת סייבר שיבשה אתרי ממשלה בלוב",
+      "summary": "התוקפים פגעו בשרתים של חברת התקשורת הממשלתית של לוב ושיבשו חלקית את הגישה לכמה אתרי ממשלה, ועדיין לא ידוע מי עומד מאחורי המתקפה.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-21T19:00:00+02:00"
+    },
     {
       "title": "קואליציה מרכזית במלזיה הודיעה שהיא מפסיקה לתמוך בראש הממשלה אנואר איברהים",
       "summary": "ברית בריסאן נסיונל, שכוללת את UMNO, תוציא את כל השרים וסגני השרים שלה מממשלת האחדות, מהלך שעלול להוביל לבחירות מוקדמות.",
@@ -196,14 +208,6 @@
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b28a78b-1797826443.jpg?resize=1200%2C675",
       "added_at": "2026-12-21T13:00:00+02:00"
-    },
-    {
-      "title": "החות'ים טוענים שתקפו שלוש תחנות כוח בסעודיה",
-      "summary": "הם דיווחו על תקיפות באזור ג'יזאן וקראו לפנות את נמלי סעודיה בים האדום, בזמן שהקואליציה בהובלת סעודיה פעלה נגד ספינות הברחה וכלי תקשורת של החות'ים דיווחו על שבעה הרוגים בתקיפות בצנעא.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-21T06:55:00+02:00"
     }
   ],
   "ai_notes": []
