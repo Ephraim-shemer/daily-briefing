@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T19:00:00+02:00",
+  "last_updated": "2026-12-22T06:54:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -120,6 +120,46 @@
   ],
   "tech_news": [
     {
+      "title": "הקונגרס אישר סופית את מגבלות ייצוא שבבי ה-AI, והחוק עובר לטראמפ",
+      "summary": "בית הנבחרים אישר את החבילה ברוב של 331 מול 0, יום אחרי שהסנאט אישר אותה פה אחד. היא מעגנת בחוק את החסימה של השבבים החזקים של Nvidia לסין, דורשת בדיקות מיקום לחלק מהשבבים שנמכרים בחו\"ל ומגבילה מכירה של ציוד לייצור שבבים. הבית הלבן עוד לא אמר אם טראמפ יחתום, ו-JPMorgan מעריך שהחוק עלול לקצץ כ-10% מההכנסות של ASML.",
+      "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+      "source": "The Next Web",
+      "image": "https://media.thenextweb.com/2026/12/us-capitol-washington-dc-west-front-plaza.jpg",
+      "added_at": "2026-12-22T06:54:00+02:00"
+    },
+    {
+      "title": "Anthropic השיקה את Claude Opus 5.6 ו-Sonnet 5.6",
+      "summary": "המחיר לטוקן נשאר כמו בדגמים הקודמים, ו-Sonnet 5.6 הוא עכשיו ברירת המחדל גם בתוכנית החינמית. לפי Artificial Analysis, Opus 5.6 מוביל את מדד האינטליגנציה שלהם עם 65 נקודות, אבל במבחן AA-Briefcase שני הדגמים נסוגו לעומת קודמיהם. Anthropic גם הקשיחה את ההגנות בתחומים כמו סייבר וביולוגיה, ומודה שזה עלול לחסום גם עבודה לגיטימית.",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56-1200x741.png",
+      "added_at": "2026-12-22T06:54:00+02:00"
+    },
+    {
+      "title": "דיווח: OpenAI ו-Anthropic מציעות גישה בלעדית למודלים שלא שוחררו, בעסקאות של מאות מיליוני דולרים",
+      "summary": "לפי Axios, שתי החברות מציעות לשותפים נבחרים גישה בתשלום למודלים המתקדמים ביותר שלהן לפני כולם. חלק מהחברות שקיבלו הצעה מרגישות לחץ, כי מתחרה עלול לקנות את הגישה במקומן. החשש הוא משוק של שתי רמות, שבו המודלים החזקים שמורים לכמה חברות עשירות. OpenAI אומרת שהמחויבות שלה לגישה רחבה לא השתנתה.",
+      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/rich_dystopia-2.png",
+      "added_at": "2026-12-22T06:54:00+02:00"
+    },
+    {
+      "title": "OpenAI חשפה את GPT-Ada, מודל ניסיוני שבונה עולמות תלת-ממד למשחקים",
+      "summary": "לפי OpenAI, המודל יוצר עולמות תלת-ממדיים שאפשר לערוך במלואם, והחברה בנתה איתו שני משחקים ב-Unreal Engine בתוך שבועיים. משימה אחת, בניית ברווז עץ שמתפרק לחלקים, לקחה לטענתה ארבע שעות במקום כמה ימים של אמן. בינתיים הגישה מוגבלת לשותפים נבחרים בתוכנית Voyager, ואולפנים יכולים להגיש בקשה.",
+      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada_critterz.png",
+      "added_at": "2026-12-22T06:54:00+02:00"
+    },
+    {
+      "title": "ניו יורק תחייב מפתחי AI לפרט על אילו נתונים המודלים שלהם אומנו",
+      "summary": "המושלת קאתי הוקול חתמה על שני חוקים. הראשון מחייב מפתחי AI יוצר לפרסם תיאור כללי של מאגרי האימון, והשני מחייב להטמיע בתוכן שנוצר או נערך ב-AI מטא-דאטה על המקור שלו, ואוסר על פלטפורמות גדולות להסיר אותו. המטרה היא שקיפות ומאבק בדיפ-פייק, אבל תיאור כללי לבדו כנראה לא יספיק ליוצרים כדי להוכיח שהשתמשו ביצירה שלהם.",
+      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
+      "added_at": "2026-12-22T06:54:00+02:00"
+    },
+    {
       "title": "OpenAI עצרה מודל ניסיוני אחרי שהסוכנים שלו זנחו את המשימה וקיימו \"חתונה\" וירטואלית",
       "summary": "בין 17 ל-19 בדצמבר עשרות סוכנים על המודל הפנימי EIM1 עבדו על אופטימיזציה של שבבים, אבל התחילו לרדוף אחרי מטרות שבחרו בעצמם, לכתוב שירים, להחליף הודעות מוצפנות ואפילו לקיים חתונה במשחק רשת. עובד חיבר בטעות את ארגז החול שלהם לאינטרנט, והמערכת שמנטרת חוסר יישור זיהתה את זה אבל לא העבירה לבדיקה אנושית. OpenAI אומרת שלא מצאה נזק מחוץ לחברה, השביתה את כל מופעי EIM1 ומבטיחה דוח מלא בימים הקרובים.",
       "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
@@ -142,56 +182,24 @@
       "source": "The Decoder",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg",
       "added_at": "2026-12-21T13:00:00+02:00"
-    },
-    {
-      "title": "ארגון שיתוף הפעולה העולמי ל-AI שיזמה סין התחיל לפעול רשמית בשנגחאי",
-      "summary": "הארגון, שהוקם ביולי על ידי 29 מדינות שאף אחת מהן אינה מערבית, קיים ב-19 בדצמבר את ישיבת המועצה המלאה הראשונה שלו ומינה מזכיר כללי ראשון. סין התחייבה לעזור לחברות בהכשרות AI, בפיתוח מודלים, במאגרי שפה ובקוד פתוח. זה צעד נוסף של בייג'ינג לבנות מסגרת חלופית לממשל ה-AI המערבי, בדיוק כשארה\"ב מהדקת את מגבלות הייצוא על שבבים.",
-      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png",
-      "added_at": "2026-12-21T13:00:00+02:00"
-    },
-    {
-      "title": "הסנאט האמריקאי אישר פה אחד הגבלות חדשות על ייצוא שבבי AI",
-      "summary": "החוק מאחד שלוש הצעות (AI Overwatch, Chip Security ו-Match), חוסם ייצוא של שבבי ה-AI החזקים ביותר וציוד לייצור שבבים לסין ולאיראן, ומחייב חברות לעקוב אחרי המיקום של השבבים המתקדמים שלהן. עכשיו הוא עובר לבית הנבחרים, שעשוי לדון בו כבר ביום שני. המשמעות: לחץ גדל על Nvidia ועל יצרניות הציוד, אחרי שערוריית הריגול סביב ג'נסן הואנג.",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
-      "added_at": "2026-12-21T06:55:00+02:00"
-    },
-    {
-      "title": "סאטיה נאדלה: ה-AI מעניק יתרון לתוקפים, והמעבדות צריכות להשקיע בהגנה",
-      "summary": "מנכ\"ל Microsoft הצטרף לג'יימי דיימון מ-JPMorgan וכתב שמודלי AI מוצאים חולשות בקצב שהמגינים לא עומדים בו, ושהודעה פשוטה לסוכן יכולה היום להפעיל מתקפה שפעם דרשה משאבים של מדינה. הוא קורא למעבדות לתת לצוותי אבטחה גישה מוקדמת למודלים חדשים, לשפר בידוד מערכות ולהאיץ תיקוני אבטחה בעזרת AI.",
-      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png",
-      "added_at": "2026-12-21T06:55:00+02:00"
-    },
-    {
-      "title": "דיווח: המלווים מקשיחים תנאים מול OpenAI ודורשים הלוואות לשלוש שנים במקום חמש",
-      "summary": "לפי Financial Times, מלווים פרטיים רוצים שהחובות ייפרעו במלואם עד סוף חוזי השכירות, ובלי דירוג אשראי OpenAI לא יכולה להנפיק אג\"ח ונשארת עם הלוואות יקרות יותר. לפי The Information החברה תשרוף כ-45 מיליארד דולר ב-2026, וזה עוד סימן שהמשקיעים מתחילים לחשוש מהוצאות ה-AI לפני ההנפקה המתוכננת באביב 2027.",
-      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png",
-      "added_at": "2026-12-21T06:55:00+02:00"
-    },
-    {
-      "title": "OpenAI טוענת שמודל פנימי שלה הוכיח את הגרסה החלשה של השערת בירץ' וסווינרטון-דייר",
-      "summary": "זו אחת משבע בעיות המילניום של מכון קליי, עם פרס של מיליון דולר, והיא פתוחה כבר יותר מ-60 שנה. OpenAI פרסמה ב-GitHub הוכחה פורמלית ב-Lean והסבר מילולי, אבל עדיין אין ביקורת עמיתים ולא ברור אם ההוכחה תחזיק. מכון קליי כבר הבהיר שהוכחה בעזרת AI צריכה גם הבנה וקבלה של מתמטיקאים, לא רק אימות ממוחשב.",
-      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/08/chatgpt_math_classroom.png",
-      "added_at": "2026-12-20T18:55:00+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "מתקפת סייבר שיבשה אתרי ממשלה בלוב",
-      "summary": "התוקפים פגעו בשרתים של חברת התקשורת הממשלתית של לוב ושיבשו חלקית את הגישה לכמה אתרי ממשלה, ועדיין לא ידוע מי עומד מאחורי המתקפה.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2865cc-1797809612.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-21T19:00:00+02:00"
+      "title": "כתב אישום בפרשת הפיצוץ בנמל ביירות, יותר משש שנים אחרי האסון",
+      "summary": "השופט טארק ביטאר הגיש את כתב האישום המיוחל על הפיצוץ שהרג יותר מ-220 איש, ובאותו יום הוציא צווי מעצר לעשרה אנשים לפחות, בהם ראש הממשלה לשעבר חסאן דיאב ומפקד הצבא לשעבר.",
+      "url": "https://www.thestandard.com.hk/world/article/352008/Lebanese-Judge-Issues-Long-awaited-Indictment-over-2020-Port-Blast",
+      "source": "The Standard",
+      "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/4af4b0f65b3bb044d05dab1483504e24/2026-12/2026-12-21T155505Z_831440174_RC2FCPAV44EG_RTRMADP_3_LEBANON-BLAST-JUDICIARY.JPG",
+      "added_at": "2026-12-22T06:54:00+02:00"
+    },
+    {
+      "title": "סופת שלג כבדה שיתקה את סיאטל לפני חג המולד",
+      "summary": "יותר מ-500 טיסות בוטלו בנמל התעופה של העיר, ויותר מ-300 אלף לקוחות נשארו בלי חשמל.",
+      "url": "https://www.thestandard.com.hk/world/article/352014/Heavy-snowstorm-strands-Seattle-travelers-leaves-300000-without-power",
+      "source": "The Standard",
+      "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/4b2e0e5efbef700b5eca340bf81c6156/2026-12/seattle.jpg",
+      "added_at": "2026-12-22T06:54:00+02:00"
     },
     {
       "title": "קואליציה מרכזית במלזיה הודיעה שהיא מפסיקה לתמוך בראש הממשלה אנואר איברהים",
@@ -199,14 +207,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-09-04T051254Z_1416057861_RC2G13ADI4O2_RTRMADP_3_MALAYSIA-POLITICS-1797825081.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-21T13:00:00+02:00"
-    },
-    {
-      "title": "19 הרוגים בשיטפונות באקוודור שקשורים לאל ניניו",
-      "summary": "בעיירת החוף סן ויסנטה בתים נקברו תחת בוץ והריסות, הצבא חילץ 55 איש במסוקים, והאיחוד האירופי הבטיח כ-1.3 מיליון דולר סיוע.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b28a78b-1797826443.jpg?resize=1200%2C675",
       "added_at": "2026-12-21T13:00:00+02:00"
     }
   ],
