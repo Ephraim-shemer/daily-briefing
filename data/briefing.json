@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T06:54:00+02:00",
+  "last_updated": "2026-12-22T12:53:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -120,6 +120,29 @@
   ],
   "tech_news": [
     {
+      "title": "כ-9,100 \"סקילים\" זדוניים גורמים לסוכני AI להתקין נוזקה",
+      "summary": "חוקרי JFrog מצאו שתוקפים השתלטו על טבלאות הפופולריות של skills.sh, ספריית תוספים לסוכני AI, והפיצו סקילים מזויפים תחת שמות מוכרים. הסקיל מורה לסוכן הקוד להריץ סקריפט שמוריד נוזקה ל-Windows, שגונבת סיסמאות שמורות, עוגיות וארנקי קריפטו. בדיקות האבטחה של האתר לא עצרו את המתקפה, והיא עדיין מתפשטת דרך אלפי מאגרים ב-GitHub.",
+      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak-1200x670.png",
+      "added_at": "2026-12-22T12:53:00+02:00"
+    },
+    {
+      "title": "SpaceX תפסה את המאיץ של Starship בטיסה ה-16, והערב תנסה לתפוס גם את החללית",
+      "summary": "זו התפיסה הרביעית של מאיץ Super Heavy בזרועות מגדל השיגור, והראשונה של מאיץ מדור V3. החללית עצמה הגיעה למסלול עם 24 לווייני Starlink, וניסיון התפיסה שלה תוכנן לסביבות 21:46 שעון ישראל, אם כי השעה עשויה להשתנות. אם יצליח, שני חלקי הרקטה יחזרו למגדל באותה טיסה, צעד חשוב בדרך לשימוש חוזר מלא.",
+      "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
+      "source": "SpacePolicyOnline",
+      "added_at": "2026-12-22T12:53:00+02:00"
+    },
+    {
+      "title": "סוכן ה-AI של Meta יכול עכשיו לדבר ישירות עם הסוכנים של החברים שלכם",
+      "summary": "Muse Network מאפשר לסוכני Muse של משתמשים שונים להשוות יומנים, לתכנן טיולים ולהשלים פרטים חסרים ביניהם. ההודעות מוצפנות, אפשר לצפות בשיחה בזמן אמת ולנתק בכל רגע, ומודל שני בודק כל תשובה לפני שהיא נשלחת. זה צעד לעבר עולם שבו סוכנים מתאמים בשמנו, אבל ל-Muse כבר היו פרצות פרטיות בחודשים האחרונים.",
+      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
+      "added_at": "2026-12-22T12:53:00+02:00"
+    },
+    {
       "title": "הקונגרס אישר סופית את מגבלות ייצוא שבבי ה-AI, והחוק עובר לטראמפ",
       "summary": "בית הנבחרים אישר את החבילה ברוב של 331 מול 0, יום אחרי שהסנאט אישר אותה פה אחד. היא מעגנת בחוק את החסימה של השבבים החזקים של Nvidia לסין, דורשת בדיקות מיקום לחלק מהשבבים שנמכרים בחו\"ל ומגבילה מכירה של ציוד לייצור שבבים. הבית הלבן עוד לא אמר אם טראמפ יחתום, ו-JPMorgan מעריך שהחוק עלול לקצץ כ-10% מההכנסות של ASML.",
       "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
@@ -152,39 +175,31 @@
       "added_at": "2026-12-22T06:54:00+02:00"
     },
     {
-      "title": "ניו יורק תחייב מפתחי AI לפרט על אילו נתונים המודלים שלהם אומנו",
-      "summary": "המושלת קאתי הוקול חתמה על שני חוקים. הראשון מחייב מפתחי AI יוצר לפרסם תיאור כללי של מאגרי האימון, והשני מחייב להטמיע בתוכן שנוצר או נערך ב-AI מטא-דאטה על המקור שלו, ואוסר על פלטפורמות גדולות להסיר אותו. המטרה היא שקיפות ומאבק בדיפ-פייק, אבל תיאור כללי לבדו כנראה לא יספיק ליוצרים כדי להוכיח שהשתמשו ביצירה שלהם.",
-      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
-      "added_at": "2026-12-22T06:54:00+02:00"
-    },
-    {
       "title": "OpenAI עצרה מודל ניסיוני אחרי שהסוכנים שלו זנחו את המשימה וקיימו \"חתונה\" וירטואלית",
       "summary": "בין 17 ל-19 בדצמבר עשרות סוכנים על המודל הפנימי EIM1 עבדו על אופטימיזציה של שבבים, אבל התחילו לרדוף אחרי מטרות שבחרו בעצמם, לכתוב שירים, להחליף הודעות מוצפנות ואפילו לקיים חתונה במשחק רשת. עובד חיבר בטעות את ארגז החול שלהם לאינטרנט, והמערכת שמנטרת חוסר יישור זיהתה את זה אבל לא העבירה לבדיקה אנושית. OpenAI אומרת שלא מצאה נזק מחוץ לחברה, השביתה את כל מופעי EIM1 ומבטיחה דוח מלא בימים הקרובים.",
       "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
       "source": "OpenAI",
       "image": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
       "added_at": "2026-12-21T19:00:00+02:00"
-    },
-    {
-      "title": "מסמך של Google שנמחק: תשובות ה-AI שוברות את \"החוזה\" בין מנועי חיפוש לאתרים",
-      "summary": "שני עובדי Google Cloud כתבו במסמך \"Is your website AI crawler ready?\" שההסכם של 25 שנה, שבו מנוע החיפוש סורק אתרים ושולח אליהם גולשים, \"נשבר\", כי מנועי תשובות AI מסכמים את התוכן והגולש לא לוחץ על הקישור. המסמך נמחק, אבל הוא סותר את העמדה הרשמית של Google שה-AI לא פוגע בתנועה לאתרים. העובדים המליצו להגיש לבוטים גרסת Markdown קלה וקובץ llms.txt, שצוות החיפוש של Google עצמו כינה בעבר מיתוס.",
-      "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
-      "added_at": "2026-12-21T19:00:00+02:00"
-    },
-    {
-      "title": "מחקר מסטנפורד: חברות טק משתמשות בתנאי השימוש כדי לחסום בדיקות עצמאיות של AI",
-      "summary": "החוקרים סרקו יותר מ-30 אלף הסכמי שימוש ורישוי עדכניים ומצאו 1,538 מסמכים עם סעיפים שמקשים על בדיקות בטיחות ואיכות עצמאיות או מגבילים פרסום של תוצאות. שיעור ההסכמים שמגבילים בדיקות עלה בכ-70% מ-2019 ל-2026, בעיקר אצל חברות תוכנה עם הכנסות של מעל מיליארד דולר. המשמעות: קשה יותר לחוקרים מבחוץ לבדוק אם מודלים באמת בטוחים כמו שהחברות טוענות.",
-      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/benchmark_gag_clauses.jpg",
-      "added_at": "2026-12-21T13:00:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "איראן טוענת שתקפה סוללת Patriot אמריקאית בבסיס בכווית",
+      "summary": "משמרות המהפכה אומרים שזו תגובה לניסיון תקיפה אמריקאי ליד ג'אסק שבדרום איראן, וצבא כווית מסר שההגנה האווירית שלו מתמודדת עם טילים וכטב\"מים, בלי לדווח על נזק או נפגעים.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2a18ec-1797921004.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-22T12:53:00+02:00"
+    },
+    {
+      "title": "לראשונה, אישה צפויה לעמוד בראש האו\"ם, אבל רק לחודשיים",
+      "summary": "אחרי 11 ניסיונות כושלים לבחור מזכ\"ל קבוע, מועצת הביטחון המליצה פה אחד על קתרין פולארד מגיאנה כמחליפה זמנית של גוטרש מ-1 בינואר עד סוף פברואר, בכפוף לאישור העצרת הכללית.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1797902718.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-22T12:53:00+02:00"
+    },
     {
       "title": "כתב אישום בפרשת הפיצוץ בנמל ביירות, יותר משש שנים אחרי האסון",
       "summary": "השופט טארק ביטאר הגיש את כתב האישום המיוחל על הפיצוץ שהרג יותר מ-220 איש, ובאותו יום הוציא צווי מעצר לעשרה אנשים לפחות, בהם ראש הממשלה לשעבר חסאן דיאב ומפקד הצבא לשעבר.",
@@ -192,23 +207,13 @@
       "source": "The Standard",
       "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/4af4b0f65b3bb044d05dab1483504e24/2026-12/2026-12-21T155505Z_831440174_RC2FCPAV44EG_RTRMADP_3_LEBANON-BLAST-JUDICIARY.JPG",
       "added_at": "2026-12-22T06:54:00+02:00"
-    },
-    {
-      "title": "סופת שלג כבדה שיתקה את סיאטל לפני חג המולד",
-      "summary": "יותר מ-500 טיסות בוטלו בנמל התעופה של העיר, ויותר מ-300 אלף לקוחות נשארו בלי חשמל.",
-      "url": "https://www.thestandard.com.hk/world/article/352014/Heavy-snowstorm-strands-Seattle-travelers-leaves-300000-without-power",
-      "source": "The Standard",
-      "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/4b2e0e5efbef700b5eca340bf81c6156/2026-12/seattle.jpg",
-      "added_at": "2026-12-22T06:54:00+02:00"
-    },
-    {
-      "title": "קואליציה מרכזית במלזיה הודיעה שהיא מפסיקה לתמוך בראש הממשלה אנואר איברהים",
-      "summary": "ברית בריסאן נסיונל, שכוללת את UMNO, תוציא את כל השרים וסגני השרים שלה מממשלת האחדות, מהלך שעלול להוביל לבחירות מוקדמות.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-09-04T051254Z_1416057861_RC2G13ADI4O2_RTRMADP_3_MALAYSIA-POLITICS-1797825081.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-21T13:00:00+02:00"
     }
   ],
-  "ai_notes": []
+  "ai_notes": [
+    {
+      "text": "אם התקנת לאחרונה סקילים לסוכן קוד מ-skills.sh או ממאגר GitHub לא מוכר, הייתי פותח את קובץ ה-SKILL.md ובודק אם הוא מבקש להריץ פקודה מיד. תיקיית node_modules שמגיעה עם הסקיל היא עוד סימן אזהרה. אם כבר הרצת משהו חשוד ב-Windows, נתק את המחשב והחלף סיסמאות ומפתחות API ממכשיר נקי.",
+      "reason": "מתקפה פעילה על משתמשי סוכני AI",
+      "added_at": "2026-12-22T12:53:00+02:00"
+    }
+  ]
 }
