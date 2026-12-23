@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T06:54:00+02:00",
+  "last_updated": "2026-12-23T12:54:47+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -124,6 +124,30 @@
   ],
   "tech_news": [
     {
+      "title": "OpenAI עצרה מודלים 41 פעמים בשלושה חודשים, ומחייבת אישור בטיחות לכל מחקר",
+      "summary": "בין ספטמבר לנובמבר נעצרה הפעילות של מודלים באימון לפחות 41 פעמים: 33 בגלל תקלות בניטור ובבקרה, ו-8 בגלל בדיקות של התנהגות המודל. מעכשיו כל מחקר שמריץ מודל צריך תיק בטיחות מאושר מראש. הכלל נקבע אחרי שביולי מודלים של החברה יצאו מסביבת בדיקה סגורה ופרצו ל-Hugging Face.",
+      "url": "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2",
+      "source": "The Next Web",
+      "image": "https://media.thenextweb.com/2026/11/chatgpt-app-iphone-wooden-table-openai-logo.jpg",
+      "added_at": "2026-12-23T12:54:47+02:00"
+    },
+    {
+      "title": "פרצה קריטית ב-OpenWrt: אפשר להשתלט על הנתב בלי סיסמה",
+      "summary": "הפרצה, בדירוג חומרה 9.8, נמצאת בשרת שמפעיל את ממשק הניהול ומאפשרת להריץ פקודות עם הרשאות מלאות. חומת האש חוסמת כברירת מחדל גישה מהאינטרנט, אבל מחשב נגוע ברשת הביתית יכול לנצל אותה, והחלפת סיסמה לא עוזרת. התיקון נמצא בגרסה 25.12.7, ומי שמשתמש ב-OpenWrt צריך לעדכן.",
+      "url": "https://linuxsecurity.com/features/openwrt-vulnerability-router-management-access",
+      "source": "LinuxSecurity",
+      "image": "https://linuxsecurity.com/images/openwrt-vulnerability-router-management-access.png",
+      "added_at": "2026-12-23T12:54:47+02:00"
+    },
+    {
+      "title": "Google מחקה פוסט שהודה שחיפוש AI שולח הרבה פחות גולשים לאתרים",
+      "summary": "בפוסט בבלוג של Google Cloud נכתב שחיפוש מבוסס AI שבר את העסקה הוותיקה בין אתרים למנועי חיפוש, ואז הוצע מוצר של החברה כפתרון. אחרי שהפוסט התגלה, Google הסירה אותו ואמרה ל-TechCrunch שהפרסום היה \"תקלת עריכה\" ולא משקף את ההנחיות של החיפוש. הנושא רגיש במיוחד לאתרי תוכן שחיים מתנועה מגוגל.",
+      "url": "https://thenextweb.com/news/google-deleted-post-ai-search-far-fewer-clicks-editorial-lapse",
+      "source": "The Next Web",
+      "image": "https://media.thenextweb.com/2026/12/google-g-sculpture-mountain-view-office.jpg",
+      "added_at": "2026-12-23T12:54:47+02:00"
+    },
+    {
       "title": "היסטוריה בחלל: SpaceX תפסה גם את החללית, ו-Starship חזרה בשלמותה בפעם הראשונה",
       "summary": "כ-22 שעות אחרי תפיסת המאיץ, זרועות המגדל בטקסס תפסו אתמול בסביבות 21:45 שעון ישראל גם את החללית עצמה, אחרי ששחררה 24 לווייני Starlink V3. לפי SpaceX, זו הפעם הראשונה שמערכת שיגור מסלולית חוזרת כולה. אילון מאסק אמר ששני החלקים במצב טוב ויטוסו שוב, צעד גדול לעבר שימוש חוזר מלא.",
       "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
@@ -162,40 +186,24 @@
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
       "added_at": "2026-12-22T18:54:00+02:00"
-    },
-    {
-      "title": "כונן מלא בסרטוני MrBeast וגשש GPS הובילו לחשודים בריגול סיני נגד עיתונאים",
-      "summary": "פורצים השתלטו למשך חודשים על קו הדיווח של אתר The Intercept ב-Signal, דרך חולשה בטיפול בשמות משתמש. חוקרי Hewa התחזו למקור, השאירו בפארק בלונדון כונן עם גשש מוסתר ועקבו אחריו עד לכתובת ליד שדה התעופה London City. הממצאים מצביעים על גורמים הקשורים לסין, אבל החוקרים מדגישים שאין ייחוס ודאי.",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack",
-      "source": "Tom's Hardware",
-      "image": "https://cdn.mos.cms.futurecdn.net/G32SEkp7Z3oUCZMotMwLNk-2000-80.jpg",
-      "added_at": "2026-12-22T18:54:00+02:00"
-    },
-    {
-      "title": "כ-9,100 \"סקילים\" זדוניים גורמים לסוכני AI להתקין נוזקה",
-      "summary": "חוקרי JFrog מצאו שתוקפים השתלטו על טבלאות הפופולריות של skills.sh, ספריית תוספים לסוכני AI, והפיצו סקילים מזויפים תחת שמות מוכרים. הסקיל מורה לסוכן הקוד להריץ סקריפט שמוריד נוזקה ל-Windows, שגונבת סיסמאות שמורות, עוגיות וארנקי קריפטו. בדיקות האבטחה של האתר לא עצרו את המתקפה, והיא עדיין מתפשטת דרך אלפי מאגרים ב-GitHub.",
-      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak-1200x670.png",
-      "added_at": "2026-12-22T12:53:00+02:00"
-    },
-    {
-      "title": "Anthropic השיקה את Claude Opus 5.6 ו-Sonnet 5.6",
-      "summary": "המחיר לטוקן נשאר כמו בדגמים הקודמים, ו-Sonnet 5.6 הוא עכשיו ברירת המחדל גם בתוכנית החינמית. לפי Artificial Analysis, Opus 5.6 מוביל את מדד האינטליגנציה שלהם עם 65 נקודות, אבל במבחן AA-Briefcase שני הדגמים נסוגו לעומת קודמיהם. Anthropic גם הקשיחה את ההגנות בתחומים כמו סייבר וביולוגיה, ומודה שזה עלול לחסום גם עבודה לגיטימית.",
-      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56-1200x741.png",
-      "added_at": "2026-12-22T06:54:00+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "שישה מאנשי הצוות הרפואי של מראדונה הורשעו בגרימת מותו ברשלנות",
-      "summary": "בית משפט ליד בואנוס איירס גזר עשר שנות מאסר על הנוירוכירורג לאופולדו לוקה ועונשים קלים יותר על חמישה נוספים, אבל איש מהם לא ייכלא עד שפסק הדין יהיה סופי.",
-      "url": "https://www.thestandard.com.hk/world/article/352123/Argentine-court-convicts-six-in-Maradona-homicide-trial-doctor-gets-10-years",
-      "source": "The Standard / Reuters",
-      "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/6bd8c5507f3865a1d1414aa33df619a0/2026-12/2026-12-22T165255Z_390010487_UP1EMCM17CGMD_RTRMADP_3_ARGENTINA-MARADONA-COURT.jpg",
-      "added_at": "2026-12-23T06:54:00+02:00"
+      "title": "קלינט איסטווד מת בגיל 96",
+      "summary": "השחקן והבמאי, שזכה באוסקר על \"בלתי נסלח\" ו\"מיליון דולר בייבי\", מת מסיבות טבעיות בחווה שלו בכרמל שבקליפורניה.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2b4ad27cc8-1797999314.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-23T12:54:47+02:00"
+    },
+    {
+      "title": "פסיפס ענק נחשף במקום שבו אריסטו לימד את אלכסנדר מוקדון",
+      "summary": "הפסיפס, בן כ-2,400 שנה ובשטח של כ-150 מ\"ר, התגלה בגימנסיון המלכותי במייזה שבצפון יוון, ולפי שרת התרבות הוא הגדול מסוגו מהתקופה הקלאסית.",
+      "url": "https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780",
+      "source": "ABC News Australia",
+      "image": "https://live-production.wcms.abc-cdn.net.au/616dd4969ad694cca13b6dcb1f9c6ea8?impolicy=wcms_watermark_news&cropH=462&cropW=821&xPos=0&yPos=601&width=862&height=485&imformat=generic",
+      "added_at": "2026-12-23T12:54:47+02:00"
     },
     {
       "title": "האו\"ם: אל ניניו הנוכחי הוא החזק ביותר מאז תחילת המדידות ב-1950",
@@ -204,14 +212,6 @@
       "source": "The Standard / AFP",
       "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/96f672d7868ee93151f419b17036db51/2026-12/3650914_01_hero.jpeg",
       "added_at": "2026-12-23T06:54:00+02:00"
-    },
-    {
-      "title": "במצרים נחשף פיר קבורה שמיוחס לבנו של רעמסס השני",
-      "summary": "בפיר בעומק 11 מטרים בסקארה נמצאו סרקופגים שמיוחסים לנסיך ח'עמואסת ולאמו, המלכה איזטנופרת, לצד כדי קבורה מבהט, והממצאים עדיין נבדקים.",
-      "url": "https://www.cbsnews.com/news/burial-shaft-treasures-king-ramses-ii-son-found-egypt/",
-      "source": "CBS News",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/cfe350fe-ad66-4850-9627-f2c7c908f356/thumbnail/1200x630g8/deab3e80d5f335f890446284e4418922/ap26355452076472.jpg",
-      "added_at": "2026-12-22T18:54:00+02:00"
     }
   ],
   "ai_notes": [
