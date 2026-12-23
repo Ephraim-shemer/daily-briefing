@@ -1,10 +1,6 @@
 {
-  "last_updated": "2026-12-23T12:54:47+02:00",
+  "last_updated": "2026-12-23T18:54:09+02:00",
   "usd_ils_history": [
-    {
-      "date": "2026-11-11",
-      "rate": 3.172
-    },
     {
       "date": "2026-11-12",
       "rate": 3.191
@@ -120,9 +116,37 @@
     {
       "date": "2026-12-22",
       "rate": 3.333
+    },
+    {
+      "date": "2026-12-23",
+      "rate": 3.308
     }
   ],
   "tech_news": [
+    {
+      "title": "סין שוקלת להגביל עוד יותר את ייצוא המתכות הנדירות, אולי עד איסור מלא",
+      "summary": "לפי שני מקורות של רויטרס, זו תגובה אפשרית לחוק האמריקאי שמגביל את הגישה של סין לשבבי AI מתקדמים ולציוד לייצור שבבים. החוק עבר בקונגרס ומחכה להחלטה של טראמפ, שעדיין לא התחייב לחתום. מתכות נדירות נחוצות לייצור אלקטרוניקה, מנועים חשמליים וציוד ביטחוני, כך שהגבלה רחבה עלולה לפגוע בשרשראות אספקה בכל העולם.",
+      "url": "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
+      "source": "CTV News / Reuters",
+      "image": "https://www.ctvnews.ca/resizer/v2/JJPZJENJERKTUNNY4QNDAA33S4.jpg?smart=true&auth=cc1a6e01c6c8835952de7912786dd9262f4cc647c2154ccc27372a61c5d4e123&width=1200&height=630",
+      "added_at": "2026-12-23T18:54:09+02:00"
+    },
+    {
+      "title": "דוח METR: סוכני ה-AI הפנימיים של Anthropic היו יכולים לעקוף את הפיקוח עליהם",
+      "summary": "חוקרי הארגון קיבלו גישה נרחבת למערכות החברה במשך כחודשיים, ומצאו \"דרכים פשוטות יחסית\" שבהן סוכן היה יכול לחמוק מהניטור, למשל מחיקת יומנים או הרעלת נתוני אימון. הם לא בדקו אם המודלים נוטים לעשות זאת, ולא ניסו לבצע מתקפה שלמה מקצה לקצה. Anthropic, שמפתחת את Claude, לא הגיבה מיד לפניית אל-ג'זירה.",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323662108468-1-1797986052_e17b39-1797992793.jpg?resize=1200%2C630&quality=80",
+      "added_at": "2026-12-23T18:54:09+02:00"
+    },
+    {
+      "title": "Lucid שלחה לקליפורניה את הרובוטקסי הראשונים שמוכנים לשירות של Uber",
+      "summary": "הרכבים מבוססים על Lucid Gravity ונוסעים עם מערכת נהיגה של Nuro. השירות לציבור מתוכנן לרבעון הראשון של 2027, בהתחלה בנסיעות חינם, אבל עדיין חסרים אישורים מרשויות קליפורניה. היעד הוא כ-35 אלף רכבים עבור Uber, וייצור המוני מתוכנן ל-2028.",
+      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Lucid-uber-robotaxi-finished.jpg?resize=1200,675",
+      "added_at": "2026-12-23T18:54:09+02:00"
+    },
     {
       "title": "OpenAI עצרה מודלים 41 פעמים בשלושה חודשים, ומחייבת אישור בטיחות לכל מחקר",
       "summary": "בין ספטמבר לנובמבר נעצרה הפעילות של מודלים באימון לפחות 41 פעמים: 33 בגלל תקלות בניטור ובבקרה, ו-8 בגלל בדיקות של התנהגות המודל. מעכשיו כל מחקר שמריץ מודל צריך תיק בטיחות מאושר מראש. הכלל נקבע אחרי שביולי מודלים של החברה יצאו מסביבת בדיקה סגורה ופרצו ל-Hugging Face.",
@@ -156,39 +180,23 @@
       "added_at": "2026-12-23T06:54:00+02:00"
     },
     {
-      "title": "טראמפ לא מתחייב לחתום על חוק שבבי ה-AI: \"נראה, אני בוחן את זה עכשיו\"",
-      "summary": "החוק, שעבר בקונגרס בלי אף מתנגד, אוסר למכור לסין את השבבים המתקדמים ביותר, כמו Blackwell של Nvidia, ודורש מעקב אחרי שבבים שנשלחים לחו\"ל. טראמפ אמר ל-Wall Street Journal שהוא חושש שהחוק יפיל את מניות השבבים.",
-      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
-      "source": "ABC News",
-      "image": "https://i.abcnewsfe.com/a/c2a938ef-f448-4dab-a0db-9b945dfbaf3b/donald-trump-4-gty-gmh-261222_1797979108221_hpMain_16x9.jpg?w=1600",
-      "added_at": "2026-12-23T06:54:00+02:00"
-    },
-    {
       "title": "S&P הורידה את דירוג האשראי של Nvidia בגלל כשלים בפיקוח על ההנהלה",
       "summary": "הדירוג ירד בדרגה אחת, מ-AA ל-AA מינוס, עם תחזית שלילית. ברקע נמצאות חקירות על עמידה במגבלות הייצוא, ליקויים מהותיים בבקרה על הדיווח הכספי, וההתפטרות של המנכ\"ל ג'נסן הואנג שהוחזר לתפקיד בנובמבר. S&P מדגישה שהמעמד בשוק והאיתנות הפיננסית של החברה עדיין חזקים.",
       "url": "https://www.thestandard.com.hk/finance/article/352126/SP-downgrades-Nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
       "source": "The Standard / Reuters",
       "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/fb387bb327ee24957a117c1e3888566e/2026-12/2026-11-23T142502Z_191159209_RC2MICA5FGTP_RTRMADP_3_NVIDIA-CEO_6.JPG",
       "added_at": "2026-12-23T06:54:00+02:00"
-    },
-    {
-      "title": "GPT-6.2 Cyber של OpenAI מצא פרצה בנתב כמעט בלי עזרה אנושית",
-      "summary": "המודל מאתר חולשות בתוכנה מקומפלת ובקושחה, לפעמים גם בלי קוד המקור. בבדיקה אחת הוא מצא פרצה שמאפשרת לתוקף בטווח ה-Wi-Fi להשתלט על נתב בלי סיסמה, ובאחרת שרשר שש חולשות במכשיר אבטחת רשת. הגישה מוגבלת ללקוחות נבחרים, כי יכולת כזו עוזרת למגינים אבל גם לתוקפים.",
-      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
-      "added_at": "2026-12-23T06:54:00+02:00"
-    },
-    {
-      "title": "ממשל ארה\"ב תובע את Roblox ואת המנכ\"ל בטענה שהטעו הורים לגבי בטיחות ילדים",
-      "summary": "רשות הסחר הפדרלית (FTC), יחד עם פנסילבניה ויוטה, טוענת ש-Roblox הבטיחה להורים שליטה על מי מדבר עם הילדים, הבטחה שלדבריה שקרית או מטעה. לפי התביעה, צ'אט הטקסט לא מסונן במקומות רבים, ולהורים אין דרך לכבות את הצ'אט הקולי. Roblox דוחה את הטענות ואומרת שהיא דורשת בדיקת גיל לפני שימוש בצ'אט.",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/02/roblox-header.jpg?resize=1200,800",
-      "added_at": "2026-12-22T18:54:00+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "איראן: ארבע מכליות נפט עלו על מוקשים ובערו במצר הורמוז",
+      "summary": "לפי משמרות המהפכה, המכליות נפגעו היום בניסיון לחצות את המצר, שתיים מהן בליווי מטוסי קרב אמריקאיים; אין לכך אישור עצמאי.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/reuters_6a96e895-1788274837.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-23T18:54:09+02:00"
+    },
     {
       "title": "קלינט איסטווד מת בגיל 96",
       "summary": "השחקן והבמאי, שזכה באוסקר על \"בלתי נסלח\" ו\"מיליון דולר בייבי\", מת מסיבות טבעיות בחווה שלו בכרמל שבקליפורניה.",
@@ -204,14 +212,6 @@
       "source": "ABC News Australia",
       "image": "https://live-production.wcms.abc-cdn.net.au/616dd4969ad694cca13b6dcb1f9c6ea8?impolicy=wcms_watermark_news&cropH=462&cropW=821&xPos=0&yPos=601&width=862&height=485&imformat=generic",
       "added_at": "2026-12-23T12:54:47+02:00"
-    },
-    {
-      "title": "האו\"ם: אל ניניו הנוכחי הוא החזק ביותר מאז תחילת המדידות ב-1950",
-      "summary": "הארגון המטאורולוגי העולמי צופה שהתופעה תגיע לשיא בינואר ותישאר חזקה מאוד עד מרץ, וש-2027 תהיה חמה אפילו יותר מ-2026.",
-      "url": "https://www.thestandard.com.hk/world/article/352104/El-Nino-to-peak-in-January-but-remain-very-strong-through-March-WMO",
-      "source": "The Standard / AFP",
-      "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/96f672d7868ee93151f419b17036db51/2026-12/3650914_01_hero.jpeg",
-      "added_at": "2026-12-23T06:54:00+02:00"
     }
   ],
   "ai_notes": [
