@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T18:54:00+02:00",
+  "last_updated": "2026-12-23T06:54:00+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-11",
@@ -124,6 +124,38 @@
   ],
   "tech_news": [
     {
+      "title": "היסטוריה בחלל: SpaceX תפסה גם את החללית, ו-Starship חזרה בשלמותה בפעם הראשונה",
+      "summary": "כ-22 שעות אחרי תפיסת המאיץ, זרועות המגדל בטקסס תפסו אתמול בסביבות 21:45 שעון ישראל גם את החללית עצמה, אחרי ששחררה 24 לווייני Starlink V3. לפי SpaceX, זו הפעם הראשונה שמערכת שיגור מסלולית חוזרת כולה. אילון מאסק אמר ששני החלקים במצב טוב ויטוסו שוב, צעד גדול לעבר שימוש חוזר מלא.",
+      "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+      "source": "Engadget",
+      "image": "https://www.engadget.com/img/gallery/spacex-recovers-its-entire-starship-launch-system-for-the-first-time/l-intro-1797989894.jpg",
+      "added_at": "2026-12-23T06:54:00+02:00"
+    },
+    {
+      "title": "טראמפ לא מתחייב לחתום על חוק שבבי ה-AI: \"נראה, אני בוחן את זה עכשיו\"",
+      "summary": "החוק, שעבר בקונגרס בלי אף מתנגד, אוסר למכור לסין את השבבים המתקדמים ביותר, כמו Blackwell של Nvidia, ודורש מעקב אחרי שבבים שנשלחים לחו\"ל. טראמפ אמר ל-Wall Street Journal שהוא חושש שהחוק יפיל את מניות השבבים.",
+      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+      "source": "ABC News",
+      "image": "https://i.abcnewsfe.com/a/c2a938ef-f448-4dab-a0db-9b945dfbaf3b/donald-trump-4-gty-gmh-261222_1797979108221_hpMain_16x9.jpg?w=1600",
+      "added_at": "2026-12-23T06:54:00+02:00"
+    },
+    {
+      "title": "S&P הורידה את דירוג האשראי של Nvidia בגלל כשלים בפיקוח על ההנהלה",
+      "summary": "הדירוג ירד בדרגה אחת, מ-AA ל-AA מינוס, עם תחזית שלילית. ברקע נמצאות חקירות על עמידה במגבלות הייצוא, ליקויים מהותיים בבקרה על הדיווח הכספי, וההתפטרות של המנכ\"ל ג'נסן הואנג שהוחזר לתפקיד בנובמבר. S&P מדגישה שהמעמד בשוק והאיתנות הפיננסית של החברה עדיין חזקים.",
+      "url": "https://www.thestandard.com.hk/finance/article/352126/SP-downgrades-Nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
+      "source": "The Standard / Reuters",
+      "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/fb387bb327ee24957a117c1e3888566e/2026-12/2026-11-23T142502Z_191159209_RC2MICA5FGTP_RTRMADP_3_NVIDIA-CEO_6.JPG",
+      "added_at": "2026-12-23T06:54:00+02:00"
+    },
+    {
+      "title": "GPT-6.2 Cyber של OpenAI מצא פרצה בנתב כמעט בלי עזרה אנושית",
+      "summary": "המודל מאתר חולשות בתוכנה מקומפלת ובקושחה, לפעמים גם בלי קוד המקור. בבדיקה אחת הוא מצא פרצה שמאפשרת לתוקף בטווח ה-Wi-Fi להשתלט על נתב בלי סיסמה, ובאחרת שרשר שש חולשות במכשיר אבטחת רשת. הגישה מוגבלת ללקוחות נבחרים, כי יכולת כזו עוזרת למגינים אבל גם לתוקפים.",
+      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+      "added_at": "2026-12-23T06:54:00+02:00"
+    },
+    {
       "title": "ממשל ארה\"ב תובע את Roblox ואת המנכ\"ל בטענה שהטעו הורים לגבי בטיחות ילדים",
       "summary": "רשות הסחר הפדרלית (FTC), יחד עם פנסילבניה ויוטה, טוענת ש-Roblox הבטיחה להורים שליטה על מי מדבר עם הילדים, הבטחה שלדבריה שקרית או מטעה. לפי התביעה, צ'אט הטקסט לא מסונן במקומות רבים, ולהורים אין דרך לכבות את הצ'אט הקולי. Roblox דוחה את הטענות ואומרת שהיא דורשת בדיקת גיל לפני שימוש בצ'אט.",
       "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
@@ -148,53 +180,30 @@
       "added_at": "2026-12-22T12:53:00+02:00"
     },
     {
-      "title": "SpaceX תפסה את המאיץ של Starship בטיסה ה-16, והערב תנסה לתפוס גם את החללית",
-      "summary": "זו התפיסה הרביעית של מאיץ Super Heavy בזרועות מגדל השיגור, והראשונה של מאיץ מדור V3. החללית עצמה הגיעה למסלול עם 24 לווייני Starlink, וניסיון התפיסה שלה תוכנן לסביבות 21:46 שעון ישראל, אם כי השעה עשויה להשתנות. אם יצליח, שני חלקי הרקטה יחזרו למגדל באותה טיסה, צעד חשוב בדרך לשימוש חוזר מלא.",
-      "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/",
-      "source": "SpacePolicyOnline",
-      "added_at": "2026-12-22T12:53:00+02:00"
-    },
-    {
-      "title": "סוכן ה-AI של Meta יכול עכשיו לדבר ישירות עם הסוכנים של החברים שלכם",
-      "summary": "Muse Network מאפשר לסוכני Muse של משתמשים שונים להשוות יומנים, לתכנן טיולים ולהשלים פרטים חסרים ביניהם. ההודעות מוצפנות, אפשר לצפות בשיחה בזמן אמת ולנתק בכל רגע, ומודל שני בודק כל תשובה לפני שהיא נשלחת. זה צעד לעבר עולם שבו סוכנים מתאמים בשמנו, אבל ל-Muse כבר היו פרצות פרטיות בחודשים האחרונים.",
-      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg",
-      "added_at": "2026-12-22T12:53:00+02:00"
-    },
-    {
-      "title": "הקונגרס אישר סופית את מגבלות ייצוא שבבי ה-AI, והחוק עובר לטראמפ",
-      "summary": "בית הנבחרים אישר את החבילה ברוב של 331 מול 0, יום אחרי שהסנאט אישר אותה פה אחד. היא מעגנת בחוק את החסימה של השבבים החזקים של Nvidia לסין, דורשת בדיקות מיקום לחלק מהשבבים שנמכרים בחו\"ל ומגבילה מכירה של ציוד לייצור שבבים. הבית הלבן עוד לא אמר אם טראמפ יחתום, ו-JPMorgan מעריך שהחוק עלול לקצץ כ-10% מההכנסות של ASML.",
-      "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
-      "source": "The Next Web",
-      "image": "https://media.thenextweb.com/2026/12/us-capitol-washington-dc-west-front-plaza.jpg",
-      "added_at": "2026-12-22T06:54:00+02:00"
-    },
-    {
       "title": "Anthropic השיקה את Claude Opus 5.6 ו-Sonnet 5.6",
       "summary": "המחיר לטוקן נשאר כמו בדגמים הקודמים, ו-Sonnet 5.6 הוא עכשיו ברירת המחדל גם בתוכנית החינמית. לפי Artificial Analysis, Opus 5.6 מוביל את מדד האינטליגנציה שלהם עם 65 נקודות, אבל במבחן AA-Briefcase שני הדגמים נסוגו לעומת קודמיהם. Anthropic גם הקשיחה את ההגנות בתחומים כמו סייבר וביולוגיה, ומודה שזה עלול לחסום גם עבודה לגיטימית.",
       "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
       "source": "The Decoder",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56-1200x741.png",
       "added_at": "2026-12-22T06:54:00+02:00"
-    },
-    {
-      "title": "דיווח: OpenAI ו-Anthropic מציעות גישה בלעדית למודלים שלא שוחררו, בעסקאות של מאות מיליוני דולרים",
-      "summary": "לפי Axios, שתי החברות מציעות לשותפים נבחרים גישה בתשלום למודלים המתקדמים ביותר שלהן לפני כולם. חלק מהחברות שקיבלו הצעה מרגישות לחץ, כי מתחרה עלול לקנות את הגישה במקומן. החשש הוא משוק של שתי רמות, שבו המודלים החזקים שמורים לכמה חברות עשירות. OpenAI אומרת שהמחויבות שלה לגישה רחבה לא השתנתה.",
-      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/rich_dystopia-2.png",
-      "added_at": "2026-12-22T06:54:00+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "הנפט קפץ ביותר מ-3% אחרי שהתקיפות על מכליות הגיעו לנמל בצרה",
-      "summary": "חבית ברנט נסחרה היום סביב 93.6 דולר, אחרי דיווח שמכלית נפגעה מקליע לא מזוהה בנמל העיראקי, בהמשך לשורת תקיפות על ספנות באזור מצר הורמוז.",
-      "url": "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/",
-      "source": "The National",
-      "image": "https://www.thenationalnews.com/resizer/v2/ZCE6G5YAG5HTTD6QZQJN2YIKLI.JPG?auth=33aa9787cb437d66b7e8853474a6ab937cd68607b2e0e4d483921aee6974239c&smart=true&width=1200&height=630",
-      "added_at": "2026-12-22T18:54:00+02:00"
+      "title": "שישה מאנשי הצוות הרפואי של מראדונה הורשעו בגרימת מותו ברשלנות",
+      "summary": "בית משפט ליד בואנוס איירס גזר עשר שנות מאסר על הנוירוכירורג לאופולדו לוקה ועונשים קלים יותר על חמישה נוספים, אבל איש מהם לא ייכלא עד שפסק הדין יהיה סופי.",
+      "url": "https://www.thestandard.com.hk/world/article/352123/Argentine-court-convicts-six-in-Maradona-homicide-trial-doctor-gets-10-years",
+      "source": "The Standard / Reuters",
+      "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/6bd8c5507f3865a1d1414aa33df619a0/2026-12/2026-12-22T165255Z_390010487_UP1EMCM17CGMD_RTRMADP_3_ARGENTINA-MARADONA-COURT.jpg",
+      "added_at": "2026-12-23T06:54:00+02:00"
+    },
+    {
+      "title": "האו\"ם: אל ניניו הנוכחי הוא החזק ביותר מאז תחילת המדידות ב-1950",
+      "summary": "הארגון המטאורולוגי העולמי צופה שהתופעה תגיע לשיא בינואר ותישאר חזקה מאוד עד מרץ, וש-2027 תהיה חמה אפילו יותר מ-2026.",
+      "url": "https://www.thestandard.com.hk/world/article/352104/El-Nino-to-peak-in-January-but-remain-very-strong-through-March-WMO",
+      "source": "The Standard / AFP",
+      "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/96f672d7868ee93151f419b17036db51/2026-12/3650914_01_hero.jpeg",
+      "added_at": "2026-12-23T06:54:00+02:00"
     },
     {
       "title": "במצרים נחשף פיר קבורה שמיוחס לבנו של רעמסס השני",
@@ -203,14 +212,6 @@
       "source": "CBS News",
       "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/21/cfe350fe-ad66-4850-9627-f2c7c908f356/thumbnail/1200x630g8/deab3e80d5f335f890446284e4418922/ap26355452076472.jpg",
       "added_at": "2026-12-22T18:54:00+02:00"
-    },
-    {
-      "title": "לראשונה, אישה צפויה לעמוד בראש האו\"ם, אבל רק לחודשיים",
-      "summary": "אחרי 11 ניסיונות כושלים לבחור מזכ\"ל קבוע, מועצת הביטחון המליצה פה אחד על קתרין פולארד מגיאנה כמחליפה זמנית של גוטרש מ-1 בינואר עד סוף פברואר, בכפוף לאישור העצרת הכללית.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1797902718.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-22T12:53:00+02:00"
     }
   ],
   "ai_notes": [
