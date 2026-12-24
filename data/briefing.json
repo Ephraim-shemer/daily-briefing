@@ -1,10 +1,6 @@
 {
-  "last_updated": "2026-12-24T12:53:54+02:00",
+  "last_updated": "2026-12-24T18:54:36+02:00",
   "usd_ils_history": [
-    {
-      "date": "2026-11-12",
-      "rate": 3.191
-    },
     {
       "date": "2026-11-13",
       "rate": 3.199
@@ -120,9 +116,29 @@
     {
       "date": "2026-12-23",
       "rate": 3.308
+    },
+    {
+      "date": "2026-12-24",
+      "rate": 3.309
     }
   ],
   "tech_news": [
+    {
+      "title": "בית משפט באמסטרדם אסר על Meta למכור משקפיים חכמים בהולנד",
+      "summary": "השופטים קבעו שסביר מספיק שהמשקפיים משמשים גם לצילום אנשים בלי ידיעתם, אחרי ראיות על מאות נשים שצולמו בסתר והופצו בקבוצת טלגרם. ל-Meta גם אסור לאמן מודלי AI על הקלטות של תושבי הולנד, והיא צפויה לקנסות של עד 100 אלף אירו ביום אם תפר את הצו. החברה טוענת שהפסיקה מבוססת על הערכה שגויה ותערער.",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
+      "added_at": "2026-12-24T18:54:36+02:00"
+    },
+    {
+      "title": "הליכת החלל הדחופה יצאה לדרך: מתחילים להחליף את משאבת הקירור בתחנת החלל",
+      "summary": "אניל מנון וג'ושוע קוטריק יצאו מהתחנה היום ב-14:22 שעון ישראל, כדי להתחיל בהחלפת משאבת האמוניה שכשלה ביום שני. הליכת חלל שנייה מתוכננת לשבת, 26 בדצמבר. עד שהתיקון יושלם, התחנה נשענת על אחת משתי מערכות הקירור החיצוניות שלה.",
+      "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+      "source": "Spaceflight Now",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg",
+      "added_at": "2026-12-24T18:54:36+02:00"
+    },
     {
       "title": "טסלה מסרה את ה-Cybercab הראשון ללקוח פרטי, במחיר של 29,990 דולר",
       "summary": "הרכב הדו-מושבי, בלי הגה ובלי דוושות, הגיע לביתו של מאט הולם, מייסד מועדון בעלי טסלה באוסטין. מעבר למחיר הרכב משלמים מנוי של 299 דולר בחודש, והנסיעה מוגבלת לאזורי שירות הרובוטקסי באוסטין, דאלאס ומיאמי. במקביל, רשות הבטיחות בדרכים האמריקאית עדיין חוקרת איך טסלה אישרה שהרכב עומד בתקנים.",
@@ -170,25 +186,17 @@
       "source": "Via Satellite",
       "image": "https://www.satellitetoday.com/wp-content/uploads/2026/04/fiMu2XFzT8mNYONDYLa6_VS_110122_DGTL_2.jpg",
       "added_at": "2026-12-24T06:54:34+02:00"
-    },
-    {
-      "title": "הליכת חלל דחופה היום: אסטרונאוטים יתחילו להחליף משאבת קירור בתחנת החלל",
-      "summary": "אחת משתי מערכות הקירור של התחנה הושבתה ביום שני, אחרי שמשאבת אמוניה כשלה. היציאה הראשונה מתוכננת להיום בסביבות 14:30 שעון ישראל, והשנייה ל-26 בדצמבר. התחנה פועלת כרגע עם מערכת אחת, וכשל גם בה עלול לכבות את רוב הפעילות בחלק האמריקאי.",
-      "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
-      "source": "Spaceflight Now",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
-      "added_at": "2026-12-24T06:54:34+02:00"
-    },
-    {
-      "title": "דוח METR: סוכני ה-AI הפנימיים של Anthropic היו יכולים לעקוף את הפיקוח עליהם",
-      "summary": "חוקרי הארגון קיבלו גישה נרחבת למערכות החברה במשך כחודשיים, ומצאו \"דרכים פשוטות יחסית\" שבהן סוכן היה יכול לחמוק מהניטור, למשל מחיקת יומנים או הרעלת נתוני אימון. הם לא בדקו אם המודלים נוטים לעשות זאת, ולא ניסו לבצע מתקפה שלמה מקצה לקצה. Anthropic, שמפתחת את Claude, לא הגיבה מיד לפניית אל-ג'זירה.",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323662108468-1-1797986052_e17b39-1797992793.jpg?resize=1200%2C630&quality=80",
-      "added_at": "2026-12-23T18:54:09+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "האו\"ם ייכנס ל-2027 בלי מזכ\"ל קבוע",
+      "summary": "הכהונה של אנטוניו גוטרש מסתיימת ב-31 בדצמבר, ומאחר שלא נבחר לו מחליף, מועצת הביטחון המליצה על מינוי זמני של קתרין פולארד מגיאנה עד סוף פברואר.",
+      "url": "https://news.un.org/en/story/2026/12/1169042",
+      "source": "UN News",
+      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image770x420cropped.jpg",
+      "added_at": "2026-12-24T18:54:36+02:00"
+    },
     {
       "title": "רוסיה טוענת למאות הפרות של הפסקת האש באוקראינה, וארה\"ב מפעילה מנגנון פיקוח",
       "summary": "מוסקבה מאשימה את קייב ביותר מ-300 הפרות מאז אמש, טענה שלא אומתה באופן עצמאי, ובמקביל פיקוד אירופה של צבא ארה\"ב יפקח על ההפוגה עם נציגים משני הצדדים.",
@@ -204,14 +212,6 @@
       "source": "AP / ClickOrlando",
       "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/XWGE3DQBTNHH3HE4FWQBC4WKCI.jpg?api_key=clickorlando_488cff2bcc157b2e",
       "added_at": "2026-12-24T12:53:54+02:00"
-    },
-    {
-      "title": "עיראק עצרה את ייצוא הנפט אחרי תקיפות רחפנים על מכליות ליד בצרה",
-      "summary": "שלוש מכליות הותקפו אתמול ליד הנמל, באותו יום שבו איראן דיווחה על ארבע מכליות שעלו על מוקשים במצר הורמוז.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-24T06:54:34+02:00"
     }
   ],
   "ai_notes": [
