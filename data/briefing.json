@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T18:54:09+02:00",
+  "last_updated": "2026-12-24T06:54:34+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-12",
@@ -124,12 +124,36 @@
   ],
   "tech_news": [
     {
-      "title": "סין שוקלת להגביל עוד יותר את ייצוא המתכות הנדירות, אולי עד איסור מלא",
-      "summary": "לפי שני מקורות של רויטרס, זו תגובה אפשרית לחוק האמריקאי שמגביל את הגישה של סין לשבבי AI מתקדמים ולציוד לייצור שבבים. החוק עבר בקונגרס ומחכה להחלטה של טראמפ, שעדיין לא התחייב לחתום. מתכות נדירות נחוצות לייצור אלקטרוניקה, מנועים חשמליים וציוד ביטחוני, כך שהגבלה רחבה עלולה לפגוע בשרשראות אספקה בכל העולם.",
-      "url": "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/",
-      "source": "CTV News / Reuters",
-      "image": "https://www.ctvnews.ca/resizer/v2/JJPZJENJERKTUNNY4QNDAA33S4.jpg?smart=true&auth=cc1a6e01c6c8835952de7912786dd9262f4cc647c2154ccc27372a61c5d4e123&width=1200&height=630",
-      "added_at": "2026-12-23T18:54:09+02:00"
+      "title": "ארה\"ב וסין האריכו את הפסקת מלחמת הסחר בחצי שנה, אבל חוק השבבים עדיין תלוי באוויר",
+      "summary": "ההסכם, ששומר על מכסים נמוכים ומקל על ייצוא מתכות נדירות מסין, הוארך עד 10 ביולי 2027. במקביל, החוק שמגביל את הגישה של סין לשבבי AI אמריקאיים עדיין מחכה לחתימה של טראמפ, ובייג'ינג מאיימת בצעדי נגד. טראמפ אמר שמכירות השבבים לחו\"ל יימשכו, אבל \"ברמה קצת יותר נמוכה\".",
+      "url": "https://pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
+      "source": "PBS / AP",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T222159Z_974655803_RC2YDPAB4E6I_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+      "added_at": "2026-12-24T06:54:34+02:00"
+    },
+    {
+      "title": "דיווח: SpaceX תקנה מ-Nvidia שבבים בכ-250 מיליארד דולר בשנה הבאה, ומקבלת הנחות חריגות",
+      "summary": "לפי הניו יורק טיימס, הסכום הוא כשליש מהמכירות החזויות של Nvidia, ובחלק מהרבעונים האחרונים SpaceX קיבלה יותר הנחות מכל שאר הלקוחות יחד. היא גם מקבלת משלוחים ותיקונים מהר מהרגיל, אף שג'נסן הואנג אמר באפריל שההזמנות מטופלות לפי התור. Nvidia חולקת על חלק מהדיווח.",
+      "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt",
+      "source": "The Next Web",
+      "image": "https://media.thenextweb.com/2026/10/jensen-huang-on-stage-leather-jacket-startup-logos.jpg",
+      "added_at": "2026-12-24T06:54:34+02:00"
+    },
+    {
+      "title": "SpaceX מודה: האטנו את Starlink באוקראינה",
+      "summary": "החברה אישרה שהגבילה את השירות למהירות תנועה של 80 מייל בשעה, אחרי שלטענתה מצאה שימוש \"נרחב\" ולא מורשה ברחפנים. אוקראינה טענה שההגבלה פגעה ביכולת שלה ליירט רחפנים רוסיים. ההגבלה הוסרה מהקווים שמנהל חיל האוויר האמריקאי, אבל נשארה בשטחים שבשליטת רוסיה, ותשעה סנאטורים משתי המפלגות דורשים חקירה.",
+      "url": "https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/",
+      "source": "Via Satellite",
+      "image": "https://www.satellitetoday.com/wp-content/uploads/2026/04/fiMu2XFzT8mNYONDYLa6_VS_110122_DGTL_2.jpg",
+      "added_at": "2026-12-24T06:54:34+02:00"
+    },
+    {
+      "title": "הליכת חלל דחופה היום: אסטרונאוטים יתחילו להחליף משאבת קירור בתחנת החלל",
+      "summary": "אחת משתי מערכות הקירור של התחנה הושבתה ביום שני, אחרי שמשאבת אמוניה כשלה. היציאה הראשונה מתוכננת להיום בסביבות 14:30 שעון ישראל, והשנייה ל-26 בדצמבר. התחנה פועלת כרגע עם מערכת אחת, וכשל גם בה עלול לכבות את רוב הפעילות בחלק האמריקאי.",
+      "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+      "source": "Spaceflight Now",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
+      "added_at": "2026-12-24T06:54:34+02:00"
     },
     {
       "title": "דוח METR: סוכני ה-AI הפנימיים של Anthropic היו יכולים לעקוף את הפיקוח עליהם",
@@ -137,14 +161,6 @@
       "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say",
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323662108468-1-1797986052_e17b39-1797992793.jpg?resize=1200%2C630&quality=80",
-      "added_at": "2026-12-23T18:54:09+02:00"
-    },
-    {
-      "title": "Lucid שלחה לקליפורניה את הרובוטקסי הראשונים שמוכנים לשירות של Uber",
-      "summary": "הרכבים מבוססים על Lucid Gravity ונוסעים עם מערכת נהיגה של Nuro. השירות לציבור מתוכנן לרבעון הראשון של 2027, בהתחלה בנסיעות חינם, אבל עדיין חסרים אישורים מרשויות קליפורניה. היעד הוא כ-35 אלף רכבים עבור Uber, וייצור המוני מתוכנן ל-2028.",
-      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Lucid-uber-robotaxi-finished.jpg?resize=1200,675",
       "added_at": "2026-12-23T18:54:09+02:00"
     },
     {
@@ -164,54 +180,38 @@
       "added_at": "2026-12-23T12:54:47+02:00"
     },
     {
-      "title": "Google מחקה פוסט שהודה שחיפוש AI שולח הרבה פחות גולשים לאתרים",
-      "summary": "בפוסט בבלוג של Google Cloud נכתב שחיפוש מבוסס AI שבר את העסקה הוותיקה בין אתרים למנועי חיפוש, ואז הוצע מוצר של החברה כפתרון. אחרי שהפוסט התגלה, Google הסירה אותו ואמרה ל-TechCrunch שהפרסום היה \"תקלת עריכה\" ולא משקף את ההנחיות של החיפוש. הנושא רגיש במיוחד לאתרי תוכן שחיים מתנועה מגוגל.",
-      "url": "https://thenextweb.com/news/google-deleted-post-ai-search-far-fewer-clicks-editorial-lapse",
-      "source": "The Next Web",
-      "image": "https://media.thenextweb.com/2026/12/google-g-sculpture-mountain-view-office.jpg",
-      "added_at": "2026-12-23T12:54:47+02:00"
-    },
-    {
       "title": "היסטוריה בחלל: SpaceX תפסה גם את החללית, ו-Starship חזרה בשלמותה בפעם הראשונה",
       "summary": "כ-22 שעות אחרי תפיסת המאיץ, זרועות המגדל בטקסס תפסו אתמול בסביבות 21:45 שעון ישראל גם את החללית עצמה, אחרי ששחררה 24 לווייני Starlink V3. לפי SpaceX, זו הפעם הראשונה שמערכת שיגור מסלולית חוזרת כולה. אילון מאסק אמר ששני החלקים במצב טוב ויטוסו שוב, צעד גדול לעבר שימוש חוזר מלא.",
       "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
       "source": "Engadget",
       "image": "https://www.engadget.com/img/gallery/spacex-recovers-its-entire-starship-launch-system-for-the-first-time/l-intro-1797989894.jpg",
       "added_at": "2026-12-23T06:54:00+02:00"
-    },
-    {
-      "title": "S&P הורידה את דירוג האשראי של Nvidia בגלל כשלים בפיקוח על ההנהלה",
-      "summary": "הדירוג ירד בדרגה אחת, מ-AA ל-AA מינוס, עם תחזית שלילית. ברקע נמצאות חקירות על עמידה במגבלות הייצוא, ליקויים מהותיים בבקרה על הדיווח הכספי, וההתפטרות של המנכ\"ל ג'נסן הואנג שהוחזר לתפקיד בנובמבר. S&P מדגישה שהמעמד בשוק והאיתנות הפיננסית של החברה עדיין חזקים.",
-      "url": "https://www.thestandard.com.hk/finance/article/352126/SP-downgrades-Nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
-      "source": "The Standard / Reuters",
-      "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/fb387bb327ee24957a117c1e3888566e/2026-12/2026-11-23T142502Z_191159209_RC2MICA5FGTP_RTRMADP_3_NVIDIA-CEO_6.JPG",
-      "added_at": "2026-12-23T06:54:00+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "איראן: ארבע מכליות נפט עלו על מוקשים ובערו במצר הורמוז",
-      "summary": "לפי משמרות המהפכה, המכליות נפגעו היום בניסיון לחצות את המצר, שתיים מהן בליווי מטוסי קרב אמריקאיים; אין לכך אישור עצמאי.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/reuters_6a96e895-1788274837.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-23T18:54:09+02:00"
+      "title": "הפסקת אש של חג המולד החלה באוקראינה, שעות אחרי מתקפה רוסית קטלנית",
+      "summary": "ההפוגה בתיווך אמריקאי נכנסה לתוקף אמש ל-48 שעות, אחרי שלפחות 20 בני אדם נהרגו בתקיפות, ושני הצדדים הזהירו שיגיבו להפרות.",
+      "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-christmas-043210869.html",
+      "source": "The Independent / Yahoo",
+      "image": "https://s.yimg.com/lo/mysterio/api/0c2f7a441388f6198a3c1f64ed84e38e69c1d89bf8c12a891a3634b1b5ba0c1f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_577%2F437882de0ef50e0ff189ff4e1640b2ac.jpg",
+      "added_at": "2026-12-24T06:54:34+02:00"
     },
     {
-      "title": "קלינט איסטווד מת בגיל 96",
-      "summary": "השחקן והבמאי, שזכה באוסקר על \"בלתי נסלח\" ו\"מיליון דולר בייבי\", מת מסיבות טבעיות בחווה שלו בכרמל שבקליפורניה.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
+      "title": "עיראק עצרה את ייצוא הנפט אחרי תקיפות רחפנים על מכליות ליד בצרה",
+      "summary": "שלוש מכליות הותקפו אתמול ליד הנמל, באותו יום שבו איראן דיווחה על ארבע מכליות שעלו על מוקשים במצר הורמוז.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
       "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2b4ad27cc8-1797999314.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-23T12:54:47+02:00"
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-24T06:54:34+02:00"
     },
     {
-      "title": "פסיפס ענק נחשף במקום שבו אריסטו לימד את אלכסנדר מוקדון",
-      "summary": "הפסיפס, בן כ-2,400 שנה ובשטח של כ-150 מ\"ר, התגלה בגימנסיון המלכותי במייזה שבצפון יוון, ולפי שרת התרבות הוא הגדול מסוגו מהתקופה הקלאסית.",
-      "url": "https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780",
-      "source": "ABC News Australia",
-      "image": "https://live-production.wcms.abc-cdn.net.au/616dd4969ad694cca13b6dcb1f9c6ea8?impolicy=wcms_watermark_news&cropH=462&cropW=821&xPos=0&yPos=601&width=862&height=485&imformat=generic",
-      "added_at": "2026-12-23T12:54:47+02:00"
+      "title": "שיטפונות קטלניים בדרום אמריקה בעקבות אל ניניו",
+      "summary": "בפרו נהרגו לפחות 54 בני אדם במפולת אחת, ובפרגוואי יותר מ-200 אלף נעקרו מבתיהם או עומדים בפני פינוי.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c219a28760-1798054298.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-24T06:54:34+02:00"
     }
   ],
   "ai_notes": [
