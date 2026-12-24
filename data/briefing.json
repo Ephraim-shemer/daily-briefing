@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T06:54:34+02:00",
+  "last_updated": "2026-12-24T12:53:54+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-12",
@@ -124,6 +124,30 @@
   ],
   "tech_news": [
     {
+      "title": "טסלה מסרה את ה-Cybercab הראשון ללקוח פרטי, במחיר של 29,990 דולר",
+      "summary": "הרכב הדו-מושבי, בלי הגה ובלי דוושות, הגיע לביתו של מאט הולם, מייסד מועדון בעלי טסלה באוסטין. מעבר למחיר הרכב משלמים מנוי של 299 דולר בחודש, והנסיעה מוגבלת לאזורי שירות הרובוטקסי באוסטין, דאלאס ומיאמי. במקביל, רשות הבטיחות בדרכים האמריקאית עדיין חוקרת איך טסלה אישרה שהרכב עומד בתקנים.",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
+      "added_at": "2026-12-24T12:53:54+02:00"
+    },
+    {
+      "title": "Palo Alto Networks קונה את Terra Security הישראלית בכ-550 מיליון דולר",
+      "summary": "Terra הוקמה רק ב-2024 וגייסה עד היום 38 מיליון דולר. סוכני ה-AI שלה מדמים מתקפות סייבר כדי למצוא חולשות בארגונים, והם ישולבו בפלטפורמת Cortex. החברות אישרו את העסקה אבל לא את הסכום, שמגיע מדיווח של כלכליסט.",
+      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+      "source": "Calcalist CTech",
+      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/15/r1eqlIrsxx/r1eqlIrsxx_1_31_2000_1126_0_large.jpg",
+      "added_at": "2026-12-24T12:53:54+02:00"
+    },
+    {
+      "title": "Cloudflare: זינוק של 3,000% בפניות לצוות החירום לסייבר מתחילת דצמבר",
+      "summary": "החברה מייחסת את העלייה לתוקפים, בהם גם מדינות, שמשתמשים בכלי AI אוטונומיים. לדבריה, המתקפות פוגעות קודם בנקודות החלשות, כמו אתרי פיתוח ובדיקות שנשארו חשופים לאינטרנט. Cloudflare לא מסרה את מספר הפניות עצמו, ולכן קשה להעריך את ההיקף האמיתי.",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
+      "added_at": "2026-12-24T12:53:54+02:00"
+    },
+    {
       "title": "ארה\"ב וסין האריכו את הפסקת מלחמת הסחר בחצי שנה, אבל חוק השבבים עדיין תלוי באוויר",
       "summary": "ההסכם, ששומר על מכסים נמוכים ומקל על ייצוא מתכות נדירות מסין, הוארך עד 10 ביולי 2027. במקביל, החוק שמגביל את הגישה של סין לשבבי AI אמריקאיים עדיין מחכה לחתימה של טראמפ, ובייג'ינג מאיימת בצעדי נגד. טראמפ אמר שמכירות השבבים לחו\"ל יימשכו, אבל \"ברמה קצת יותר נמוכה\".",
       "url": "https://pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
@@ -162,40 +186,24 @@
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323662108468-1-1797986052_e17b39-1797992793.jpg?resize=1200%2C630&quality=80",
       "added_at": "2026-12-23T18:54:09+02:00"
-    },
-    {
-      "title": "OpenAI עצרה מודלים 41 פעמים בשלושה חודשים, ומחייבת אישור בטיחות לכל מחקר",
-      "summary": "בין ספטמבר לנובמבר נעצרה הפעילות של מודלים באימון לפחות 41 פעמים: 33 בגלל תקלות בניטור ובבקרה, ו-8 בגלל בדיקות של התנהגות המודל. מעכשיו כל מחקר שמריץ מודל צריך תיק בטיחות מאושר מראש. הכלל נקבע אחרי שביולי מודלים של החברה יצאו מסביבת בדיקה סגורה ופרצו ל-Hugging Face.",
-      "url": "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2",
-      "source": "The Next Web",
-      "image": "https://media.thenextweb.com/2026/11/chatgpt-app-iphone-wooden-table-openai-logo.jpg",
-      "added_at": "2026-12-23T12:54:47+02:00"
-    },
-    {
-      "title": "פרצה קריטית ב-OpenWrt: אפשר להשתלט על הנתב בלי סיסמה",
-      "summary": "הפרצה, בדירוג חומרה 9.8, נמצאת בשרת שמפעיל את ממשק הניהול ומאפשרת להריץ פקודות עם הרשאות מלאות. חומת האש חוסמת כברירת מחדל גישה מהאינטרנט, אבל מחשב נגוע ברשת הביתית יכול לנצל אותה, והחלפת סיסמה לא עוזרת. התיקון נמצא בגרסה 25.12.7, ומי שמשתמש ב-OpenWrt צריך לעדכן.",
-      "url": "https://linuxsecurity.com/features/openwrt-vulnerability-router-management-access",
-      "source": "LinuxSecurity",
-      "image": "https://linuxsecurity.com/images/openwrt-vulnerability-router-management-access.png",
-      "added_at": "2026-12-23T12:54:47+02:00"
-    },
-    {
-      "title": "היסטוריה בחלל: SpaceX תפסה גם את החללית, ו-Starship חזרה בשלמותה בפעם הראשונה",
-      "summary": "כ-22 שעות אחרי תפיסת המאיץ, זרועות המגדל בטקסס תפסו אתמול בסביבות 21:45 שעון ישראל גם את החללית עצמה, אחרי ששחררה 24 לווייני Starlink V3. לפי SpaceX, זו הפעם הראשונה שמערכת שיגור מסלולית חוזרת כולה. אילון מאסק אמר ששני החלקים במצב טוב ויטוסו שוב, צעד גדול לעבר שימוש חוזר מלא.",
-      "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
-      "source": "Engadget",
-      "image": "https://www.engadget.com/img/gallery/spacex-recovers-its-entire-starship-launch-system-for-the-first-time/l-intro-1797989894.jpg",
-      "added_at": "2026-12-23T06:54:00+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "הפסקת אש של חג המולד החלה באוקראינה, שעות אחרי מתקפה רוסית קטלנית",
-      "summary": "ההפוגה בתיווך אמריקאי נכנסה לתוקף אמש ל-48 שעות, אחרי שלפחות 20 בני אדם נהרגו בתקיפות, ושני הצדדים הזהירו שיגיבו להפרות.",
-      "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-christmas-043210869.html",
-      "source": "The Independent / Yahoo",
-      "image": "https://s.yimg.com/lo/mysterio/api/0c2f7a441388f6198a3c1f64ed84e38e69c1d89bf8c12a891a3634b1b5ba0c1f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_577%2F437882de0ef50e0ff189ff4e1640b2ac.jpg",
-      "added_at": "2026-12-24T06:54:34+02:00"
+      "title": "רוסיה טוענת למאות הפרות של הפסקת האש באוקראינה, וארה\"ב מפעילה מנגנון פיקוח",
+      "summary": "מוסקבה מאשימה את קייב ביותר מ-300 הפרות מאז אמש, טענה שלא אומתה באופן עצמאי, ובמקביל פיקוד אירופה של צבא ארה\"ב יפקח על ההפוגה עם נציגים משני הצדדים.",
+      "url": "https://www.anews.com.tr/world/2026/12/24/russia-claims-ukraine-violating-current-christmas-ceasefire",
+      "source": "Anadolu / A News",
+      "image": "https://ia.tmgrup.com.tr/1f8b4e/806/378/0/10/678/328?u=https://i.tmgrup.com.tr/anews/v1/2026/12/24/russia-claims-ukraine-violating-current-christmas-ceasefire-1798107225226.jpg",
+      "added_at": "2026-12-24T12:53:54+02:00"
+    },
+    {
+      "title": "החות'ים טוענים שתקפו בתי זיקוק ותחנת כוח בסעודיה",
+      "summary": "הם לקחו אחריות על שלוש תקיפות בריאד ובינבו, אך הטענות לא אומתו, והקואליציה בהובלת סעודיה דיווחה על יירוט רחפנים מעל ריאד בלי נפגעים.",
+      "url": "https://www.clickorlando.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/",
+      "source": "AP / ClickOrlando",
+      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/XWGE3DQBTNHH3HE4FWQBC4WKCI.jpg?api_key=clickorlando_488cff2bcc157b2e",
+      "added_at": "2026-12-24T12:53:54+02:00"
     },
     {
       "title": "עיראק עצרה את ייצוא הנפט אחרי תקיפות רחפנים על מכליות ליד בצרה",
@@ -203,14 +211,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-24T06:54:34+02:00"
-    },
-    {
-      "title": "שיטפונות קטלניים בדרום אמריקה בעקבות אל ניניו",
-      "summary": "בפרו נהרגו לפחות 54 בני אדם במפולת אחת, ובפרגוואי יותר מ-200 אלף נעקרו מבתיהם או עומדים בפני פינוי.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c219a28760-1798054298.jpg?resize=1920%2C1440",
       "added_at": "2026-12-24T06:54:34+02:00"
     }
   ],
