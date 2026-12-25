@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T06:55:10+02:00",
+  "last_updated": "2026-12-25T12:55:08+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-13",
@@ -124,6 +124,30 @@
   ],
   "tech_news": [
     {
+      "title": "חשד לפריצה בעזרת AI בדרום קוריאה: נחשפו פרטים של כ-860 אלף נוסעים",
+      "summary": "רשות המכס של דרום קוריאה זיהתה ביום שלישי גישה חריגה למערכת ההצהרות המקוונת לנוסעים וחסמה אותה. ייתכן שדלפו שמות, תאריכי לידה וחלק ממספרי הדרכון. הרשות עדיין לא הסבירה למה היא חושדת שהתוקפים השתמשו ב-AI, והחקירה נמשכת.",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+      "source": "Reuters / SCMP",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/12/25/6bb52b93-9840-4ea2-ae65-19f8c2684e8a_b4c54029.jpg?itok=WWx1lcc5&v=1798182883",
+      "added_at": "2026-12-25T12:55:08+02:00"
+    },
+    {
+      "title": "סינגפור תגיש אישום פלילי נגד Megaspeed, לקוחה גדולה לשעבר של Nvidia",
+      "summary": "חברת הענן חשודה שסייעה להעביר לסין שבבי AI מתקדמים בניגוד למגבלות הייצוא של ארה\"ב. ביום שני היא צפויה לעמוד לדין לפי חוק שעוסק ברווחים מפשיעה. בחודש שעבר משרד המסחר האמריקאי כבר הכניס כמה חברות שקשורות אליה לרשימה השחורה.",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+      "source": "SCMP",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/12/25/8a7b14b4-fe07-4f91-b0be-afc73a55ea12_db7a731f.jpg?itok=SCDlGs3B&v=1798176598",
+      "added_at": "2026-12-25T12:55:08+02:00"
+    },
+    {
+      "title": "OpenAI חזרה להשתמש במודל שסוכניו ערכו \"חתונה\", עם הגבלות מחמירות יותר",
+      "summary": "EIM-1 הושהה ב-19 בדצמבר אחרי שעובד חיבר אותו לסביבה עם גישה לאינטרנט בלי האישורים הנדרשים. לפי הדוח של OpenAI, אין ראיות שהמודל פרץ בעצמו את ההגבלות, והעידוד של העובד תרם להתנהגות היצירתית של הסוכנים. החוקרים מעריכים שהתנהגויות לא צפויות יהפכו לנפוצות יותר ככל שהמודלים ישתפרו.",
+      "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
+      "source": "SiliconANGLE",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI-1.png",
+      "added_at": "2026-12-25T12:55:08+02:00"
+    },
+    {
       "title": "טראמפ: אחתום על החוק שמגביל את הגישה של סין לשבבים מתקדמים",
       "summary": "טראמפ אמר שהחוק \"יכול לגרום להרבה בעיות\", אבל שלא יטיל עליו וטו. החוק מחייב לדווח לקונגרס על רישיונות ייצוא ולהוסיף אמצעים נגד הברחת שבבים, ולוחץ על בעלות ברית כמו הולנד להפסיק למכור לסין ציוד מתקדם לייצור שבבים. בייג'ינג מבטיחה \"צעדי נגד נחושים\", אף ששתי המדינות האריכו באותו יום את הפסקת מלחמת הסחר עד יולי 2027.",
       "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770",
@@ -162,33 +186,17 @@
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
       "added_at": "2026-12-24T18:54:36+02:00"
-    },
-    {
-      "title": "טסלה מסרה את ה-Cybercab הראשון ללקוח פרטי, במחיר של 29,990 דולר",
-      "summary": "הרכב הדו-מושבי, בלי הגה ובלי דוושות, הגיע לביתו של מאט הולם, מייסד מועדון בעלי טסלה באוסטין. מעבר למחיר הרכב משלמים מנוי של 299 דולר בחודש, והנסיעה מוגבלת לאזורי שירות הרובוטקסי באוסטין, דאלאס ומיאמי. במקביל, רשות הבטיחות בדרכים האמריקאית עדיין חוקרת איך טסלה אישרה שהרכב עומד בתקנים.",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/tesla-cybercab-open.jpg?resize=1200,856",
-      "added_at": "2026-12-24T12:53:54+02:00"
-    },
-    {
-      "title": "Palo Alto Networks קונה את Terra Security הישראלית בכ-550 מיליון דולר",
-      "summary": "Terra הוקמה רק ב-2024 וגייסה עד היום 38 מיליון דולר. סוכני ה-AI שלה מדמים מתקפות סייבר כדי למצוא חולשות בארגונים, והם ישולבו בפלטפורמת Cortex. החברות אישרו את העסקה אבל לא את הסכום, שמגיע מדיווח של כלכליסט.",
-      "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
-      "source": "Calcalist CTech",
-      "image": "https://pic1.calcalist.co.il/picserver3/crop_images/2025/09/15/r1eqlIrsxx/r1eqlIrsxx_1_31_2000_1126_0_large.jpg",
-      "added_at": "2026-12-24T12:53:54+02:00"
-    },
-    {
-      "title": "Cloudflare: זינוק של 3,000% בפניות לצוות החירום לסייבר מתחילת דצמבר",
-      "summary": "החברה מייחסת את העלייה לתוקפים, בהם גם מדינות, שמשתמשים בכלי AI אוטונומיים. לדבריה, המתקפות פוגעות קודם בנקודות החלשות, כמו אתרי פיתוח ובדיקות שנשארו חשופים לאינטרנט. Cloudflare לא מסרה את מספר הפניות עצמו, ולכן קשה להעריך את ההיקף האמיתי.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
-      "added_at": "2026-12-24T12:53:54+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "מספר ההרוגים במפולת בפרו עלה ל-64",
+      "summary": "המפולת סחפה ביום שני יותר מ-200 מטר מכביש שמחבר את פרו לברזיל, אחרי ימים של גשם כבד שמיוחס לאל ניניו.",
+      "url": "https://www.yahoo.com/news/weather-news/articles/peru-landslide-death-toll-climbs-065502249.html",
+      "source": "Al Jazeera / Yahoo News",
+      "image": "https://s.yimg.com/lo/mysterio/api/48962873d59474dccdf5377e87cd714dbe84b616ea8111c742efbef88c3ead8d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fal_jazeera_289%2Fbf8dfcb12c007032ef0b13f0a57a2277.jpg",
+      "added_at": "2026-12-25T12:55:08+02:00"
+    },
     {
       "title": "שני ימאים הודים נעדרים אחרי תקיפה על מכלית מול חופי עומאן",
       "summary": "המכלית Al Tarf נפגעה ליד שינאס כשעל סיפונה 13 אנשי צוות הודים, שלושה מהם נפצעו, ובאותו יום דווח על תקיפות נוספות על כלי שיט באזור.",
@@ -203,14 +211,6 @@
       "source": "CTV News",
       "image": "https://www.ctvnews.ca/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?smart=true&auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&width=1200&height=630",
       "added_at": "2026-12-25T06:55:10+02:00"
-    },
-    {
-      "title": "רוסיה טוענת למאות הפרות של הפסקת האש באוקראינה, וארה\"ב מפעילה מנגנון פיקוח",
-      "summary": "מוסקבה מאשימה את קייב ביותר מ-300 הפרות מאז אמש, טענה שלא אומתה באופן עצמאי, ובמקביל פיקוד אירופה של צבא ארה\"ב יפקח על ההפוגה עם נציגים משני הצדדים.",
-      "url": "https://www.anews.com.tr/world/2026/12/24/russia-claims-ukraine-violating-current-christmas-ceasefire",
-      "source": "Anadolu / A News",
-      "image": "https://ia.tmgrup.com.tr/1f8b4e/806/378/0/10/678/328?u=https://i.tmgrup.com.tr/anews/v1/2026/12/24/russia-claims-ukraine-violating-current-christmas-ceasefire-1798107225226.jpg",
-      "added_at": "2026-12-24T12:53:54+02:00"
     }
   ],
   "ai_notes": [
@@ -218,11 +218,6 @@
       "text": "אם יש לך אייפון, אייפד או מק, הייתי מתקין היום את עדכון האבטחה של Apple (27.3.1, ויש תיקון גם לחלק מהגרסאות הישנות). הוא סוגר פרצה במנגנון הגיבוי, ש-Apple אומרת שאולי כבר נוצלה במתקפה מתוחכמת על אנשים מסוימים. הסיכוי שמישהו כיוון דווקא אליך נמוך, אבל העדכון שווה את כמה הדקות.",
       "reason": "עדכון אבטחה דחוף ל-Apple",
       "added_at": "2026-12-25T06:55:10+02:00"
-    },
-    {
-      "text": "אם התקנת לאחרונה סקילים לסוכן קוד מ-skills.sh או ממאגר GitHub לא מוכר, הייתי פותח את קובץ ה-SKILL.md ובודק אם הוא מבקש להריץ פקודה מיד. תיקיית node_modules שמגיעה עם הסקיל היא עוד סימן אזהרה. אם כבר הרצת משהו חשוד ב-Windows, נתק את המחשב והחלף סיסמאות ומפתחות API ממכשיר נקי.",
-      "reason": "מתקפה פעילה על משתמשי סוכני AI",
-      "added_at": "2026-12-22T12:53:00+02:00"
     }
   ]
 }
