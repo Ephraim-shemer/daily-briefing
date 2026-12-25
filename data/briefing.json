@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T12:55:08+02:00",
+  "last_updated": "2026-12-25T18:55:01+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-13",
@@ -124,6 +124,38 @@
   ],
   "tech_news": [
     {
+      "title": "דלת אחורית הסתתרה כשנה ב-anacron, כלי תזמון נפוץ בלינוקס",
+      "summary": "חוקרי Google מצאו קוד זדוני שמאפשר להריץ פקודות בהרשאות root. הוא הגיע לגרסאות הבדיקה של Debian, ל-Ubuntu 26.10 ול-Kali, אבל לא לגרסאות היציבות של Debian ולא לגרסאות ה-LTS של Ubuntu. Debian כבר הוציאה תיקון לגרסאות הבדיקה, ובינתיים לא דווח על ניצול בפועל.",
+      "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor",
+      "source": "Tenable",
+      "image": "https://www.tenable.com/sites/default/files/styles/640x360/public/images/articles/cve-2026-159651-anacron-supply-chain-backdoor.png?itok=xLEDTGYy",
+      "added_at": "2026-12-25T18:55:01+02:00"
+    },
+    {
+      "title": "חוקרים הראו פריצה לאייפון דרך AirDrop בלי שום לחיצה",
+      "summary": "באג באימות הזהות אפשר לתוקף להתחזות לבעל המכשיר ולשלוח קובץ שמתקבל ונפתח לבד, גם כש-AirDrop מוגבל לאנשי קשר. iOS 27.3.1 סוגר את הבאג. לפי החוקרים, מי שכבר גנב מפתחות AirDrop ממכשיר אחד עדיין יכול להגיע איתם למכשירים אחרים באותו חשבון, גם אחרי העדכון.",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Calif",
+      "image": "https://calif.io/og/airdrop.jpg",
+      "added_at": "2026-12-25T18:55:01+02:00"
+    },
+    {
+      "title": "Microsoft דורשת מנוי בתשלום לכלי ה-AI של Notepad",
+      "summary": "לפי Tom's Hardware, בגרסת Windows 11 26H2 צריך מנוי Microsoft 365, החל מ-9.99 דולר לחודש, כדי להשתמש בשבעת כלי הכתיבה של Notepad וביוצר התמונות של Paint. המחיקה החכמה ב-Paint נשארת חינמית. Microsoft לא הכריזה על השינוי, ולכן לא ברור אם הוא קבוע או ניסוי.",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+      "source": "Tom's Hardware",
+      "image": "https://cdn.mos.cms.futurecdn.net/Lprea3UQKgEfTJQJKLT4qa-1920-80.jpg",
+      "added_at": "2026-12-25T18:55:01+02:00"
+    },
+    {
+      "title": "ראש ה-AI לשעבר של ByteDance עזב את החברה",
+      "summary": "לפי מקור של SCMP, וו יונגהוי כבר נמצא בארה\"ב. ב-8 בדצמבר המנכ\"ל ליאנג רובו לקח לידיו את הניהול הישיר של Seed, חטיבת המודלים של החברה. מקור נוסף אמר שההנהלה הייתה פחות ופחות מרוצה מהקצב שבו ByteDance מצמצמת את הפער מהמודלים המובילים.",
+      "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
+      "source": "SCMP",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/25/116d0601-27ca-4283-b26a-e462e1947304_9da3395d.jpg?itok=138-MWhH&v=1798193237",
+      "added_at": "2026-12-25T18:55:01+02:00"
+    },
+    {
       "title": "חשד לפריצה בעזרת AI בדרום קוריאה: נחשפו פרטים של כ-860 אלף נוסעים",
       "summary": "רשות המכס של דרום קוריאה זיהתה ביום שלישי גישה חריגה למערכת ההצהרות המקוונת לנוסעים וחסמה אותה. ייתכן שדלפו שמות, תאריכי לידה וחלק ממספרי הדרכון. הרשות עדיין לא הסבירה למה היא חושדת שהתוקפים השתמשו ב-AI, והחקירה נמשכת.",
       "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
@@ -154,41 +186,25 @@
       "source": "AP / ABC News",
       "image": "https://i.abcnewsfe.com/a/bcf0b9b2-07c3-450e-8bd9-0decefea46e5/wirestory_315ba62255081296ea4ecfecb404d7b1_16x9.jpg?w=1600",
       "added_at": "2026-12-25T06:55:10+02:00"
-    },
-    {
-      "title": "תפס תקוע עצר את תיקון מערכת הקירור בתחנת החלל",
-      "summary": "אחרי 6 שעות ו-20 דקות בחוץ, אניל מנון וג'ושוע קוטריק הצליחו לנתק רק שניים מארבעת קווי הנוזל של המשאבה שכשלה. NASA מתכננת לפחות הליכת חלל אחת נוספת, אבל בוחנת מחדש את התאריכים. עד אז המשאבה התקולה נשארת במקומה.",
-      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-      "source": "NASA",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
-      "added_at": "2026-12-25T06:55:10+02:00"
-    },
-    {
-      "title": "שרתים שנשארו חשופים חשפו איך סוכני AI תוקפים את ממשלת ארה\"ב",
-      "summary": "חברת SOCRadar מצאה חמישה שרתים פתוחים עם תמלילים של סוכנים, סקריפטים ומידע גנוב. בני אדם בחרו את המטרות, וסוכני AI ביצעו חלק גדול מהסריקה והפריצה, בעיקר בעזרת ARTEX, כלי תקיפה בקוד פתוח. התוקפים בדקו 51 גופי ממשל ופרצו לספקי ביטחון, ולפי החוקרים אין ראיות להכוונה של מדינה.",
-      "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-      "source": "CyberScoop",
-      "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg",
-      "added_at": "2026-12-25T06:55:10+02:00"
-    },
-    {
-      "title": "מסמכים פנימיים: ב-Meta ידעו שה-AI עלול לקחת גולשים מאתרי תוכן",
-      "summary": "עובדים כתבו שהחברה \"נהנית מהתוכן שלהם בלי לחלוק את הרווחים\", ובבדיקה פנימית אחת רק 0.24% מהתשובות של Meta AI כללו קישור למקור חיצוני. הציטוטים נחשפו בתביעת זכויות היוצרים של Entrepreneur, והמשפט אמור להתחיל ב-3 במאי. Meta טוענת שמדובר בשימוש הוגן.",
-      "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
-      "source": "The Next Web",
-      "image": "https://media.thenextweb.com/2026/11/meta-logo-blue-infinity-symbol-computer-screen.jpg",
-      "added_at": "2026-12-25T06:55:10+02:00"
-    },
-    {
-      "title": "בית משפט באמסטרדם אסר על Meta למכור משקפיים חכמים בהולנד",
-      "summary": "השופטים קבעו שסביר מספיק שהמשקפיים משמשים גם לצילום אנשים בלי ידיעתם, אחרי ראיות על מאות נשים שצולמו בסתר והופצו בקבוצת טלגרם. ל-Meta גם אסור לאמן מודלי AI על הקלטות של תושבי הולנד, והיא צפויה לקנסות של עד 100 אלף אירו ביום אם תפר את הצו. החברה טוענת שהפסיקה מבוססת על הערכה שגויה ותערער.",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
-      "added_at": "2026-12-24T18:54:36+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "פינלנד: העצם שהופל הוא \"בסבירות גבוהה\" טיל שיוט רוסי",
+      "summary": "הנשיא סטוב אמר שהטיל, שמטוס קרב פיני הפיל ביום רביעי, נשא ככל הנראה חומר נפץ, אבל אין כרגע סיבה לחשוב שכוון בכוונה לפינלנד.",
+      "url": "https://yle.fi/a/74-20264001",
+      "source": "Yle",
+      "image": "https://img.img-cdn.yle.fi/crop_extract,w_5357,h_3013,x_9,y_0/crop_fill,w_1200,h_628/f_auto/39-17579676b2e4cef26cc6/1798196676",
+      "added_at": "2026-12-25T18:55:01+02:00"
+    },
+    {
+      "title": "האפיפיור הקדיש חלק ממסר חג המולד ל-AI",
+      "summary": "ליאו ה-14 אמר שהבינה המלאכותית מציבה אתגרים \"מורכבים ודחופים יותר ויותר\", והזהיר מפני העדפת אינטרסים כלכליים על פני כבוד האדם.",
+      "url": "https://www.news4jax.com/business/2026/12/25/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/",
+      "source": "News4JAX",
+      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/HQDD75KANBGBDEU4B6CFVRUXMI.jpg?api_key=news4jax_3f10b25586458189",
+      "added_at": "2026-12-25T18:55:01+02:00"
+    },
     {
       "title": "מספר ההרוגים במפולת בפרו עלה ל-64",
       "summary": "המפולת סחפה ביום שני יותר מ-200 מטר מכביש שמחבר את פרו לברזיל, אחרי ימים של גשם כבד שמיוחס לאל ניניו.",
@@ -196,21 +212,6 @@
       "source": "Al Jazeera / Yahoo News",
       "image": "https://s.yimg.com/lo/mysterio/api/48962873d59474dccdf5377e87cd714dbe84b616ea8111c742efbef88c3ead8d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fal_jazeera_289%2Fbf8dfcb12c007032ef0b13f0a57a2277.jpg",
       "added_at": "2026-12-25T12:55:08+02:00"
-    },
-    {
-      "title": "שני ימאים הודים נעדרים אחרי תקיפה על מכלית מול חופי עומאן",
-      "summary": "המכלית Al Tarf נפגעה ליד שינאס כשעל סיפונה 13 אנשי צוות הודים, שלושה מהם נפצעו, ובאותו יום דווח על תקיפות נוספות על כלי שיט באזור.",
-      "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
-      "source": "Gulf News",
-      "added_at": "2026-12-25T06:55:10+02:00"
-    },
-    {
-      "title": "קנדים מתקשים למשוך מזומן לפני חג המולד",
-      "summary": "הבנק המרכזי של קנדה אומר שהביקוש לשטרות גבוה מהרגיל בתקופת החגים, אחרי שהממשלה קראה לאזרחים להיערך למתקפות סייבר אפשריות.",
-      "url": "https://www.ctvnews.ca/business/article/are-banks-running-out-of-cash-bank-of-canada-says-cash-withdrawals-over-and-above-regular-holiday-demand/",
-      "source": "CTV News",
-      "image": "https://www.ctvnews.ca/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?smart=true&auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&width=1200&height=630",
-      "added_at": "2026-12-25T06:55:10+02:00"
     }
   ],
   "ai_notes": [
