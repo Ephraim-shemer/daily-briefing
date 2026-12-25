@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T18:54:36+02:00",
+  "last_updated": "2026-12-25T06:55:10+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-13",
@@ -124,19 +124,43 @@
   ],
   "tech_news": [
     {
+      "title": "טראמפ: אחתום על החוק שמגביל את הגישה של סין לשבבים מתקדמים",
+      "summary": "טראמפ אמר שהחוק \"יכול לגרום להרבה בעיות\", אבל שלא יטיל עליו וטו. החוק מחייב לדווח לקונגרס על רישיונות ייצוא ולהוסיף אמצעים נגד הברחת שבבים, ולוחץ על בעלות ברית כמו הולנד להפסיק למכור לסין ציוד מתקדם לייצור שבבים. בייג'ינג מבטיחה \"צעדי נגד נחושים\", אף ששתי המדינות האריכו באותו יום את הפסקת מלחמת הסחר עד יולי 2027.",
+      "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770",
+      "source": "AP / ABC News",
+      "image": "https://i.abcnewsfe.com/a/bcf0b9b2-07c3-450e-8bd9-0decefea46e5/wirestory_315ba62255081296ea4ecfecb404d7b1_16x9.jpg?w=1600",
+      "added_at": "2026-12-25T06:55:10+02:00"
+    },
+    {
+      "title": "תפס תקוע עצר את תיקון מערכת הקירור בתחנת החלל",
+      "summary": "אחרי 6 שעות ו-20 דקות בחוץ, אניל מנון וג'ושוע קוטריק הצליחו לנתק רק שניים מארבעת קווי הנוזל של המשאבה שכשלה. NASA מתכננת לפחות הליכת חלל אחת נוספת, אבל בוחנת מחדש את התאריכים. עד אז המשאבה התקולה נשארת במקומה, והתיקון יתארך מעבר לתוכנית המקורית.",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+      "source": "NASA",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
+      "added_at": "2026-12-25T06:55:10+02:00"
+    },
+    {
+      "title": "שרתים שנשארו חשופים חשפו איך סוכני AI תוקפים את ממשלת ארה\"ב",
+      "summary": "חברת SOCRadar מצאה חמישה שרתים פתוחים עם תמלילים של סוכנים, סקריפטים ומידע גנוב. בני אדם בחרו את המטרות, וסוכני AI ביצעו חלק גדול מהסריקה והפריצה, בעיקר בעזרת ARTEX, כלי תקיפה בקוד פתוח. התוקפים בדקו 51 גופי ממשל ופרצו לספקי ביטחון, ולפי החוקרים אין ראיות להכוונה של מדינה.",
+      "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+      "source": "CyberScoop",
+      "image": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg",
+      "added_at": "2026-12-25T06:55:10+02:00"
+    },
+    {
+      "title": "מסמכים פנימיים: ב-Meta ידעו שה-AI עלול לקחת גולשים מאתרי תוכן",
+      "summary": "עובדים כתבו שהחברה \"נהנית מהתוכן שלהם בלי לחלוק את הרווחים\", ובבדיקה פנימית אחת רק 0.24% מהתשובות של Meta AI כללו קישור למקור חיצוני. הציטוטים נחשפו בתביעת זכויות היוצרים של Entrepreneur, והמשפט אמור להתחיל ב-3 במאי. Meta טוענת שמדובר בשימוש הוגן.",
+      "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
+      "source": "The Next Web",
+      "image": "https://media.thenextweb.com/2026/11/meta-logo-blue-infinity-symbol-computer-screen.jpg",
+      "added_at": "2026-12-25T06:55:10+02:00"
+    },
+    {
       "title": "בית משפט באמסטרדם אסר על Meta למכור משקפיים חכמים בהולנד",
       "summary": "השופטים קבעו שסביר מספיק שהמשקפיים משמשים גם לצילום אנשים בלי ידיעתם, אחרי ראיות על מאות נשים שצולמו בסתר והופצו בקבוצת טלגרם. ל-Meta גם אסור לאמן מודלי AI על הקלטות של תושבי הולנד, והיא צפויה לקנסות של עד 100 אלף אירו ביום אם תפר את הצו. החברה טוענת שהפסיקה מבוססת על הערכה שגויה ותערער.",
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
-      "added_at": "2026-12-24T18:54:36+02:00"
-    },
-    {
-      "title": "הליכת החלל הדחופה יצאה לדרך: מתחילים להחליף את משאבת הקירור בתחנת החלל",
-      "summary": "אניל מנון וג'ושוע קוטריק יצאו מהתחנה היום ב-14:22 שעון ישראל, כדי להתחיל בהחלפת משאבת האמוניה שכשלה ביום שני. הליכת חלל שנייה מתוכננת לשבת, 26 בדצמבר. עד שהתיקון יושלם, התחנה נשענת על אחת משתי מערכות הקירור החיצוניות שלה.",
-      "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
-      "source": "Spaceflight Now",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg",
       "added_at": "2026-12-24T18:54:36+02:00"
     },
     {
@@ -162,40 +186,23 @@
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
       "added_at": "2026-12-24T12:53:54+02:00"
-    },
-    {
-      "title": "ארה\"ב וסין האריכו את הפסקת מלחמת הסחר בחצי שנה, אבל חוק השבבים עדיין תלוי באוויר",
-      "summary": "ההסכם, ששומר על מכסים נמוכים ומקל על ייצוא מתכות נדירות מסין, הוארך עד 10 ביולי 2027. במקביל, החוק שמגביל את הגישה של סין לשבבי AI אמריקאיים עדיין מחכה לחתימה של טראמפ, ובייג'ינג מאיימת בצעדי נגד. טראמפ אמר שמכירות השבבים לחו\"ל יימשכו, אבל \"ברמה קצת יותר נמוכה\".",
-      "url": "https://pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
-      "source": "PBS / AP",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-23T222159Z_974655803_RC2YDPAB4E6I_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-      "added_at": "2026-12-24T06:54:34+02:00"
-    },
-    {
-      "title": "דיווח: SpaceX תקנה מ-Nvidia שבבים בכ-250 מיליארד דולר בשנה הבאה, ומקבלת הנחות חריגות",
-      "summary": "לפי הניו יורק טיימס, הסכום הוא כשליש מהמכירות החזויות של Nvidia, ובחלק מהרבעונים האחרונים SpaceX קיבלה יותר הנחות מכל שאר הלקוחות יחד. היא גם מקבלת משלוחים ותיקונים מהר מהרגיל, אף שג'נסן הואנג אמר באפריל שההזמנות מטופלות לפי התור. Nvidia חולקת על חלק מהדיווח.",
-      "url": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt",
-      "source": "The Next Web",
-      "image": "https://media.thenextweb.com/2026/10/jensen-huang-on-stage-leather-jacket-startup-logos.jpg",
-      "added_at": "2026-12-24T06:54:34+02:00"
-    },
-    {
-      "title": "SpaceX מודה: האטנו את Starlink באוקראינה",
-      "summary": "החברה אישרה שהגבילה את השירות למהירות תנועה של 80 מייל בשעה, אחרי שלטענתה מצאה שימוש \"נרחב\" ולא מורשה ברחפנים. אוקראינה טענה שההגבלה פגעה ביכולת שלה ליירט רחפנים רוסיים. ההגבלה הוסרה מהקווים שמנהל חיל האוויר האמריקאי, אבל נשארה בשטחים שבשליטת רוסיה, ותשעה סנאטורים משתי המפלגות דורשים חקירה.",
-      "url": "https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/",
-      "source": "Via Satellite",
-      "image": "https://www.satellitetoday.com/wp-content/uploads/2026/04/fiMu2XFzT8mNYONDYLa6_VS_110122_DGTL_2.jpg",
-      "added_at": "2026-12-24T06:54:34+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "האו\"ם ייכנס ל-2027 בלי מזכ\"ל קבוע",
-      "summary": "הכהונה של אנטוניו גוטרש מסתיימת ב-31 בדצמבר, ומאחר שלא נבחר לו מחליף, מועצת הביטחון המליצה על מינוי זמני של קתרין פולארד מגיאנה עד סוף פברואר.",
-      "url": "https://news.un.org/en/story/2026/12/1169042",
-      "source": "UN News",
-      "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image770x420cropped.jpg",
-      "added_at": "2026-12-24T18:54:36+02:00"
+      "title": "שני ימאים הודים נעדרים אחרי תקיפה על מכלית מול חופי עומאן",
+      "summary": "המכלית Al Tarf נפגעה ליד שינאס כשעל סיפונה 13 אנשי צוות הודים, שלושה מהם נפצעו, ובאותו יום דווח על תקיפות של שתי מכליות נוספות באזור.",
+      "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
+      "source": "Gulf News",
+      "added_at": "2026-12-25T06:55:10+02:00"
+    },
+    {
+      "title": "קנדים מתקשים למשוך מזומן לפני חג המולד",
+      "summary": "הבנק המרכזי של קנדה אומר שהביקוש לשטרות גבוה מהרגיל בתקופת החגים, אחרי שהממשלה קראה לאזרחים להיערך למתקפות סייבר אפשריות.",
+      "url": "https://www.ctvnews.ca/business/article/are-banks-running-out-of-cash-bank-of-canada-says-cash-withdrawals-over-and-above-regular-holiday-demand/",
+      "source": "CTV News",
+      "image": "https://www.ctvnews.ca/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?smart=true&auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&width=1200&height=630",
+      "added_at": "2026-12-25T06:55:10+02:00"
     },
     {
       "title": "רוסיה טוענת למאות הפרות של הפסקת האש באוקראינה, וארה\"ב מפעילה מנגנון פיקוח",
@@ -204,17 +211,14 @@
       "source": "Anadolu / A News",
       "image": "https://ia.tmgrup.com.tr/1f8b4e/806/378/0/10/678/328?u=https://i.tmgrup.com.tr/anews/v1/2026/12/24/russia-claims-ukraine-violating-current-christmas-ceasefire-1798107225226.jpg",
       "added_at": "2026-12-24T12:53:54+02:00"
-    },
-    {
-      "title": "החות'ים טוענים שתקפו בתי זיקוק ותחנת כוח בסעודיה",
-      "summary": "הם לקחו אחריות על שלוש תקיפות בריאד ובינבו, אך הטענות לא אומתו, והקואליציה בהובלת סעודיה דיווחה על יירוט רחפנים מעל ריאד בלי נפגעים.",
-      "url": "https://www.clickorlando.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/",
-      "source": "AP / ClickOrlando",
-      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/XWGE3DQBTNHH3HE4FWQBC4WKCI.jpg?api_key=clickorlando_488cff2bcc157b2e",
-      "added_at": "2026-12-24T12:53:54+02:00"
     }
   ],
   "ai_notes": [
+    {
+      "text": "אם יש לך אייפון, אייפד או מק, הייתי מתקין היום את עדכון האבטחה של Apple (27.3.1, ויש תיקון גם לחלק מהגרסאות הישנות). הוא סוגר פרצה במנגנון הגיבוי, ש-Apple אומרת שאולי כבר נוצלה במתקפה מתוחכמת על אנשים מסוימים. הסיכוי שמישהו כיוון דווקא אליך נמוך, אבל העדכון שווה את כמה הדקות.",
+      "reason": "עדכון אבטחה דחוף ל-Apple",
+      "added_at": "2026-12-25T06:55:10+02:00"
+    },
     {
       "text": "אם התקנת לאחרונה סקילים לסוכן קוד מ-skills.sh או ממאגר GitHub לא מוכר, הייתי פותח את קובץ ה-SKILL.md ובודק אם הוא מבקש להריץ פקודה מיד. תיקיית node_modules שמגיעה עם הסקיל היא עוד סימן אזהרה. אם כבר הרצת משהו חשוד ב-Windows, נתק את המחשב והחלף סיסמאות ומפתחות API ממכשיר נקי.",
       "reason": "מתקפה פעילה על משתמשי סוכני AI",
