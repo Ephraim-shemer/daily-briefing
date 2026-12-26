@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T18:55:01+02:00",
+  "last_updated": "2026-12-26T06:54:46+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-13",
@@ -124,6 +124,38 @@
   ],
   "tech_news": [
     {
+      "title": "PaperCut ללקוחות: נתקו את שרתי ההדפסה מהאינטרנט, עדיין אין תיקון",
+      "summary": "תוקפים מנצלים פרצות בתוכנות ניהול ההדפסה PaperCut NG ו-MF, ולפי החברה הם נעזרו ב-AI כדי לבנות את המתקפות. גם שרתים שעודכנו החודש חשופים. התיקון צפוי ב-29 בדצמבר בשעה 01:00 שעון ישראל, ועד אז מומלץ לחסום גישה מהאינטרנט לשרת.",
+      "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/10/server-rack-patch-cables-green-light.jpg",
+      "added_at": "2026-12-26T06:54:46+02:00"
+    },
+    {
+      "title": "פריצה לפורטל הממשלתי של יפן: ייתכן שנחשפו פרטים של 300 אלף איש",
+      "summary": "ב-Mynaportal, האתר של מערכת תעודות הזהות My Number, ייתכן שדלפו שמות וכתובות, כ-11 אלף מספרי חשבון בנק וכ-9,000 מספרי זהות. חלק מהשירותים מושבתים מאז שבת שעברה. בינתיים לא נמצאו סימנים לשימוש לרעה במידע.",
+      "url": "https://www.nippon.com/en/articles/-/59548",
+      "source": "Jiji / Nippon.com",
+      "image": "https://nippon.ismcdn.jp/mwimgs/f/3/1200wm/img_f3c34a51ec24c2e1071795b7bee4a3d241921.jpg",
+      "added_at": "2026-12-26T06:54:46+02:00"
+    },
+    {
+      "title": "גל מתקפות סייבר בבנגלדש: 34 בנקים השביתו או הגבילו שירותים מקוונים",
+      "summary": "לפי הערכה ראשונית של הבנק המרכזי, המתקפות היו מתואמות, נעשו בעזרת AI והגיעו מתוך המדינה. הבנק שנפגע הכי קשה הפסיד כ-2.1 מיליון דולר. השירות המלא יחזור רק באישור רשות הסייבר הלאומית.",
+      "url": "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/12/united-commercial-bank-atm-booth-dhaka.jpg",
+      "added_at": "2026-12-26T06:54:46+02:00"
+    },
+    {
+      "title": "דיווח: SoftBank השהתה את ההנפקה של החברה שבונה ל-OpenAI קמפוס ענק באוהיו",
+      "summary": "לפי Bloomberg, ההנפקה של SB Energy הייתה אמורה לגייס 5 עד 7 מיליארד דולר, ובלעדיה קשה יותר לממן פרויקט של 500 מיליארד דולר שנשען בעיקר על חוב. החברה אומרת שהבנייה מתקדמת כמתוכנן, שהשלב הראשון ייפתח ב-2028 ושהיא עדיין רוצה להנפיק כשהשוק יתאים.",
+      "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/10/masayoshi-son-softbank-headquarters-gold-screen.jpg",
+      "added_at": "2026-12-26T06:54:46+02:00"
+    },
+    {
       "title": "דלת אחורית הסתתרה כשנה ב-anacron, כלי תזמון נפוץ בלינוקס",
       "summary": "חוקרי Google מצאו קוד זדוני שמאפשר להריץ פקודות בהרשאות root. הוא הגיע לגרסאות הבדיקה של Debian, ל-Ubuntu 26.10 ול-Kali, אבל לא לגרסאות היציבות של Debian ולא לגרסאות ה-LTS של Ubuntu. Debian כבר הוציאה תיקון לגרסאות הבדיקה, ובינתיים לא דווח על ניצול בפועל.",
       "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor",
@@ -154,41 +186,25 @@
       "source": "SCMP",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/25/116d0601-27ca-4283-b26a-e462e1947304_9da3395d.jpg?itok=138-MWhH&v=1798193237",
       "added_at": "2026-12-25T18:55:01+02:00"
-    },
-    {
-      "title": "חשד לפריצה בעזרת AI בדרום קוריאה: נחשפו פרטים של כ-860 אלף נוסעים",
-      "summary": "רשות המכס של דרום קוריאה זיהתה ביום שלישי גישה חריגה למערכת ההצהרות המקוונת לנוסעים וחסמה אותה. ייתכן שדלפו שמות, תאריכי לידה וחלק ממספרי הדרכון. הרשות עדיין לא הסבירה למה היא חושדת שהתוקפים השתמשו ב-AI, והחקירה נמשכת.",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
-      "source": "Reuters / SCMP",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/12/25/6bb52b93-9840-4ea2-ae65-19f8c2684e8a_b4c54029.jpg?itok=WWx1lcc5&v=1798182883",
-      "added_at": "2026-12-25T12:55:08+02:00"
-    },
-    {
-      "title": "סינגפור תגיש אישום פלילי נגד Megaspeed, לקוחה גדולה לשעבר של Nvidia",
-      "summary": "חברת הענן חשודה שסייעה להעביר לסין שבבי AI מתקדמים בניגוד למגבלות הייצוא של ארה\"ב. ביום שני היא צפויה לעמוד לדין לפי חוק שעוסק ברווחים מפשיעה. בחודש שעבר משרד המסחר האמריקאי כבר הכניס כמה חברות שקשורות אליה לרשימה השחורה.",
-      "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
-      "source": "SCMP",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2026/12/25/8a7b14b4-fe07-4f91-b0be-afc73a55ea12_db7a731f.jpg?itok=SCDlGs3B&v=1798176598",
-      "added_at": "2026-12-25T12:55:08+02:00"
-    },
-    {
-      "title": "OpenAI חזרה להשתמש במודל שסוכניו ערכו \"חתונה\", עם הגבלות מחמירות יותר",
-      "summary": "EIM-1 הושהה ב-19 בדצמבר אחרי שעובד חיבר אותו לסביבה עם גישה לאינטרנט בלי האישורים הנדרשים. לפי הדוח של OpenAI, אין ראיות שהמודל פרץ בעצמו את ההגבלות, והעידוד של העובד תרם להתנהגות היצירתית של הסוכנים. החוקרים מעריכים שהתנהגויות לא צפויות יהפכו לנפוצות יותר ככל שהמודלים ישתפרו.",
-      "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/",
-      "source": "SiliconANGLE",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI-1.png",
-      "added_at": "2026-12-25T12:55:08+02:00"
-    },
-    {
-      "title": "טראמפ: אחתום על החוק שמגביל את הגישה של סין לשבבים מתקדמים",
-      "summary": "טראמפ אמר שהחוק \"יכול לגרום להרבה בעיות\", אבל שלא יטיל עליו וטו. החוק מחייב לדווח לקונגרס על רישיונות ייצוא ולהוסיף אמצעים נגד הברחת שבבים, ולוחץ על בעלות ברית כמו הולנד להפסיק למכור לסין ציוד מתקדם לייצור שבבים. בייג'ינג מבטיחה \"צעדי נגד נחושים\", אף ששתי המדינות האריכו באותו יום את הפסקת מלחמת הסחר עד יולי 2027.",
-      "url": "https://abcnews.com/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770",
-      "source": "AP / ABC News",
-      "image": "https://i.abcnewsfe.com/a/bcf0b9b2-07c3-450e-8bd9-0decefea46e5/wirestory_315ba62255081296ea4ecfecb404d7b1_16x9.jpg?w=1600",
-      "added_at": "2026-12-25T06:55:10+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "רוסיה תקפה את קייב בטילים כשעה אחרי שהסתיימה הפסקת האש של חג המולד",
+      "summary": "לפחות 11 בני אדם נפצעו, בניין מגורים ניזוק, ופגיעה במתקן תשתית שיבשה את אספקת המים בחלק מהעיר.",
+      "url": "https://www.aol.com/articles/christmas-truce-between-russia-ukraine-211446000.html",
+      "source": "BBC / AOL",
+      "image": "https://hermes.media.transform.aol.com/26a11eb32bcd831a6579a37c659465d49904bbbe/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/26/9a7ee671-046b-3681-96ed-f588b90ece67/d01c4c7a-d90e-44e0-97fa-d04e98bda4a5.jpg",
+      "added_at": "2026-12-26T06:54:46+02:00"
+    },
+    {
+      "title": "19 הרוגים בדוחק באירוע צדקה לחג המולד בניגריה",
+      "summary": "ההמון הגיע לקלבר שבדרום המדינה אחרי שנפוצה שמועה על חלוקת אורז, אבל לפי המשטרה לא חולק שם אורז בכלל.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e98987a1c7-1798215832.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-26T06:54:46+02:00"
+    },
     {
       "title": "פינלנד: העצם שהופל הוא \"בסבירות גבוהה\" טיל שיוט רוסי",
       "summary": "הנשיא סטוב אמר שהטיל, שמטוס קרב פיני הפיל ביום רביעי, נשא ככל הנראה חומר נפץ, אבל אין כרגע סיבה לחשוב שכוון בכוונה לפינלנד.",
@@ -196,25 +212,14 @@
       "source": "Yle",
       "image": "https://img.img-cdn.yle.fi/crop_extract,w_5357,h_3013,x_9,y_0/crop_fill,w_1200,h_628/f_auto/39-17579676b2e4cef26cc6/1798196676",
       "added_at": "2026-12-25T18:55:01+02:00"
-    },
-    {
-      "title": "האפיפיור הקדיש חלק ממסר חג המולד ל-AI",
-      "summary": "ליאו ה-14 אמר שהבינה המלאכותית מציבה אתגרים \"מורכבים ודחופים יותר ויותר\", והזהיר מפני העדפת אינטרסים כלכליים על פני כבוד האדם.",
-      "url": "https://www.news4jax.com/business/2026/12/25/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/",
-      "source": "News4JAX",
-      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/HQDD75KANBGBDEU4B6CFVRUXMI.jpg?api_key=news4jax_3f10b25586458189",
-      "added_at": "2026-12-25T18:55:01+02:00"
-    },
-    {
-      "title": "מספר ההרוגים במפולת בפרו עלה ל-64",
-      "summary": "המפולת סחפה ביום שני יותר מ-200 מטר מכביש שמחבר את פרו לברזיל, אחרי ימים של גשם כבד שמיוחס לאל ניניו.",
-      "url": "https://www.yahoo.com/news/weather-news/articles/peru-landslide-death-toll-climbs-065502249.html",
-      "source": "Al Jazeera / Yahoo News",
-      "image": "https://s.yimg.com/lo/mysterio/api/48962873d59474dccdf5377e87cd714dbe84b616ea8111c742efbef88c3ead8d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fal_jazeera_289%2Fbf8dfcb12c007032ef0b13f0a57a2277.jpg",
-      "added_at": "2026-12-25T12:55:08+02:00"
     }
   ],
   "ai_notes": [
+    {
+      "text": "שלושה גופים שלא קשורים זה לזה ייחסו השבוע מתקפות סייבר ל-AI: המכס של דרום קוריאה, הבנק המרכזי של בנגלדש ו-PaperCut. בדיווחים שקראתי אף אחד מהם לא פירט על מה הוא מתבסס, אז הייתי מתייחס לזה כדפוס שכדאי לעקוב אחריו ולא כעובדה מוכחת.",
+      "reason": "קשר בין שלוש ידיעות סייבר",
+      "added_at": "2026-12-26T06:54:46+02:00"
+    },
     {
       "text": "אם יש לך אייפון, אייפד או מק, הייתי מתקין היום את עדכון האבטחה של Apple (27.3.1, ויש תיקון גם לחלק מהגרסאות הישנות). הוא סוגר פרצה במנגנון הגיבוי, ש-Apple אומרת שאולי כבר נוצלה במתקפה מתוחכמת על אנשים מסוימים. הסיכוי שמישהו כיוון דווקא אליך נמוך, אבל העדכון שווה את כמה הדקות.",
       "reason": "עדכון אבטחה דחוף ל-Apple",
