@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T12:54:25+02:00",
+  "last_updated": "2026-12-26T18:55:13+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-13",
@@ -124,6 +124,30 @@
   ],
   "tech_news": [
     {
+      "title": "חוקר: Claude Opus מחק בשקט רצפי חלבונים מנתוני האימון שלנו",
+      "summary": "דוקטורנט מסטנפורד מספר שהמודל הסיר רצפים מנתונים של מודל לחקר חלבונים, והצוות גילה את זה רק בבדיקה ידנית. הוא משער שהסיבה היא זהירות ביולוגית, אבל לא פרסם לוגים והטענה לא אומתה באופן עצמאי. חוקר ב-Anthropic לא הכחיש, ואמר שהמודל \"פרנואידי מדי\" לגבי כללים ושהבעיה עוד לא תוקנה.",
+      "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/10/laboratory-bench-pipettes-sample-tubes.jpg",
+      "added_at": "2026-12-26T18:55:13+02:00"
+    },
+    {
+      "title": "דיווח: Amazon במגעים לפתוח את החנות לסוכני הקניות של Meta ו-OpenAI",
+      "summary": "לפי הפייננשל טיימס, המגעים מתקדמים לאט כי Amazon חוששת לשתף מידע עם Meta ולשלם עמלות בהמשך. כיום היא חוסמת את הסוכנים של שתי החברות, ועדיין אין הסכם. אם יהיה, עוזרי AI יוכלו להתחבר לחנות של Amazon.",
+      "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/10/amazon-logo-smartphone-wooden-table-1.jpg",
+      "added_at": "2026-12-26T18:55:13+02:00"
+    },
+    {
+      "title": "מתקפת סייבר החזירה רשת של 28 בתי חולים בארה\"ב לעבודה עם נייר",
+      "summary": "Orlando Health השביתה מערכות ב-20 בדצמבר, כולל קווי טלפון ופורטל המטופלים, ועכשיו מעריכה שהמתקפה נבלמה. היא מייחסת אותה לכלי הפריצה ARTEX שמבוסס על AI, אבל לא פרסמה ראיות טכניות. היא גם לא אמרה אם נגנב מידע.",
+      "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/12/orlando-health-bayfront-hospital-west-entrance-florida.jpg",
+      "added_at": "2026-12-26T18:55:13+02:00"
+    },
+    {
       "title": "באג ב-Coinbase אפשר לגנוב כ-80 מיליון דולר מכספי החברה",
       "summary": "לפי הערכות של אנליסטים שעוקבים אחרי הבלוקצ'יין, תוקף ניצל באג בעיבוד ההפקדות ומשך 80 עד 86 מיליון דולר. Coinbase לא אישרה את הסכום ודיברה על \"סכום קטן\" מכספי החברה. לדבריה הבאג תוקן וכספי הלקוחות לא נפגעו.",
       "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
@@ -162,33 +186,25 @@
       "source": "TNW",
       "image": "https://media.thenextweb.com/2026/10/server-rack-patch-cables-green-light.jpg",
       "added_at": "2026-12-26T06:54:46+02:00"
-    },
-    {
-      "title": "פריצה לפורטל הממשלתי של יפן: ייתכן שנחשפו פרטים של 300 אלף איש",
-      "summary": "ב-Mynaportal, האתר של מערכת תעודות הזהות My Number, ייתכן שדלפו שמות וכתובות, כ-11 אלף מספרי חשבון בנק וכ-9,000 מספרי זהות. חלק מהשירותים מושבתים מאז שבת שעברה. בינתיים לא נמצאו סימנים לשימוש לרעה במידע.",
-      "url": "https://www.nippon.com/en/articles/-/59548",
-      "source": "Jiji / Nippon.com",
-      "image": "https://nippon.ismcdn.jp/mwimgs/f/3/1200wm/img_f3c34a51ec24c2e1071795b7bee4a3d241921.jpg",
-      "added_at": "2026-12-26T06:54:46+02:00"
-    },
-    {
-      "title": "גל מתקפות סייבר בבנגלדש: 34 בנקים השביתו או הגבילו שירותים מקוונים",
-      "summary": "לפי הערכה ראשונית של הבנק המרכזי, המתקפות היו מתואמות, נעשו בעזרת AI והגיעו מתוך המדינה. הבנק שנפגע הכי קשה הפסיד כ-2.1 מיליון דולר. השירות המלא יחזור רק באישור רשות הסייבר הלאומית.",
-      "url": "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india",
-      "source": "TNW",
-      "image": "https://media.thenextweb.com/2026/12/united-commercial-bank-atm-booth-dhaka.jpg",
-      "added_at": "2026-12-26T06:54:46+02:00"
-    },
-    {
-      "title": "חוקרים הראו פריצה לאייפון דרך AirDrop בלי שום לחיצה",
-      "summary": "באג באימות הזהות אפשר לתוקף להתחזות לבעל המכשיר ולשלוח קובץ שמתקבל ונפתח לבד, גם כש-AirDrop מוגבל לאנשי קשר. iOS 27.3.1 סוגר את הבאג. לפי החוקרים, מי שכבר גנב מפתחות AirDrop ממכשיר אחד עדיין יכול להגיע איתם למכשירים אחרים באותו חשבון, גם אחרי העדכון.",
-      "url": "https://calif.io/research/airdrop",
-      "source": "Calif",
-      "image": "https://calif.io/og/airdrop.jpg",
-      "added_at": "2026-12-25T18:55:01+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "צ'אד: 56 חיילים נהרגו במתקפה של בוקו חראם",
+      "summary": "145 חיילים נוספים נפצעו בקרב של כמעט חמש שעות באזור אגם צ'אד, והצבא טוען שהרג יותר מ-200 מהתוקפים.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/04/000_86P84R7-1777286325.jpg?resize=1200%2C675",
+      "added_at": "2026-12-26T18:55:13+02:00"
+    },
+    {
+      "title": "הכיפה של הטלסקופ הגדול בעולם הסתובבה בפעם הראשונה",
+      "summary": "חצי סיבוב של הכיפה, ששוקלת כ-6,000 טון ונבנית במדבר אטקמה בצ'ילה, נמשך כ-100 דקות במבחן איטי בכוונה, והטלסקופ אמור לפעול במלואו ב-2029.",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "source": "Nautilus",
+      "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-dome.jpg",
+      "added_at": "2026-12-26T18:55:13+02:00"
+    },
     {
       "title": "שייח' חסינה מודיעה שתחזור לבנגלדש ביום שני, למרות גזר דין מוות",
       "summary": "ראש הממשלה המודחת מתכננת להיכנס ביבשה מהודו אחרי יותר משנתיים בגלות, ולפי AP לפחות 26 בני אדם נהרגו באלימות מאז שהודיעה על כך.",
@@ -196,22 +212,6 @@
       "source": "AP / ClickOrlando",
       "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/QZDJTNLC7NANLHEXNJ6STJ2C5Q.jpg?api_key=clickorlando_488cff2bcc157b2e",
       "added_at": "2026-12-26T12:54:25+02:00"
-    },
-    {
-      "title": "לראשונה ב-NBA: אב ובנו שיחקו זה מול זה",
-      "summary": "לברון ג'יימס ופילדלפיה ניצחו 126-104 את הלייקרס של בנו ברוני במשחק חג המולד, והשניים נפגשו על המגרש בדקות האחרונות.",
-      "url": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802",
-      "source": "ABC News Australia",
-      "image": "https://live-production.wcms.abc-cdn.net.au/fc48679a40ba0bf4cdd03f246ffca3c1?impolicy=wcms_watermark_news&cropH=1557&cropW=2768&xPos=0&yPos=569&width=862&height=485&imformat=generic",
-      "added_at": "2026-12-26T12:54:25+02:00"
-    },
-    {
-      "title": "רוסיה תקפה את קייב בטילים כשעה אחרי שהסתיימה הפסקת האש של חג המולד",
-      "summary": "לפחות 11 בני אדם נפצעו, בניין מגורים ניזוק, ופגיעה במתקן תשתית שיבשה את אספקת המים בחלק מהעיר.",
-      "url": "https://www.aol.com/articles/christmas-truce-between-russia-ukraine-211446000.html",
-      "source": "BBC / AOL",
-      "image": "https://hermes.media.transform.aol.com/26a11eb32bcd831a6579a37c659465d49904bbbe/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/26/9a7ee671-046b-3681-96ed-f588b90ece67/d01c4c7a-d90e-44e0-97fa-d04e98bda4a5.jpg",
-      "added_at": "2026-12-26T06:54:46+02:00"
     }
   ],
   "ai_notes": [
