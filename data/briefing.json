@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T06:54:46+02:00",
+  "last_updated": "2026-12-26T12:54:25+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-13",
@@ -124,6 +124,38 @@
   ],
   "tech_news": [
     {
+      "title": "באג ב-Coinbase אפשר לגנוב כ-80 מיליון דולר מכספי החברה",
+      "summary": "לפי הערכות של אנליסטים שעוקבים אחרי הבלוקצ'יין, תוקף ניצל באג בעיבוד ההפקדות ומשך 80 עד 86 מיליון דולר. Coinbase לא אישרה את הסכום ודיברה על \"סכום קטן\" מכספי החברה. לדבריה הבאג תוקן וכספי הלקוחות לא נפגעו.",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "source": "CoinDesk",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?auto=format&fit=crop&crop=focalpoint&w=1200&h=675&q=75",
+      "added_at": "2026-12-26T12:54:25+02:00"
+    },
+    {
+      "title": "Claude מצא בתמונה של אפולו 8 מה שנראה כמו ניסוי גרעיני סיני מ-1968",
+      "summary": "חוקר ב-Anthropic ביקש מהמודל תמונות של ניסויים גרעיניים מהחלל, והוא הצביע על נקודה בהירה מעל מערב סין. ביום הצילום סין פוצצה שם פצצת מימן. שני מומחי נשק גרעיני מצאו שהזמן מתאים, אבל יש מי שתוהה למה ההבזק נראה כל כך גדול.",
+      "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/12/earth-half-lit-apollo-8-december-1968-nasa.jpg",
+      "added_at": "2026-12-26T12:54:25+02:00"
+    },
+    {
+      "title": "ניסיון שני לתקן את הקירור בתחנת החלל: הליכת חלל מחר ב-14:30",
+      "summary": "ג'ושוע קוטריק ואניל מנון ינסו להשלים את החלפת המשאבה, אחרי שתפס תקוע עצר אותם בהליכה הקודמת. מערכת הקירור השנייה עובדת כרגיל, ולפי NASA הצוות בטוח. השידור החי יהיה באתר NASA, ואם יישארו משימות ייתכן שתהיה גם הליכה שלישית.",
+      "url": "https://www.arabnews.pk/world/astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump-3011104",
+      "source": "Arab News",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/e8f2f973-8bef-4c11-be59-170935db84aa.webp",
+      "added_at": "2026-12-26T12:54:25+02:00"
+    },
+    {
+      "title": "מדינת ניו יורק מקפיאה לשנה היתרים למרכזי נתונים גדולים",
+      "summary": "החוק שחתמה עליו המושלת הוקול חל על מתקנים של 20 מגה-ואט ומעלה, ולא על פרויקטים שכבר בבנייה. לפי סיכום עם המחוקקים, בינואר הסף אמור לעלות ל-36 מגה-ואט וההקפאה תוארך, כנראה עד תחילת 2028. יזמים יצטרכו גם לשלם לקהילה לפחות מיליון דולר לכל מגה-ואט.",
+      "url": "https://thenextweb.com/news/new-york-data-centre-freeze-law-hochul-36-megawatts",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/10/kathy-hochul-wes-moore-nga-press-conference-2026.jpg",
+      "added_at": "2026-12-26T12:54:25+02:00"
+    },
+    {
       "title": "PaperCut ללקוחות: נתקו את שרתי ההדפסה מהאינטרנט, עדיין אין תיקון",
       "summary": "תוקפים מנצלים פרצות בתוכנות ניהול ההדפסה PaperCut NG ו-MF, ולפי החברה הם נעזרו ב-AI כדי לבנות את המתקפות. גם שרתים שעודכנו החודש חשופים. התיקון צפוי ב-29 בדצמבר בשעה 01:00 שעון ישראל, ועד אז מומלץ לחסום גישה מהאינטרנט לשרת.",
       "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
@@ -148,47 +180,31 @@
       "added_at": "2026-12-26T06:54:46+02:00"
     },
     {
-      "title": "דיווח: SoftBank השהתה את ההנפקה של החברה שבונה ל-OpenAI קמפוס ענק באוהיו",
-      "summary": "לפי Bloomberg, ההנפקה של SB Energy הייתה אמורה לגייס 5 עד 7 מיליארד דולר, ובלעדיה קשה יותר לממן פרויקט של 500 מיליארד דולר שנשען בעיקר על חוב. החברה אומרת שהבנייה מתקדמת כמתוכנן, שהשלב הראשון ייפתח ב-2028 ושהיא עדיין רוצה להנפיק כשהשוק יתאים.",
-      "url": "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre",
-      "source": "TNW",
-      "image": "https://media.thenextweb.com/2026/10/masayoshi-son-softbank-headquarters-gold-screen.jpg",
-      "added_at": "2026-12-26T06:54:46+02:00"
-    },
-    {
-      "title": "דלת אחורית הסתתרה כשנה ב-anacron, כלי תזמון נפוץ בלינוקס",
-      "summary": "חוקרי Google מצאו קוד זדוני שמאפשר להריץ פקודות בהרשאות root. הוא הגיע לגרסאות הבדיקה של Debian, ל-Ubuntu 26.10 ול-Kali, אבל לא לגרסאות היציבות של Debian ולא לגרסאות ה-LTS של Ubuntu. Debian כבר הוציאה תיקון לגרסאות הבדיקה, ובינתיים לא דווח על ניצול בפועל.",
-      "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor",
-      "source": "Tenable",
-      "image": "https://www.tenable.com/sites/default/files/styles/640x360/public/images/articles/cve-2026-159651-anacron-supply-chain-backdoor.png?itok=xLEDTGYy",
-      "added_at": "2026-12-25T18:55:01+02:00"
-    },
-    {
       "title": "חוקרים הראו פריצה לאייפון דרך AirDrop בלי שום לחיצה",
       "summary": "באג באימות הזהות אפשר לתוקף להתחזות לבעל המכשיר ולשלוח קובץ שמתקבל ונפתח לבד, גם כש-AirDrop מוגבל לאנשי קשר. iOS 27.3.1 סוגר את הבאג. לפי החוקרים, מי שכבר גנב מפתחות AirDrop ממכשיר אחד עדיין יכול להגיע איתם למכשירים אחרים באותו חשבון, גם אחרי העדכון.",
       "url": "https://calif.io/research/airdrop",
       "source": "Calif",
       "image": "https://calif.io/og/airdrop.jpg",
       "added_at": "2026-12-25T18:55:01+02:00"
-    },
-    {
-      "title": "Microsoft דורשת מנוי בתשלום לכלי ה-AI של Notepad",
-      "summary": "לפי Tom's Hardware, בגרסת Windows 11 26H2 צריך מנוי Microsoft 365, החל מ-9.99 דולר לחודש, כדי להשתמש בשבעת כלי הכתיבה של Notepad וביוצר התמונות של Paint. המחיקה החכמה ב-Paint נשארת חינמית. Microsoft לא הכריזה על השינוי, ולכן לא ברור אם הוא קבוע או ניסוי.",
-      "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
-      "source": "Tom's Hardware",
-      "image": "https://cdn.mos.cms.futurecdn.net/Lprea3UQKgEfTJQJKLT4qa-1920-80.jpg",
-      "added_at": "2026-12-25T18:55:01+02:00"
-    },
-    {
-      "title": "ראש ה-AI לשעבר של ByteDance עזב את החברה",
-      "summary": "לפי מקור של SCMP, וו יונגהוי כבר נמצא בארה\"ב. ב-8 בדצמבר המנכ\"ל ליאנג רובו לקח לידיו את הניהול הישיר של Seed, חטיבת המודלים של החברה. מקור נוסף אמר שההנהלה הייתה פחות ופחות מרוצה מהקצב שבו ByteDance מצמצמת את הפער מהמודלים המובילים.",
-      "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
-      "source": "SCMP",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/25/116d0601-27ca-4283-b26a-e462e1947304_9da3395d.jpg?itok=138-MWhH&v=1798193237",
-      "added_at": "2026-12-25T18:55:01+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "שייח' חסינה מודיעה שתחזור לבנגלדש ביום שני, למרות גזר דין מוות",
+      "summary": "ראש הממשלה המודחת מתכננת להיכנס ביבשה מהודו אחרי יותר משנתיים בגלות, ולפי AP לפחות 26 בני אדם נהרגו באלימות מאז שהודיעה על כך.",
+      "url": "https://www.clickorlando.com/news/world/2026/12/26/bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/",
+      "source": "AP / ClickOrlando",
+      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/QZDJTNLC7NANLHEXNJ6STJ2C5Q.jpg?api_key=clickorlando_488cff2bcc157b2e",
+      "added_at": "2026-12-26T12:54:25+02:00"
+    },
+    {
+      "title": "לראשונה ב-NBA: אב ובנו שיחקו זה מול זה",
+      "summary": "לברון ג'יימס ופילדלפיה ניצחו 126-104 את הלייקרס של בנו ברוני במשחק חג המולד, והשניים נפגשו על המגרש בדקות האחרונות.",
+      "url": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802",
+      "source": "ABC News Australia",
+      "image": "https://live-production.wcms.abc-cdn.net.au/fc48679a40ba0bf4cdd03f246ffca3c1?impolicy=wcms_watermark_news&cropH=1557&cropW=2768&xPos=0&yPos=569&width=862&height=485&imformat=generic",
+      "added_at": "2026-12-26T12:54:25+02:00"
+    },
     {
       "title": "רוסיה תקפה את קייב בטילים כשעה אחרי שהסתיימה הפסקת האש של חג המולד",
       "summary": "לפחות 11 בני אדם נפצעו, בניין מגורים ניזוק, ופגיעה במתקן תשתית שיבשה את אספקת המים בחלק מהעיר.",
@@ -196,22 +212,6 @@
       "source": "BBC / AOL",
       "image": "https://hermes.media.transform.aol.com/26a11eb32bcd831a6579a37c659465d49904bbbe/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/26/9a7ee671-046b-3681-96ed-f588b90ece67/d01c4c7a-d90e-44e0-97fa-d04e98bda4a5.jpg",
       "added_at": "2026-12-26T06:54:46+02:00"
-    },
-    {
-      "title": "19 הרוגים בדוחק באירוע צדקה לחג המולד בניגריה",
-      "summary": "ההמון הגיע לקלבר שבדרום המדינה אחרי שנפוצה שמועה על חלוקת אורז, אבל לפי המשטרה לא חולק שם אורז בכלל.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e98987a1c7-1798215832.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-26T06:54:46+02:00"
-    },
-    {
-      "title": "פינלנד: העצם שהופל הוא \"בסבירות גבוהה\" טיל שיוט רוסי",
-      "summary": "הנשיא סטוב אמר שהטיל, שמטוס קרב פיני הפיל ביום רביעי, נשא ככל הנראה חומר נפץ, אבל אין כרגע סיבה לחשוב שכוון בכוונה לפינלנד.",
-      "url": "https://yle.fi/a/74-20264001",
-      "source": "Yle",
-      "image": "https://img.img-cdn.yle.fi/crop_extract,w_5357,h_3013,x_9,y_0/crop_fill,w_1200,h_628/f_auto/39-17579676b2e4cef26cc6/1798196676",
-      "added_at": "2026-12-25T18:55:01+02:00"
     }
   ],
   "ai_notes": [
