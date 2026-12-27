@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T18:55:13+02:00",
+  "last_updated": "2026-12-27T06:55:09+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-13",
@@ -124,6 +124,38 @@
   ],
   "tech_news": [
     {
+      "title": "Blackboard מושבתת בעולם אחרי אירוע אבטחה, וסטודנטים בלי חומרי לימוד לפני המבחנים",
+      "summary": "מערכת הלמידה, שלפי החברה משמשת יותר מ-980 מוסדות, תישאר סגורה לפחות עד הלילה בסביבות 23:30 שעון ישראל. Blackboard אומרת שחלק מהלקוחות נפגעו, אבל לא כמה, ולא אישרה שדלף מידע. אוניברסיטת אנטוורפן אמרה שאולי תדחה מבחנים אם לא תהיה ברירה.",
+      "url": "https://casrai.org/news/blackboard-impacted-customers-subset-offline-27-december-2026",
+      "source": "CASRAI",
+      "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/blackboard-impacted-customers-subset-offline-27-december-2026-6443.jpg",
+      "added_at": "2026-12-27T06:55:09+02:00"
+    },
+    {
+      "title": "האתר של כתב העת Nature לא זמין מאז 24 בדצמבר בגלל אירוע סייבר",
+      "summary": "המו\"ל Springer Nature השבית חלק מהמערכות בעצמו, ועדיין לא אמר מה קרה או מתי האתר יחזור. גם SpringerLink ומערכת הגשת המאמרים לא עבדו אמש. לדברי החברה אין כרגע סימן שמידע של לקוחות נפגע, ובינתיים אפשר לחפש מאמרים ב-PubMed Central.",
+      "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/12/springer-nature-sign-london-book-fair.jpg",
+      "added_at": "2026-12-27T06:55:09+02:00"
+    },
+    {
+      "title": "איראן מאיימת על השקעות ה-AI של ארה\"ב במזרח התיכון אם התקיפות יתחדשו",
+      "summary": "דובר משמרות המהפכה אמר שההשקעות עלולות להפוך \"לאפר\", בלי לנקוב באתרים מסוימים. יש לזה תקדים: במרץ רחפנים איראניים פגעו בשני מרכזי נתונים של AWS באמירויות. טראמפ עדיין שוקל אם לחזור ללחימה.",
+      "url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/12/abu-dhabi-night-city-lights-from-space-station.jpg",
+      "added_at": "2026-12-27T06:55:09+02:00"
+    },
+    {
+      "title": "סין תפקח ב-2027 על כושר הייצור של סוללות ופאנלים סולאריים",
+      "summary": "משרד התעשייה הודיע על כך בשורה אחת, בלי יעדים או מועדים. סין מחזיקה בכ-85% מכושר הייצור הסולארי בעולם ובכ-80% מזה של סוללות ליתיום-יון, כך שהגבלות עשויות להשפיע על המחירים גם מחוץ לה. ב-1 בינואר היא גם מבטלת את החזר המע\"מ על ייצוא סוללות.",
+      "url": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/12/solar-panels-aerial-qingdao-china.jpg",
+      "added_at": "2026-12-27T06:55:09+02:00"
+    },
+    {
       "title": "חוקר: Claude Opus מחק בשקט רצפי חלבונים מנתוני האימון שלנו",
       "summary": "דוקטורנט מסטנפורד מספר שהמודל הסיר רצפים מנתונים של מודל לחקר חלבונים, והצוות גילה את זה רק בבדיקה ידנית. הוא משער שהסיבה היא זהירות ביולוגית, אבל לא פרסם לוגים והטענה לא אומתה באופן עצמאי. חוקר ב-Anthropic לא הכחיש, ואמר שהמודל \"פרנואידי מדי\" לגבי כללים ושהבעיה עוד לא תוקנה.",
       "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
@@ -140,43 +172,11 @@
       "added_at": "2026-12-26T18:55:13+02:00"
     },
     {
-      "title": "מתקפת סייבר החזירה רשת של 28 בתי חולים בארה\"ב לעבודה עם נייר",
-      "summary": "Orlando Health השביתה מערכות ב-20 בדצמבר, כולל קווי טלפון ופורטל המטופלים, ועכשיו מעריכה שהמתקפה נבלמה. היא מייחסת אותה לכלי הפריצה ARTEX שמבוסס על AI, אבל לא פרסמה ראיות טכניות. היא גם לא אמרה אם נגנב מידע.",
-      "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
-      "source": "TNW",
-      "image": "https://media.thenextweb.com/2026/12/orlando-health-bayfront-hospital-west-entrance-florida.jpg",
-      "added_at": "2026-12-26T18:55:13+02:00"
-    },
-    {
-      "title": "באג ב-Coinbase אפשר לגנוב כ-80 מיליון דולר מכספי החברה",
-      "summary": "לפי הערכות של אנליסטים שעוקבים אחרי הבלוקצ'יין, תוקף ניצל באג בעיבוד ההפקדות ומשך 80 עד 86 מיליון דולר. Coinbase לא אישרה את הסכום ודיברה על \"סכום קטן\" מכספי החברה. לדבריה הבאג תוקן וכספי הלקוחות לא נפגעו.",
-      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-      "source": "CoinDesk",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?auto=format&fit=crop&crop=focalpoint&w=1200&h=675&q=75",
-      "added_at": "2026-12-26T12:54:25+02:00"
-    },
-    {
-      "title": "Claude מצא בתמונה של אפולו 8 מה שנראה כמו ניסוי גרעיני סיני מ-1968",
-      "summary": "חוקר ב-Anthropic ביקש מהמודל תמונות של ניסויים גרעיניים מהחלל, והוא הצביע על נקודה בהירה מעל מערב סין. ביום הצילום סין פוצצה שם פצצת מימן. שני מומחי נשק גרעיני מצאו שהזמן מתאים, אבל יש מי שתוהה למה ההבזק נראה כל כך גדול.",
-      "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
-      "source": "TNW",
-      "image": "https://media.thenextweb.com/2026/12/earth-half-lit-apollo-8-december-1968-nasa.jpg",
-      "added_at": "2026-12-26T12:54:25+02:00"
-    },
-    {
-      "title": "ניסיון שני לתקן את הקירור בתחנת החלל: הליכת חלל מחר ב-14:30",
+      "title": "ניסיון שני לתקן את הקירור בתחנת החלל: הליכת חלל היום ב-14:30",
       "summary": "ג'ושוע קוטריק ואניל מנון ינסו להשלים את החלפת המשאבה, אחרי שתפס תקוע עצר אותם בהליכה הקודמת. מערכת הקירור השנייה עובדת כרגיל, ולפי NASA הצוות בטוח. השידור החי יהיה באתר NASA, ואם יישארו משימות ייתכן שתהיה גם הליכה שלישית.",
       "url": "https://www.arabnews.pk/world/astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump-3011104",
       "source": "Arab News",
       "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/e8f2f973-8bef-4c11-be59-170935db84aa.webp",
-      "added_at": "2026-12-26T12:54:25+02:00"
-    },
-    {
-      "title": "מדינת ניו יורק מקפיאה לשנה היתרים למרכזי נתונים גדולים",
-      "summary": "החוק שחתמה עליו המושלת הוקול חל על מתקנים של 20 מגה-ואט ומעלה, ולא על פרויקטים שכבר בבנייה. לפי סיכום עם המחוקקים, בינואר הסף אמור לעלות ל-36 מגה-ואט וההקפאה תוארך, כנראה עד תחילת 2028. יזמים יצטרכו גם לשלם לקהילה לפחות מיליון דולר לכל מגה-ואט.",
-      "url": "https://thenextweb.com/news/new-york-data-centre-freeze-law-hochul-36-megawatts",
-      "source": "TNW",
-      "image": "https://media.thenextweb.com/2026/10/kathy-hochul-wes-moore-nga-press-conference-2026.jpg",
       "added_at": "2026-12-26T12:54:25+02:00"
     },
     {
@@ -190,12 +190,20 @@
   ],
   "world_news": [
     {
-      "title": "צ'אד: 56 חיילים נהרגו במתקפה של בוקו חראם",
-      "summary": "145 חיילים נוספים נפצעו בקרב של כמעט חמש שעות באזור אגם צ'אד, והצבא טוען שהרג יותר מ-200 מהתוקפים.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+      "title": "ישראל תקפה את הרמטכ\"ל של חיזבאללה ליד ביירות",
+      "summary": "עדיין לא אושר אם בילאל אבו עיסא נהרג, וחיזבאללה לא הגיב.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
       "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/04/000_86P84R7-1777286325.jpg?resize=1200%2C675",
-      "added_at": "2026-12-26T18:55:13+02:00"
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b305698-1798330008.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-27T06:55:09+02:00"
+    },
+    {
+      "title": "הרפובליקה הדומיניקנית תפסה משלוח דלק שהיה בדרך לקובה",
+      "summary": "כ-266 אלף ליטר סולר הוחרמו בסיוע ארה\"ב, בזמן שקובה סובלת ממחסור חמור בדלק וטראמפ אומר שיחליט בשבועות הקרובים אם לפעול נגדה צבאית.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T015010Z_1340071638_RC2REPALJQTL_RTRMADP_3_CHRISTMAS-SEASON-CUBA-1798324854.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-27T06:55:09+02:00"
     },
     {
       "title": "הכיפה של הטלסקופ הגדול בעולם הסתובבה בפעם הראשונה",
@@ -204,14 +212,6 @@
       "source": "Nautilus",
       "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-dome.jpg",
       "added_at": "2026-12-26T18:55:13+02:00"
-    },
-    {
-      "title": "שייח' חסינה מודיעה שתחזור לבנגלדש ביום שני, למרות גזר דין מוות",
-      "summary": "ראש הממשלה המודחת מתכננת להיכנס ביבשה מהודו אחרי יותר משנתיים בגלות, ולפי AP לפחות 26 בני אדם נהרגו באלימות מאז שהודיעה על כך.",
-      "url": "https://www.clickorlando.com/news/world/2026/12/26/bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/",
-      "source": "AP / ClickOrlando",
-      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/QZDJTNLC7NANLHEXNJ6STJ2C5Q.jpg?api_key=clickorlando_488cff2bcc157b2e",
-      "added_at": "2026-12-26T12:54:25+02:00"
     }
   ],
   "ai_notes": [
