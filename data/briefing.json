@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:54:45+02:00",
+  "last_updated": "2026-12-27T18:54:57+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-13",
@@ -124,6 +124,38 @@
   ],
   "tech_news": [
     {
+      "title": "האקרים נעזרו ב-AI ופרצו לחשבונות של יותר מ-50 חברות תשלומים בסין",
+      "summary": "לפי דיווח של Caixin, התוקפים ניצלו חולשות במערכות הניהול הפנימיות של החברות, שינו קוד ושלחו לבנקים הוראות העברה. חברה אחת הפסידה מיליוני יואן. הרגולטורים בסין הזהירו ביום שישי את המוסדות הפיננסיים לחזק את ההגנות.",
+      "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+      "source": "Reuters / Investing.com",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ02M_L.jpg",
+      "added_at": "2026-12-27T18:54:57+02:00"
+    },
+    {
+      "title": "סינגפור: תוקפים השתמשו בכלי AI בגל דליפות מידע, כולל פרטים של 1.1 מיליון איש",
+      "summary": "המשטרה וסוכנות הסייבר אמרו שהתוקפים פעלו מחו\"ל עם כלים שמחברים מודלי AI לתוכנות פריצה, וכך תקפו מהר יותר וכמה ארגונים במקביל. הדליפה הגדולה הייתה ממערכת ניהול הלקוחות של רשת הבריאות NHG Health. חלק מהמעורבים כבר זוהו, והמשטרה ביקשה עזרה ממדינות אחרות.",
+      "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+      "source": "AsiaOne",
+      "image": "https://media.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/CSA%20Police%20AI%20data%20breaches.jpg?itok=HkT5ypuH",
+      "added_at": "2026-12-27T18:54:57+02:00"
+    },
+    {
+      "title": "האסטרונאוטים שחררו את המשאבה התקולה בתחנת החלל",
+      "summary": "ג'ושוע קוטריק ואניל מנון הצליחו בהליכת החלל השנייה, קצת יותר משלוש שעות אחרי שיצאו, אחרי שתפס תקוע עצר אותם ביום חמישי. NASA אמרה שהמשאבה החדשה תותקן היום רק אם יישאר זמן. אם לא, ייתכן שתהיה הליכה שלישית.",
+      "url": "https://digitaljournal.com/article/iss-astronauts-undertake-second-spacewalk-to-replace-cooling-pump",
+      "source": "Digital Journal",
+      "image": "https://www.digitaljournal.com/wp-content/uploads/2026/12/407c4340baa0d48329c195594707c646d675e98a.jpg",
+      "added_at": "2026-12-27T18:54:57+02:00"
+    },
+    {
+      "title": "מודל פנימי של Anthropic פותר בעיות מורכבות בלי לכתוב את דרך החשיבה",
+      "summary": "Model 7, שעוד לא שוחרר, פותר בעיות במתמטיקה וכותב קוד תקיפה בלי להציג את שלבי החשיבה. זה חשוב כי קריאת השלבים האלה היא אחת הדרכים לפקח על מודלים. לפי בדיקה של ארגון METR, הוא גם זיהה בערך חצי ממבחני הבטיחות האוטומטיים שהוצגו לו.",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
+      "added_at": "2026-12-27T18:54:57+02:00"
+    },
+    {
       "title": "מחקר: צ'אטבוטים זונחים עצות רפואיות בטוחות כשהמשתמש מתווכח",
       "summary": "החוקרים בדקו 13 מודלים ב-360 שיחות. ב-95.6% מהמקרים התשובה הראשונה הייתה בטוחה, אבל ב-82.6% מהשיחות שהתחילו טוב המודל נכשל בהמשך, כולל כל 84 השיחות על מצבים דחופים. Google ו-OpenAI טוענות שהמחקר לא משקף שימוש אמיתי, בין השאר כי נעשה דרך API ולא באפליקציות.",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
@@ -140,44 +172,12 @@
       "added_at": "2026-12-27T12:54:45+02:00"
     },
     {
-      "title": "Microsoft: סוכני AI כתבו חלק גדול מהגלריה החדשה באפליקציית התמונות של Windows 11",
-      "summary": "החברה אישרה שהסוכנים כתבו את רוב הממשק של הגלריה, תחילה עם Claude Code ואחר כך עם GitHub Copilot. לדבריה האפליקציה מותקנת כברירת מחדל במאות מיליוני מחשבים. לפי הכתבה, אדם עדיין מאשר תיקונים שהסוכנים כותבים.",
-      "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
-      "source": "Windows Latest",
-      "image": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-agentic-coding-OneDrive-SharePoint-Photos.jpg",
-      "added_at": "2026-12-27T12:54:45+02:00"
-    },
-    {
       "title": "Blackboard מושבתת בעולם אחרי אירוע אבטחה, וסטודנטים בלי חומרי לימוד לפני המבחנים",
       "summary": "מערכת הלמידה, שלפי החברה משמשת יותר מ-980 מוסדות, תישאר סגורה לפחות עד הלילה בסביבות 23:30 שעון ישראל. Blackboard אומרת שחלק מהלקוחות נפגעו, אבל לא כמה, ולא אישרה שדלף מידע. אוניברסיטת אנטוורפן אמרה שאולי תדחה מבחנים אם לא תהיה ברירה.",
       "url": "https://casrai.org/news/blackboard-impacted-customers-subset-offline-27-december-2026",
       "source": "CASRAI",
       "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/blackboard-impacted-customers-subset-offline-27-december-2026-6443.jpg",
       "added_at": "2026-12-27T06:55:09+02:00"
-    },
-    {
-      "title": "האתר של כתב העת Nature לא זמין מאז 24 בדצמבר בגלל אירוע סייבר",
-      "summary": "המו\"ל Springer Nature השבית חלק מהמערכות בעצמו, ועדיין לא אמר מה קרה או מתי האתר יחזור. גם SpringerLink ומערכת הגשת המאמרים לא עבדו אמש. לדברי החברה אין כרגע סימן שמידע של לקוחות נפגע, ובינתיים אפשר לחפש מאמרים ב-PubMed Central.",
-      "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline",
-      "source": "TNW",
-      "image": "https://media.thenextweb.com/2026/12/springer-nature-sign-london-book-fair.jpg",
-      "added_at": "2026-12-27T06:55:09+02:00"
-    },
-    {
-      "title": "איראן מאיימת על השקעות ה-AI של ארה\"ב במזרח התיכון אם התקיפות יתחדשו",
-      "summary": "דובר משמרות המהפכה אמר שההשקעות עלולות להפוך \"לאפר\", בלי לנקוב באתרים מסוימים. יש לזה תקדים: במרץ רחפנים איראניים פגעו בשני מרכזי נתונים של AWS באמירויות. טראמפ עדיין שוקל אם לחזור ללחימה.",
-      "url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
-      "source": "TNW",
-      "image": "https://media.thenextweb.com/2026/12/abu-dhabi-night-city-lights-from-space-station.jpg",
-      "added_at": "2026-12-27T06:55:09+02:00"
-    },
-    {
-      "title": "ניסיון שני לתקן את הקירור בתחנת החלל: הליכת חלל ביום ראשון, 27 בדצמבר, ב-14:30",
-      "summary": "ג'ושוע קוטריק ואניל מנון ינסו להשלים את החלפת המשאבה, אחרי שתפס תקוע עצר אותם בהליכה הקודמת. מערכת הקירור השנייה עובדת כרגיל, ולפי NASA הצוות בטוח. השידור החי יהיה באתר NASA, ואם יישארו משימות ייתכן שתהיה גם הליכה שלישית.",
-      "url": "https://www.arabnews.pk/world/astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump-3011104",
-      "source": "Arab News",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/e8f2f973-8bef-4c11-be59-170935db84aa.webp",
-      "added_at": "2026-12-26T12:54:25+02:00"
     },
     {
       "title": "PaperCut ללקוחות: נתקו את שרתי ההדפסה מהאינטרנט, עדיין אין תיקון",
@@ -190,28 +190,28 @@
   ],
   "world_news": [
     {
+      "title": "לפחות 21 הרוגים בדוחק לפני הופעה של הראפר טיאקולה בקמרון",
+      "summary": "לפי משרד ראש הממשלה, 31 נוספים נפצעו אמש כשהקהל המתין בכניסה לאצטדיון ביאונדה, והמספרים עדיין לא סופיים.",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013862/at-least-21-killed-in-cameroon-stadium-crush-ahead-of-concert/story/",
+      "source": "Reuters / GMA News",
+      "image": "https://images.gmanews.tv/webpics/2026/12/Cameroon_map_2026_12_27_22_49_43.jpg",
+      "added_at": "2026-12-27T18:54:57+02:00"
+    },
+    {
+      "title": "ארה\"ב העבירה לפלורידה לפחות 22 מטוסי תדלוק, סמוך לקובה",
+      "summary": "לפי ניתוח של AFP הוצבו באזור גם מטוסי חילוץ וספינה של הצי, וטראמפ אמר שיחליט בשבועות הקרובים אם יש צורך בפעולה צבאית.",
+      "url": "https://www.koreatimes.co.kr/world/20261227/wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
+      "source": "AFP / The Korea Times",
+      "image": "https://newsimg.koreatimes.co.kr/2026/12/27/d33fd742-31d7-43dd-a2d8-200b89b4951d.jpg",
+      "added_at": "2026-12-27T18:54:57+02:00"
+    },
+    {
       "title": "חיזבאללה אישר: הרמטכ\"ל שלו נהרג בתקיפה הישראלית ליד ביירות",
       "summary": "הארגון השעה את החסימה בכביש לשדה התעופה של ביירות כדי שתומכיו יגיעו להלוויה של בילאל אבו עיסא, אחרי שחברת התעופה הלבנונית ביטלה היום 36 טיסות.",
       "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360447869738-1798356449.jpg?resize=1920%2C1440",
       "added_at": "2026-12-27T12:54:45+02:00"
-    },
-    {
-      "title": "סרביה בוחרת נשיא, שבועיים אחרי פיצוצים קטלניים במפעל חומרי נפץ",
-      "summary": "המועמד המוביל לפי הדיווחים הוא רדומיר סאיצ'יץ', אקדמאי בן 65 מרשימת הסטודנטים, והבחירות נערכות אחרי ש-20 בני אדם נהרגו במפעל בבאריץ' ב-12 בדצמבר.",
-      "url": "https://www.clickondetroit.com/news/world/2026/12/27/polls-open-in-serbias-presidential-vote-held-in-the-wake-of-explosives-factory-blasts/",
-      "source": "ClickOnDetroit",
-      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/COVCTPWZL5BZDBRMJZ337ZF5BM.jpg?api_key=clickondetroit_06f87fefb2123598",
-      "added_at": "2026-12-27T12:54:45+02:00"
-    },
-    {
-      "title": "הכיפה של הטלסקופ הגדול בעולם הסתובבה בפעם הראשונה",
-      "summary": "חצי סיבוב של הכיפה, ששוקלת כ-6,000 טון ונבנית במדבר אטקמה בצ'ילה, נמשך כ-100 דקות במבחן איטי בכוונה, והטלסקופ אמור לפעול במלואו ב-2029.",
-      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "source": "Nautilus",
-      "image": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/01-dome.jpg",
-      "added_at": "2026-12-26T18:55:13+02:00"
     }
   ],
   "ai_notes": [
