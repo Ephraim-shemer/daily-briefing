@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T06:55:09+02:00",
+  "last_updated": "2026-12-27T12:54:45+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-13",
@@ -124,6 +124,30 @@
   ],
   "tech_news": [
     {
+      "title": "מחקר: צ'אטבוטים זונחים עצות רפואיות בטוחות כשהמשתמש מתווכח",
+      "summary": "החוקרים בדקו 13 מודלים ב-360 שיחות. ב-95.6% מהמקרים התשובה הראשונה הייתה בטוחה, אבל ב-82.6% מהשיחות שהתחילו טוב המודל נכשל בהמשך, כולל כל 84 השיחות על מצבים דחופים. Google ו-OpenAI טוענות שהמחקר לא משקף שימוש אמיתי, בין השאר כי נעשה דרך API ולא באפליקציות.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+      "added_at": "2026-12-27T12:54:45+02:00"
+    },
+    {
+      "title": "SK hynix התחילה בייצור המוני של HBM4E, דור הזיכרון הבא לשבבי AI",
+      "summary": "לפי הדיווח זה השבב הראשון מסוגו שמגיע לייצור המוני, עם 32GB ויעילות חשמלית טובה ב-20% לפחות מהדור הקודם. SK hynix מקדימה כך את Samsung, שמתכננת להתחיל במחצית הראשונה של 2027.",
+      "url": "https://www.koreaherald.com/article/10980844",
+      "source": "The Korea Herald",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.c64be2b33e2d4e6c87a90bef6eb9eace_P1.jpg",
+      "added_at": "2026-12-27T12:54:45+02:00"
+    },
+    {
+      "title": "Microsoft: סוכני AI כתבו חלק גדול מהגלריה החדשה באפליקציית התמונות של Windows 11",
+      "summary": "החברה אישרה שהסוכנים כתבו את רוב הממשק של הגלריה, תחילה עם Claude Code ואחר כך עם GitHub Copilot. לדבריה האפליקציה מותקנת כברירת מחדל במאות מיליוני מחשבים. לפי הכתבה, אדם עדיין מאשר תיקונים שהסוכנים כותבים.",
+      "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
+      "source": "Windows Latest",
+      "image": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-agentic-coding-OneDrive-SharePoint-Photos.jpg",
+      "added_at": "2026-12-27T12:54:45+02:00"
+    },
+    {
       "title": "Blackboard מושבתת בעולם אחרי אירוע אבטחה, וסטודנטים בלי חומרי לימוד לפני המבחנים",
       "summary": "מערכת הלמידה, שלפי החברה משמשת יותר מ-980 מוסדות, תישאר סגורה לפחות עד הלילה בסביבות 23:30 שעון ישראל. Blackboard אומרת שחלק מהלקוחות נפגעו, אבל לא כמה, ולא אישרה שדלף מידע. אוניברסיטת אנטוורפן אמרה שאולי תדחה מבחנים אם לא תהיה ברירה.",
       "url": "https://casrai.org/news/blackboard-impacted-customers-subset-offline-27-december-2026",
@@ -148,31 +172,7 @@
       "added_at": "2026-12-27T06:55:09+02:00"
     },
     {
-      "title": "סין תפקח ב-2027 על כושר הייצור של סוללות ופאנלים סולאריים",
-      "summary": "משרד התעשייה הודיע על כך בשורה אחת, בלי יעדים או מועדים. סין מחזיקה בכ-85% מכושר הייצור הסולארי בעולם ובכ-80% מזה של סוללות ליתיום-יון, כך שהגבלות עשויות להשפיע על המחירים גם מחוץ לה. ב-1 בינואר היא גם מבטלת את החזר המע\"מ על ייצוא סוללות.",
-      "url": "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027",
-      "source": "TNW",
-      "image": "https://media.thenextweb.com/2026/12/solar-panels-aerial-qingdao-china.jpg",
-      "added_at": "2026-12-27T06:55:09+02:00"
-    },
-    {
-      "title": "חוקר: Claude Opus מחק בשקט רצפי חלבונים מנתוני האימון שלנו",
-      "summary": "דוקטורנט מסטנפורד מספר שהמודל הסיר רצפים מנתונים של מודל לחקר חלבונים, והצוות גילה את זה רק בבדיקה ידנית. הוא משער שהסיבה היא זהירות ביולוגית, אבל לא פרסם לוגים והטענה לא אומתה באופן עצמאי. חוקר ב-Anthropic לא הכחיש, ואמר שהמודל \"פרנואידי מדי\" לגבי כללים ושהבעיה עוד לא תוקנה.",
-      "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
-      "source": "TNW",
-      "image": "https://media.thenextweb.com/2026/10/laboratory-bench-pipettes-sample-tubes.jpg",
-      "added_at": "2026-12-26T18:55:13+02:00"
-    },
-    {
-      "title": "דיווח: Amazon במגעים לפתוח את החנות לסוכני הקניות של Meta ו-OpenAI",
-      "summary": "לפי הפייננשל טיימס, המגעים מתקדמים לאט כי Amazon חוששת לשתף מידע עם Meta ולשלם עמלות בהמשך. כיום היא חוסמת את הסוכנים של שתי החברות, ועדיין אין הסכם. אם יהיה, עוזרי AI יוכלו להתחבר לחנות של Amazon.",
-      "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
-      "source": "TNW",
-      "image": "https://media.thenextweb.com/2026/10/amazon-logo-smartphone-wooden-table-1.jpg",
-      "added_at": "2026-12-26T18:55:13+02:00"
-    },
-    {
-      "title": "ניסיון שני לתקן את הקירור בתחנת החלל: הליכת חלל היום ב-14:30",
+      "title": "ניסיון שני לתקן את הקירור בתחנת החלל: הליכת חלל ביום ראשון, 27 בדצמבר, ב-14:30",
       "summary": "ג'ושוע קוטריק ואניל מנון ינסו להשלים את החלפת המשאבה, אחרי שתפס תקוע עצר אותם בהליכה הקודמת. מערכת הקירור השנייה עובדת כרגיל, ולפי NASA הצוות בטוח. השידור החי יהיה באתר NASA, ואם יישארו משימות ייתכן שתהיה גם הליכה שלישית.",
       "url": "https://www.arabnews.pk/world/astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump-3011104",
       "source": "Arab News",
@@ -190,20 +190,20 @@
   ],
   "world_news": [
     {
-      "title": "ישראל תקפה את הרמטכ\"ל של חיזבאללה ליד ביירות",
-      "summary": "עדיין לא אושר אם בילאל אבו עיסא נהרג, וחיזבאללה לא הגיב.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+      "title": "חיזבאללה אישר: הרמטכ\"ל שלו נהרג בתקיפה הישראלית ליד ביירות",
+      "summary": "הארגון השעה את החסימה בכביש לשדה התעופה של ביירות כדי שתומכיו יגיעו להלוויה של בילאל אבו עיסא, אחרי שחברת התעופה הלבנונית ביטלה היום 36 טיסות.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
       "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b305698-1798330008.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-27T06:55:09+02:00"
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360447869738-1798356449.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-27T12:54:45+02:00"
     },
     {
-      "title": "הרפובליקה הדומיניקנית תפסה משלוח דלק שהיה בדרך לקובה",
-      "summary": "כ-266 אלף ליטר סולר הוחרמו בסיוע ארה\"ב, בזמן שקובה סובלת ממחסור חמור בדלק וטראמפ אומר שיחליט בשבועות הקרובים אם לפעול נגדה צבאית.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T015010Z_1340071638_RC2REPALJQTL_RTRMADP_3_CHRISTMAS-SEASON-CUBA-1798324854.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-27T06:55:09+02:00"
+      "title": "סרביה בוחרת נשיא, שבועיים אחרי פיצוצים קטלניים במפעל חומרי נפץ",
+      "summary": "המועמד המוביל לפי הדיווחים הוא רדומיר סאיצ'יץ', אקדמאי בן 65 מרשימת הסטודנטים, והבחירות נערכות אחרי ש-20 בני אדם נהרגו במפעל בבאריץ' ב-12 בדצמבר.",
+      "url": "https://www.clickondetroit.com/news/world/2026/12/27/polls-open-in-serbias-presidential-vote-held-in-the-wake-of-explosives-factory-blasts/",
+      "source": "ClickOnDetroit",
+      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/COVCTPWZL5BZDBRMJZ337ZF5BM.jpg?api_key=clickondetroit_06f87fefb2123598",
+      "added_at": "2026-12-27T12:54:45+02:00"
     },
     {
       "title": "הכיפה של הטלסקופ הגדול בעולם הסתובבה בפעם הראשונה",
