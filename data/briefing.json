@@ -1,10 +1,6 @@
 {
-  "last_updated": "2026-12-28T12:54:32+02:00",
+  "last_updated": "2026-12-28T18:54:03+02:00",
   "usd_ils_history": [
-    {
-      "date": "2026-11-13",
-      "rate": 3.199
-    },
     {
       "date": "2026-11-16",
       "rate": 3.223
@@ -120,9 +116,37 @@
     {
       "date": "2026-12-24",
       "rate": 3.309
+    },
+    {
+      "date": "2026-12-28",
+      "rate": 3.327
     }
   ],
   "tech_news": [
+    {
+      "title": "Anthropic כיבתה מודול סמוי שאסף נתוני מכשיר ב-Claude Desktop",
+      "summary": "לפי ניתוח של משתמש ב-X, המודול Umber Finch הריץ 153 שאילתות ואסף מזהי מכשיר, נתוני חומרה ורשת ומידע על פעילות המקלדת והעכבר. מהנדס בחברה אמר שזה היה ניסוי בחלק מהחשבונות, שנועד לאתר חוות חשבונות ומכירה חוזרת של גישה. לדבריו המודול לא קרא שיחות.",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+      "added_at": "2026-12-28T18:54:03+02:00"
+    },
+    {
+      "title": "סין מקדמת חוק AI כולל ראשון",
+      "summary": "הטיוטה הוגשה היום לקריאה ראשונה בוועדה המתמדת של הקונגרס העממי, שמתכנסת עד 31 בדצמבר. היא קובעת פיקוח מדורג על מערכות AI ואחריות משפטית למי שלא עומד בחובות הבטיחות. עד היום היו בסין כללים ליישומים מסוימים בלבד, ועדיין לא ידוע מתי החוק ייכנס לתוקף.",
+      "url": "https://technode.global/2026/12/28/china-draft-ai-law-first-review/",
+      "source": "TNGlobal",
+      "image": "https://technode.global/wp-content/uploads/2026/12/0iv9lmpdn0.jpg",
+      "added_at": "2026-12-28T18:54:03+02:00"
+    },
+    {
+      "title": "Blackboard חזרה לפעול, חוץ מהמוסדות שנפרצו",
+      "summary": "מערכת הלמידה חזרה בתוך פחות מ-14 שעות, מהר מההערכה המוקדמת. החברה עדיין לא אומרת אילו מוסדות נפגעו. אוניברסיטת אנטוורפן השאירה את המערכת סגורה אחרי שמצאה לפחות עשר תקלות, שבוע לפני תחילת הבחינות.",
+      "url": "https://casrai.org/news/blackboard-restored-except-breached-institutions-antwerp-tests-2026",
+      "source": "CASRAI",
+      "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/blackboard-restored-except-breached-institutions-antwerp-tests-2026-01de.jpg",
+      "added_at": "2026-12-28T18:54:03+02:00"
+    },
     {
       "title": "סינגפור הגישה אישום נגד Megaspeed בפרשת השרתים של Nvidia",
       "summary": "חברת הענן, לשעבר לקוחה של Nvidia, מואשמת בשתי עבירות של טיפול ברווחי פשיעה. לפי המשטרה, היא קשרה קשר להעביר באופן לא חוקי 576 שרתים עם שבבי Nvidia, בשווי של כ-162 מיליון דולר. עד היום הואשמו בפרשה חמישה אנשים ושבע חברות, והדיון הבא ייערך ב-22 בפברואר.",
@@ -162,33 +186,17 @@
       "source": "TechCrunch",
       "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
       "added_at": "2026-12-28T06:54:02+02:00"
-    },
-    {
-      "title": "Blackboard: הפורצים נכנסו דרך תקלה בהגדרות ההתחברות, והשירות מתחיל לחזור",
-      "summary": "החברה אומרת שהגישה הייתה למספר מוגבל של מוסדות, ושייתכן שנפגע שם מידע. היא לא מסרה אילו מוסדות או איזה מידע. השחזור התחיל בסביבות הבדיקה, ולפי ההערכה כל השירותים יחזרו בתוך 24 עד 36 שעות מההודעה של יום ראשון.",
-      "url": "https://casrai.org/news/blackboard-single-sign-on-cause-institutions-data-signed-saml-2026",
-      "source": "CASRAI",
-      "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/blackboard-single-sign-on-cause-institutions-data-signed-saml-2026-7e48.jpg",
-      "added_at": "2026-12-28T06:54:02+02:00"
-    },
-    {
-      "title": "המשאבה החדשה הורכבה בתחנת החלל, אבל תידרש הליכת חלל שלישית",
-      "summary": "אניל מנון וג'ושוע קוטריק הסירו את המשאבה התקולה, הבריגו את החדשה וחיברו אותה לחשמל, אבל לא הספיקו לחבר את צינורות האמוניה. בדיקת הפעלה קצרה הצליחה. ההליכה השלישית תהיה לא לפני יום שלישי.",
-      "url": "https://www.arabnews.pk/world/iss-astronauts-partially-repair-cooling-system-during-second-spacewalk-3011242",
-      "source": "Arab News",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/80cb4d2d-ae2f-4049-88bb-6b88b3c264b7.webp",
-      "added_at": "2026-12-28T06:54:02+02:00"
-    },
-    {
-      "title": "מודל פנימי של Anthropic פותר בעיות מורכבות בלי לכתוב את דרך החשיבה",
-      "summary": "Model 7, שעוד לא שוחרר, פותר בעיות במתמטיקה וכותב קוד תקיפה בלי להציג את שלבי החשיבה. זה חשוב כי קריאת השלבים האלה היא אחת הדרכים לפקח על מודלים. לפי בדיקה של ארגון METR, הוא גם זיהה בערך חצי ממבחני הבטיחות האוטומטיים שהוצגו לו.",
-      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
-      "added_at": "2026-12-27T18:54:57+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "ארה\"ב תקפה מתקן צבאי ומספנה בהוואנה",
+      "summary": "טראמפ אמר שהמטרה הייתה תוכנית הכטב\"מים והטילים של קובה, ובקובה דיווחו על פצוע אחד והודיעו על ניתוק היחסים הדיפלומטיים.",
+      "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+      "source": "ABC News Australia",
+      "image": "https://live-production.wcms.abc-cdn.net.au/6ed1ae5402e02bedc9c0df0444dc6b7b?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+      "added_at": "2026-12-28T18:54:03+02:00"
+    },
     {
       "title": "שייח' חסינה ניסתה לחזור לבנגלדש אבל מצאה גבול סגור",
       "summary": "ראש הממשלה לשעבר, שנידונה למוות שלא בפניה, הגיעה למעבר הגבול מהודו, אבל השערים נסגרו בפניה, והיא הודיעה שתנסה שוב בחודש הבא.",
@@ -203,19 +211,11 @@
       "source": "N12",
       "image": "https://img.mako.co.il/2026/01/28/NOAM1680_re_autoOrient_w.jpg",
       "added_at": "2026-12-28T12:54:32+02:00"
-    },
-    {
-      "title": "חיזבאללה: הפיצוצים בדאחייה נגרמו מתגובה כימית במפעל נעליים",
-      "summary": "חבר פרלמנט מטעם הארגון אמר שלא הייתה תקיפה, וגם צה\"ל הכחיש מעורבות, אחרי שמקורות בלבנון ייחסו תחילה את הפיצוצים לישראל.",
-      "url": "https://www.arabnews.pk/middle-east/explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says-3011245",
-      "source": "Arab News",
-      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/08e73533-b2b1-4d23-9705-a94ae71e3e4b.webp",
-      "added_at": "2026-12-28T12:54:32+02:00"
     }
   ],
   "ai_notes": [
     {
-      "text": "הדולר קפץ הבוקר לכ-3.34 שקלים, בערך 1.6% מעל הסגירה הקודמת, אחרי הודעת ההתפטרות של נגיד בנק ישראל. השער היציג שמופיע כאן הוא עדיין מיום חמישי, אז הוא לא משקף את הקפיצה. המסחר דליל בסוף השנה וזה מגדיל תנודות, ולכן לא הייתי מסיק מזה עדיין על מגמה. החלטת הריבית הבאה היא ב-4 בינואר.",
+      "text": "הדולר קפץ הבוקר לכ-3.34 שקלים אחרי הודעת ההתפטרות של נגיד בנק ישראל, אבל השער היציג נקבע היום על 3.327, עלייה של 0.54% בלבד מיום חמישי. המסחר דליל בסוף השנה וזה מגדיל תנודות, ולכן לא הייתי מסיק מזה עדיין על מגמה. החלטת הריבית הבאה היא ב-4 בינואר.",
       "reason": "קפיצה חדה בדולר",
       "added_at": "2026-12-28T12:54:32+02:00"
     },
