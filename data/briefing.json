@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T18:54:57+02:00",
+  "last_updated": "2026-12-28T06:54:02+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-13",
@@ -124,6 +124,38 @@
   ],
   "tech_news": [
     {
+      "title": "טראמפ לא יחתום על חוק ייצוא השבבים, אבל ייתן לו להיכנס לתוקף",
+      "summary": "החוק עבר בקונגרס כמעט בלי התנגדות, ומחייב להוסיף למוצרים מסוימים מנגנון שמאפשר לממשל לבדוק אם הוברחו ליעדים אסורים. טראמפ טוען שהוא פוגע ביחסים עם סין. בלי חתימה ובלי וטו, החוק צפוי להיכנס לתוקף אוטומטית בתחילת ינואר.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b31a491234fd-1798415505.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-28T06:54:02+02:00"
+    },
+    {
+      "title": "Google חוסמת את Gemini מלעזור בפיצוח הצפנות נפוצות",
+      "summary": "ההגבלות חלות בשלב הזה על המודלים החדשים, Carbon ו-Neon, ומדיניות השימוש עודכנה בהתאם. Google אומרת שמעבר להצפנה עמידה למחשבים קוונטיים ועבודת אבטחה רגילה יישארו מותרים, אבל מודה שלפעמים ייחסמו גם בקשות לגיטימיות.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+      "added_at": "2026-12-28T06:54:02+02:00"
+    },
+    {
+      "title": "Blackboard: הפורצים נכנסו דרך תקלה בהגדרות ההתחברות, והשירות מתחיל לחזור",
+      "summary": "החברה אומרת שהגישה הייתה למספר מוגבל של מוסדות, ושייתכן שנפגע שם מידע. היא לא מסרה אילו מוסדות או איזה מידע. השחזור התחיל בסביבות הבדיקה, ולפי ההערכה כל השירותים יחזרו בתוך 24 עד 36 שעות מההודעה של יום ראשון.",
+      "url": "https://casrai.org/news/blackboard-single-sign-on-cause-institutions-data-signed-saml-2026",
+      "source": "CASRAI",
+      "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/blackboard-single-sign-on-cause-institutions-data-signed-saml-2026-7e48.jpg",
+      "added_at": "2026-12-28T06:54:02+02:00"
+    },
+    {
+      "title": "המשאבה החדשה הורכבה בתחנת החלל, אבל תידרש הליכת חלל שלישית",
+      "summary": "אניל מנון וג'ושוע קוטריק הסירו את המשאבה התקולה, הבריגו את החדשה וחיברו אותה לחשמל, אבל לא הספיקו לחבר את צינורות האמוניה. בדיקת הפעלה קצרה הצליחה. ההליכה השלישית תהיה לא לפני יום שלישי.",
+      "url": "https://www.arabnews.pk/world/iss-astronauts-partially-repair-cooling-system-during-second-spacewalk-3011242",
+      "source": "Arab News",
+      "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/80cb4d2d-ae2f-4049-88bb-6b88b3c264b7.webp",
+      "added_at": "2026-12-28T06:54:02+02:00"
+    },
+    {
       "title": "האקרים נעזרו ב-AI ופרצו לחשבונות של יותר מ-50 חברות תשלומים בסין",
       "summary": "לפי דיווח של Caixin, התוקפים ניצלו חולשות במערכות הניהול הפנימיות של החברות, שינו קוד ושלחו לבנקים הוראות העברה. חברה אחת הפסידה מיליוני יואן. הרגולטורים בסין הזהירו ביום שישי את המוסדות הפיננסיים לחזק את ההגנות.",
       "url": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
@@ -137,14 +169,6 @@
       "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
       "source": "AsiaOne",
       "image": "https://media.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/CSA%20Police%20AI%20data%20breaches.jpg?itok=HkT5ypuH",
-      "added_at": "2026-12-27T18:54:57+02:00"
-    },
-    {
-      "title": "האסטרונאוטים שחררו את המשאבה התקולה בתחנת החלל",
-      "summary": "ג'ושוע קוטריק ואניל מנון הצליחו בהליכת החלל השנייה, קצת יותר משלוש שעות אחרי שיצאו, אחרי שתפס תקוע עצר אותם ביום חמישי. NASA אמרה שהמשאבה החדשה תותקן היום רק אם יישאר זמן. אם לא, ייתכן שתהיה הליכה שלישית.",
-      "url": "https://digitaljournal.com/article/iss-astronauts-undertake-second-spacewalk-to-replace-cooling-pump",
-      "source": "Digital Journal",
-      "image": "https://www.digitaljournal.com/wp-content/uploads/2026/12/407c4340baa0d48329c195594707c646d675e98a.jpg",
       "added_at": "2026-12-27T18:54:57+02:00"
     },
     {
@@ -164,22 +188,6 @@
       "added_at": "2026-12-27T12:54:45+02:00"
     },
     {
-      "title": "SK hynix התחילה בייצור המוני של HBM4E, דור הזיכרון הבא לשבבי AI",
-      "summary": "לפי הדיווח זה השבב הראשון מסוגו שמגיע לייצור המוני, עם 32GB ויעילות חשמלית טובה ב-20% לפחות מהדור הקודם. SK hynix מקדימה כך את Samsung, שמתכננת להתחיל במחצית הראשונה של 2027.",
-      "url": "https://www.koreaherald.com/article/10980844",
-      "source": "The Korea Herald",
-      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/27/news-p.v1.20261227.c64be2b33e2d4e6c87a90bef6eb9eace_P1.jpg",
-      "added_at": "2026-12-27T12:54:45+02:00"
-    },
-    {
-      "title": "Blackboard מושבתת בעולם אחרי אירוע אבטחה, וסטודנטים בלי חומרי לימוד לפני המבחנים",
-      "summary": "מערכת הלמידה, שלפי החברה משמשת יותר מ-980 מוסדות, תישאר סגורה לפחות עד הלילה בסביבות 23:30 שעון ישראל. Blackboard אומרת שחלק מהלקוחות נפגעו, אבל לא כמה, ולא אישרה שדלף מידע. אוניברסיטת אנטוורפן אמרה שאולי תדחה מבחנים אם לא תהיה ברירה.",
-      "url": "https://casrai.org/news/blackboard-impacted-customers-subset-offline-27-december-2026",
-      "source": "CASRAI",
-      "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/blackboard-impacted-customers-subset-offline-27-december-2026-6443.jpg",
-      "added_at": "2026-12-27T06:55:09+02:00"
-    },
-    {
       "title": "PaperCut ללקוחות: נתקו את שרתי ההדפסה מהאינטרנט, עדיין אין תיקון",
       "summary": "תוקפים מנצלים פרצות בתוכנות ניהול ההדפסה PaperCut NG ו-MF, ולפי החברה הם נעזרו ב-AI כדי לבנות את המתקפות. גם שרתים שעודכנו החודש חשופים. התיקון צפוי ב-29 בדצמבר בשעה 01:00 שעון ישראל, ועד אז מומלץ לחסום גישה מהאינטרנט לשרת.",
       "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
@@ -190,28 +198,28 @@
   ],
   "world_news": [
     {
-      "title": "לפחות 21 הרוגים בדוחק לפני הופעה של הראפר טיאקולה בקמרון",
-      "summary": "לפי משרד ראש הממשלה, 31 נוספים נפצעו אמש כשהקהל המתין בכניסה לאצטדיון ביאונדה, והמספרים עדיין לא סופיים.",
-      "url": "https://www.gmanetwork.com/news/topstories/world/1013862/at-least-21-killed-in-cameroon-stadium-crush-ahead-of-concert/story/",
-      "source": "Reuters / GMA News",
-      "image": "https://images.gmanews.tv/webpics/2026/12/Cameroon_map_2026_12_27_22_49_43.jpg",
-      "added_at": "2026-12-27T18:54:57+02:00"
-    },
-    {
-      "title": "ארה\"ב העבירה לפלורידה לפחות 22 מטוסי תדלוק, סמוך לקובה",
-      "summary": "לפי ניתוח של AFP הוצבו באזור גם מטוסי חילוץ וספינה של הצי, וטראמפ אמר שיחליט בשבועות הקרובים אם יש צורך בפעולה צבאית.",
-      "url": "https://www.koreatimes.co.kr/world/20261227/wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-      "source": "AFP / The Korea Times",
-      "image": "https://newsimg.koreatimes.co.kr/2026/12/27/d33fd742-31d7-43dd-a2d8-200b89b4951d.jpg",
-      "added_at": "2026-12-27T18:54:57+02:00"
-    },
-    {
-      "title": "חיזבאללה אישר: הרמטכ\"ל שלו נהרג בתקיפה הישראלית ליד ביירות",
-      "summary": "הארגון השעה את החסימה בכביש לשדה התעופה של ביירות כדי שתומכיו יגיעו להלוויה של בילאל אבו עיסא, אחרי שחברת התעופה הלבנונית ביטלה היום 36 טיסות.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+      "title": "סדרת פיצוצים הרסה מבנים בדאחייה בביירות",
+      "summary": "הפיצוצים אירעו הלילה והסיבה לא ברורה: מקורות ביטחוניים בלבנון אמרו ל-Reuters שישראל אחראית, ומקורות בצה\"ל הכחישו.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs",
       "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360447869738-1798356449.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-27T12:54:45+02:00"
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b31b4899cf4-1798419593.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-28T06:54:02+02:00"
+    },
+    {
+      "title": "סרביה: פרופסור לכימיה שתנועת הסטודנטים תמכה בו צפוי להיבחר לנשיא",
+      "summary": "לפי תחזית של ארגון Crta, רדומיר סאיצ'יץ' קיבל כ-83.7% מהקולות, בבחירות שמפלגתו של הנשיא לשעבר ווצ'יץ' החרימה.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T200423Z_491332687_RC2KGPALFIIN_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1798402261.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-28T06:54:02+02:00"
+    },
+    {
+      "title": "קובה אישרה תרופה מקומית לאלצהיימר",
+      "summary": "בניסוי של 170 חולים נרשם שיפור קוגניטיבי לאורך 48 שבועות לעומת ירידה בקבוצת הפלצבו, אבל המדגם קטן והניסוי מומן בידי מפתחי התרופה ומשרד הבריאות הקובני.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/s1-1798365412.jpg?resize=1200%2C675",
+      "added_at": "2026-12-28T06:54:02+02:00"
     }
   ],
   "ai_notes": [
