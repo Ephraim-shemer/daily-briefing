@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T18:54:03+02:00",
+  "last_updated": "2026-12-29T06:54:33+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-16",
@@ -124,6 +124,38 @@
   ],
   "tech_news": [
     {
+      "title": "Ansible Galaxy נפרץ, ומומלץ לבטל לו את הגישה ל-GitHub",
+      "summary": "תוקפים העלו למאגר קוד שנועד לגנוב מהשרתים שלו פרטי גישה, כולל אסימוני GitHub של משתמשים. לא אושר שאסימונים אכן נגנבו, והמאגר מושבת מאז שבת. מי שהתחבר אליו אי פעם דרך GitHub יכול לבטל את ההרשאה בהגדרות, תחת Authorized OAuth Apps.",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source": "The Hacker News",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+      "added_at": "2026-12-29T06:54:33+02:00"
+    },
+    {
+      "title": "פורץ הגיע לסביבות קוד של לקוחות Mistral AI",
+      "summary": "הפריצה הייתה בתחילת נובמבר, ונגעה לסביבות Vibe שנוצרו ב-3 וב-4 בחודש. ייתכן שנחשפו קוד מ-GitHub, קבצים והיסטוריית שיחות. Mistral אומרת שחסמה את הגישה בתוך שעות, אבל לא יודעת לומר מה הועתק, וממליצה ללקוחות שנפגעו להחליף סיסמאות ומפתחות.",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+      "added_at": "2026-12-29T06:54:33+02:00"
+    },
+    {
+      "title": "Google תחסום סוכני AI במערכות פרסום שלה",
+      "summary": "מינואר 2027 סוכני AI ודפדפנים אוטונומיים יצטרכו אישור מפורש כדי לפעול ב-Google Ad Manager, ב-Display & Video 360 ובמערכות נוספות. ב-Google Ads אין חסימה גורפת. מי שמריץ אוטומציה דרך ממשק האתר של Ad Manager מתבקש לעבור ל-API הרשמי.",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+      "added_at": "2026-12-29T06:54:33+02:00"
+    },
+    {
+      "title": "הרקטה של Artemis III הגיעה לכן השיגור למבחן תדלוק",
+      "summary": "NASA הוציאה אתמול גרסה חלקית של הרקטה, בלי השלב העליון. המטרה היא לבדוק חיבורי מימן שתוכננו מחדש, אחרי הדליפות בתדלוק של Artemis I ו-II. המבחן צפוי בימים הקרובים.",
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+      "source": "NASA",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261228-mh-jls01-artemis-iii-short-stack-rollout-vab-to-lc39b-won-m28755-00-01-10-12-still002-1.png",
+      "added_at": "2026-12-29T06:54:33+02:00"
+    },
+    {
       "title": "Anthropic כיבתה מודול סמוי שאסף נתוני מכשיר ב-Claude Desktop",
       "summary": "לפי ניתוח של משתמש ב-X, המודול Umber Finch הריץ 153 שאילתות ואסף מזהי מכשיר, נתוני חומרה ורשת ומידע על פעילות המקלדת והעכבר. מהנדס בחברה אמר שזה היה ניסוי בחלק מהחשבונות, שנועד לאתר חוות חשבונות ומכירה חוזרת של גישה. לדבריו המודול לא קרא שיחות.",
       "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
@@ -137,14 +169,6 @@
       "url": "https://technode.global/2026/12/28/china-draft-ai-law-first-review/",
       "source": "TNGlobal",
       "image": "https://technode.global/wp-content/uploads/2026/12/0iv9lmpdn0.jpg",
-      "added_at": "2026-12-28T18:54:03+02:00"
-    },
-    {
-      "title": "Blackboard חזרה לפעול, חוץ מהמוסדות שנפרצו",
-      "summary": "מערכת הלמידה חזרה בתוך פחות מ-14 שעות, מהר מההערכה המוקדמת. החברה עדיין לא אומרת אילו מוסדות נפגעו. אוניברסיטת אנטוורפן השאירה את המערכת סגורה אחרי שמצאה לפחות עשר תקלות, שבוע לפני תחילת הבחינות.",
-      "url": "https://casrai.org/news/blackboard-restored-except-breached-institutions-antwerp-tests-2026",
-      "source": "CASRAI",
-      "image": "https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/blackboard-restored-except-breached-institutions-antwerp-tests-2026-01de.jpg",
       "added_at": "2026-12-28T18:54:03+02:00"
     },
     {
@@ -162,33 +186,16 @@
       "source": "The Hacker News",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
       "added_at": "2026-12-28T12:54:32+02:00"
-    },
-    {
-      "title": "SK Hynix התחילה בייצור המוני של דור הזיכרון הבא לשבבי AI",
-      "summary": "זיכרון ה-HBM4E בנוי מ-8 שכבות, מכיל 32GB, ולפי החברה חסכוני באנרגיה ביותר מ-20% לעומת HBM4. הייצור היה צפוי רק ברבעון הראשון של 2027 והוקדם בגלל הביקוש. לפי הדיווח, השבבים מיועדים ל-Rubin Ultra, מאיץ ה-AI הבא של Nvidia.",
-      "url": "https://m.sedaily.com/article/20131326",
-      "source": "Seoul Economic Daily",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/27/news-p.v1.20261204.18121462bfae4833bf73e3e0ab06da88_P1.png",
-      "added_at": "2026-12-28T12:54:32+02:00"
-    },
-    {
-      "title": "טראמפ לא יחתום על חוק ייצוא השבבים, אבל ייתן לו להיכנס לתוקף",
-      "summary": "החוק עבר בקונגרס כמעט בלי התנגדות, ומחייב להוסיף למוצרים מסוימים מנגנון שמאפשר לממשל לבדוק אם הוברחו ליעדים אסורים. טראמפ טוען שהוא פוגע ביחסים עם סין. בלי חתימה ובלי וטו, החוק צפוי להיכנס לתוקף אוטומטית בתחילת ינואר.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b31a491234fd-1798415505.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-28T06:54:02+02:00"
-    },
-    {
-      "title": "Google חוסמת את Gemini מלעזור בפיצוח הצפנות נפוצות",
-      "summary": "ההגבלות חלות בשלב הזה על המודלים החדשים, Carbon ו-Neon, ומדיניות השימוש עודכנה בהתאם. Google אומרת שמעבר להצפנה עמידה למחשבים קוונטיים ועבודת אבטחה רגילה יישארו מותרים, אבל מודה שלפעמים ייחסמו גם בקשות לגיטימיות.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
-      "added_at": "2026-12-28T06:54:02+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "בניין מגורים קרס בלברקוזן שבגרמניה",
+      "summary": "לפחות שני בני אדם נהרגו, ונכון לאתמול אחר הצהריים כעשרה נוספים היו נעדרים וסיבת הקריסה לא הייתה ידועה.",
+      "url": "https://polizei.news/2026/12/29/zwei-tote-nach-hauseinsturz-stadt-nennt-hilfsangebote-fuer-betroffene-und-angehoerige/",
+      "source": "polizei.news",
+      "added_at": "2026-12-29T06:54:33+02:00"
+    },
     {
       "title": "ארה\"ב תקפה מתקן צבאי ומספנה בהוואנה",
       "summary": "טראמפ אמר שהמטרה הייתה תוכנית הכטב\"מים והטילים של קובה, ובקובה דיווחו על פצוע אחד והודיעו על ניתוק היחסים הדיפלומטיים.",
@@ -196,13 +203,6 @@
       "source": "ABC News Australia",
       "image": "https://live-production.wcms.abc-cdn.net.au/6ed1ae5402e02bedc9c0df0444dc6b7b?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
       "added_at": "2026-12-28T18:54:03+02:00"
-    },
-    {
-      "title": "שייח' חסינה ניסתה לחזור לבנגלדש אבל מצאה גבול סגור",
-      "summary": "ראש הממשלה לשעבר, שנידונה למוות שלא בפניה, הגיעה למעבר הגבול מהודו, אבל השערים נסגרו בפניה, והיא הודיעה שתנסה שוב בחודש הבא.",
-      "url": "https://sundayguardianlive.com/world/sheikh-hasina-live-news-i-will-try-again-again-and-again-sheikh-hasina-breaks-down-after-failed-return-bid-says-border-gates-were-shut-what-happened-at-petrapole-342111/",
-      "source": "The Sunday Guardian",
-      "added_at": "2026-12-28T12:54:32+02:00"
     },
     {
       "title": "נגיד בנק ישראל אמיר ירון מתפטר כשנתיים לפני סוף הקדנציה",
