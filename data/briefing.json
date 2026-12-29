@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T06:54:33+02:00",
+  "last_updated": "2026-12-29T12:54:28+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-16",
@@ -124,6 +124,30 @@
   ],
   "tech_news": [
     {
+      "title": "Citrix: האקר העתיק נתוני לקוחות משירות ניהול המכשירים בענן",
+      "summary": "הפריצה ל-Citrix Endpoint Management הייתה ב-24 בדצמבר, דרך פרצה ידועה ברכיב ישן של Apache. ייתכן שנחשפו שמות, מיילים, מספרי טלפון, היסטוריית מיקום של מכשירים ופרטי גישה. Citrix ממליצה לכל לקוחות השירות בענן להחליף סיסמאות, מפתחות ותעודות.",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+      "added_at": "2026-12-29T12:54:28+02:00"
+    },
+    {
+      "title": "סין מתחילה לפקח על ייצוא רובוטים מהלכים",
+      "summary": "מהיום נדרש רישיון לייצוא רובוטים עם רגליים שעוברים ספים מסוימים, למשל משקל של 80 ק\"ג ומעלה כולל סוללות או מהירות גבוהה. הפיקוח חל גם על מפרקים חזקים, על תוכנה ועל ידע טכנולוגי. בדיקת בקשה אמורה להימשך עד 45 ימי עבודה, ולעיתים יותר.",
+      "url": "https://insight.tmcnet.com/insight/chinas-robot-export-controls-begin-as-pla-seeks-robot-dogs-12050b",
+      "source": "TMC Insight",
+      "image": "https://insight.tmcnet.com/public-objects/articles/chinas-robot-export-controls-begin-as-pla-seeks-robot-dogs-2026-12-28.jpg",
+      "added_at": "2026-12-29T12:54:28+02:00"
+    },
+    {
+      "title": "דיווח: משקיעים מפקפקים בהנפקה של OpenAI לפי שווי של טריליון דולר",
+      "summary": "לפי ה-Financial Times, קצב ההכנסות השנתי של החברה נשאר בנובמבר סביב 50 מיליארד דולר, וההוצאות הרבעוניות הגיעו ל-13.5 מיליארד. יעד ההנפקה נדחה לפי הדיווח מ-2026 למחצית הראשונה של 2027. משקיעים רוצים לראות קיצוץ בעלויות ויותר הכנסות מבסיס המשתמשים.",
+      "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+      "source": "SiliconANGLE",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI-2-1.png",
+      "added_at": "2026-12-29T12:54:28+02:00"
+    },
+    {
       "title": "Ansible Galaxy נפרץ, ומומלץ לבטל לו את הגישה ל-GitHub",
       "summary": "תוקפים העלו למאגר קוד שנועד לגנוב מהשרתים שלו פרטי גישה, כולל אסימוני GitHub של משתמשים. לא אושר שאסימונים אכן נגנבו, והמאגר מושבת מאז שבת. מי שהתחבר אליו אי פעם דרך GitHub יכול לבטל את ההרשאה בהגדרות, תחת Authorized OAuth Apps.",
       "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
@@ -162,39 +186,24 @@
       "source": "The Decoder",
       "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
       "added_at": "2026-12-28T18:54:03+02:00"
-    },
-    {
-      "title": "סין מקדמת חוק AI כולל ראשון",
-      "summary": "הטיוטה הוגשה היום לקריאה ראשונה בוועדה המתמדת של הקונגרס העממי, שמתכנסת עד 31 בדצמבר. היא קובעת פיקוח מדורג על מערכות AI ואחריות משפטית למי שלא עומד בחובות הבטיחות. עד היום היו בסין כללים ליישומים מסוימים בלבד, ועדיין לא ידוע מתי החוק ייכנס לתוקף.",
-      "url": "https://technode.global/2026/12/28/china-draft-ai-law-first-review/",
-      "source": "TNGlobal",
-      "image": "https://technode.global/wp-content/uploads/2026/12/0iv9lmpdn0.jpg",
-      "added_at": "2026-12-28T18:54:03+02:00"
-    },
-    {
-      "title": "סינגפור הגישה אישום נגד Megaspeed בפרשת השרתים של Nvidia",
-      "summary": "חברת הענן, לשעבר לקוחה של Nvidia, מואשמת בשתי עבירות של טיפול ברווחי פשיעה. לפי המשטרה, היא קשרה קשר להעביר באופן לא חוקי 576 שרתים עם שבבי Nvidia, בשווי של כ-162 מיליון דולר. עד היום הואשמו בפרשה חמישה אנשים ושבע חברות, והדיון הבא ייערך ב-22 בפברואר.",
-      "url": "https://www.asiaone.com/singapore/megaspeed-international-nvidia-charged",
-      "source": "AsiaOne",
-      "image": "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/Megaspeed%20International%20charged%20-%20Senior%20Counsel%20Sreenivasan.jpg?itok=K2OMsdlv",
-      "added_at": "2026-12-28T12:54:32+02:00"
-    },
-    {
-      "title": "פרצה ב-Vim מאפשרת להריץ פקודות דרך קובץ טקסט",
-      "summary": "מספיק לפתוח קובץ זדוני ב-Vim בטרמינל במערכות דמויות Unix כדי שתוקף יוכל להריץ פקודות על המחשב. הפרצה, CVE-2026-160591, דורגה 8.5 מתוך 10. היא תוקנה בגרסה 9.2.1608, אבל מומלץ לעדכן ל-9.2.1611 ומעלה, שכוללת תיקונים נוספים.",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "source": "The Hacker News",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg",
-      "added_at": "2026-12-28T12:54:32+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "בניין מגורים קרס בלברקוזן שבגרמניה",
-      "summary": "לפחות שני בני אדם נהרגו, ונכון לאתמול אחר הצהריים כעשרה נוספים היו נעדרים וסיבת הקריסה לא הייתה ידועה.",
-      "url": "https://polizei.news/2026/12/29/zwei-tote-nach-hauseinsturz-stadt-nennt-hilfsangebote-fuer-betroffene-und-angehoerige/",
-      "source": "polizei.news",
-      "added_at": "2026-12-29T06:54:33+02:00"
+      "title": "סכנת שריפות \"קטסטרופלית\" בדרום אוסטרליה",
+      "summary": "בחלקים מוויקטוריה ומדרום אוסטרליה נאסר היום להדליק אש, תושבים באזורי הסיכון הגבוה התבקשו לעזוב את בתיהם, ופסטיבל מוזיקה גדול ליד מלבורן ביטל את היומיים הראשונים שלו.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-02-14T024002Z_1201556981_RC2KFJAGATEU_RTRMADP_3_TRAVEL-CM-MELBOURNE-1798503116.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-29T12:54:28+02:00"
+    },
+    {
+      "title": "קריסת הבניין בלברקוזן: מספר הנעדרים ירד לשישה",
+      "summary": "לפחות שני בני אדם נהרגו בקריסת בניין המגורים בגרמניה אתמול לפנות בוקר, יותר מ-200 אנשי הצלה חיפשו בלילה, והסיבה עדיין לא ידועה.",
+      "url": "https://www.derstandard.at/story/3000000356188/mindestens-zwei-tote-und-zehn-vermisste-nach-hauseinsturz-in-leverkusen",
+      "source": "Der Standard",
+      "image": "https://i.ds.at/G8Mm9w/rs:fill:1200:600/plain/lido-images/2026/12/29/75c5b7c2-0968-4158-b57f-b8df850de4d2.jpg",
+      "added_at": "2026-12-29T12:54:28+02:00"
     },
     {
       "title": "ארה\"ב תקפה מתקן צבאי ומספנה בהוואנה",
@@ -203,14 +212,6 @@
       "source": "ABC News Australia",
       "image": "https://live-production.wcms.abc-cdn.net.au/6ed1ae5402e02bedc9c0df0444dc6b7b?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
       "added_at": "2026-12-28T18:54:03+02:00"
-    },
-    {
-      "title": "נגיד בנק ישראל אמיר ירון מתפטר כשנתיים לפני סוף הקדנציה",
-      "summary": "ירון הודיע על כך אתמול לראש הממשלה איזנקוט בלי לנמק את העיתוי, ויישאר במידת הצורך עד סוף מרץ כדי לאפשר מינוי מחליף.",
-      "url": "https://www.mako.co.il/news-money/2026_q4/Article-bd8bfed3b87b2a1033.htm",
-      "source": "N12",
-      "image": "https://img.mako.co.il/2026/01/28/NOAM1680_re_autoOrient_w.jpg",
-      "added_at": "2026-12-28T12:54:32+02:00"
     }
   ],
   "ai_notes": [
@@ -218,11 +219,6 @@
       "text": "הדולר קפץ הבוקר לכ-3.34 שקלים אחרי הודעת ההתפטרות של נגיד בנק ישראל, אבל השער היציג נקבע היום על 3.327, עלייה של 0.54% בלבד מיום חמישי. המסחר דליל בסוף השנה וזה מגדיל תנודות, ולכן לא הייתי מסיק מזה עדיין על מגמה. החלטת הריבית הבאה היא ב-4 בינואר.",
       "reason": "קפיצה חדה בדולר",
       "added_at": "2026-12-28T12:54:32+02:00"
-    },
-    {
-      "text": "שלושה גופים שלא קשורים זה לזה ייחסו השבוע מתקפות סייבר ל-AI: המכס של דרום קוריאה, הבנק המרכזי של בנגלדש ו-PaperCut. בדיווחים שקראתי אף אחד מהם לא פירט על מה הוא מתבסס, אז הייתי מתייחס לזה כדפוס שכדאי לעקוב אחריו ולא כעובדה מוכחת.",
-      "reason": "קשר בין שלוש ידיעות סייבר",
-      "added_at": "2026-12-26T06:54:46+02:00"
     }
   ]
 }
