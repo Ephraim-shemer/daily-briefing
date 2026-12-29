@@ -1,10 +1,6 @@
 {
-  "last_updated": "2026-12-29T12:54:28+02:00",
+  "last_updated": "2026-12-29T18:54:40+02:00",
   "usd_ils_history": [
-    {
-      "date": "2026-11-16",
-      "rate": 3.223
-    },
     {
       "date": "2026-11-17",
       "rate": 3.246
@@ -120,9 +116,37 @@
     {
       "date": "2026-12-28",
       "rate": 3.327
+    },
+    {
+      "date": "2026-12-29",
+      "rate": 3.321
     }
   ],
   "tech_news": [
+    {
+      "title": "Google: פורץ העתיק קוד של שני מודלי Gemini 4",
+      "summary": "הפריצה הייתה ב-24 וב-25 בדצמבר, לסביבת בדיקות, בעזרת פרטי גישה של עובד. נלקח קוד של Gemini 4 Hydrogen ו-Gemini 4 Carbon, ו-Alphabet דיווחה על כך לרשות ניירות הערך בארה\"ב כאירוע סייבר מהותי. לדברי Google אין סימנים לגישה לנתוני משתמשים, אבל היא לא אמרה אם נלקחו גם משקלי המודלים, שבעזרתם אפשר להריץ עותק.",
+      "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+      "source": "TNW",
+      "image": "https://media.thenextweb.com/2026/10/blurred-google-logo-neon-dark-background.jpg",
+      "added_at": "2026-12-29T18:54:40+02:00"
+    },
+    {
+      "title": "הרגולטור הבריטי: אל תמסרו לסוכני AI את הסיסמה לבנק",
+      "summary": "רשות הפיננסים FCA הזהירה היום צרכנים לא לשתף פרטי כניסה לבנק עם סוכני AI. בסקר שלה אחד מכל שמונה מבוגרים אמר שייתן לסוכן להשקיע עבורו 100 ליש\"ט בלי לאשר כל עסקה. בנק HSBC כבר אסר על לקוחותיו להשתמש בסוכנים כדי להיכנס לחשבון או לבצע פעולות.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-27T223201Z_640453412_RC2MKHA6HFO3_RTRMADP_3_OPENAI-RESULTS-1798511154.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-29T18:54:40+02:00"
+    },
+    {
+      "title": "Codex Cloud מציג אפליקציות אייפון ואייפד חיות בדפדפן",
+      "summary": "הכלי של OpenAI מאפשר עכשיו לנסות אפליקציה תוך כדי פיתוח, גם מהאייפון עצמו, בלי לפתוח Xcode. התכונה זמינה למנויי ChatGPT Plus, Pro ו-Business. כדי להתקין את האפליקציה על מכשיר עדיין צריך Mac עם Xcode, ואין תמיכה באנדרואיד.",
+      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+      "source": "The Decoder",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+      "added_at": "2026-12-29T18:54:40+02:00"
+    },
     {
       "title": "Citrix: האקר העתיק נתוני לקוחות משירות ניהול המכשירים בענן",
       "summary": "הפריצה ל-Citrix Endpoint Management הייתה ב-24 בדצמבר, דרך פרצה ידועה ברכיב ישן של Apache. ייתכן שנחשפו שמות, מיילים, מספרי טלפון, היסטוריית מיקום של מכשירים ופרטי גישה. Citrix ממליצה לכל לקוחות השירות בענן להחליף סיסמאות, מפתחות ותעודות.",
@@ -156,39 +180,23 @@
       "added_at": "2026-12-29T06:54:33+02:00"
     },
     {
-      "title": "פורץ הגיע לסביבות קוד של לקוחות Mistral AI",
-      "summary": "הפריצה הייתה בתחילת נובמבר, ונגעה לסביבות Vibe שנוצרו ב-3 וב-4 בחודש. ייתכן שנחשפו קוד מ-GitHub, קבצים והיסטוריית שיחות. Mistral אומרת שחסמה את הגישה בתוך שעות, אבל לא יודעת לומר מה הועתק, וממליצה ללקוחות שנפגעו להחליף סיסמאות ומפתחות.",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "source": "The Hacker News",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
-      "added_at": "2026-12-29T06:54:33+02:00"
-    },
-    {
-      "title": "Google תחסום סוכני AI במערכות פרסום שלה",
-      "summary": "מינואר 2027 סוכני AI ודפדפנים אוטונומיים יצטרכו אישור מפורש כדי לפעול ב-Google Ad Manager, ב-Display & Video 360 ובמערכות נוספות. ב-Google Ads אין חסימה גורפת. מי שמריץ אוטומציה דרך ממשק האתר של Ad Manager מתבקש לעבור ל-API הרשמי.",
-      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
-      "added_at": "2026-12-29T06:54:33+02:00"
-    },
-    {
       "title": "הרקטה של Artemis III הגיעה לכן השיגור למבחן תדלוק",
       "summary": "NASA הוציאה אתמול גרסה חלקית של הרקטה, בלי השלב העליון. המטרה היא לבדוק חיבורי מימן שתוכננו מחדש, אחרי הדליפות בתדלוק של Artemis I ו-II. המבחן צפוי בימים הקרובים.",
       "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
       "source": "NASA",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261228-mh-jls01-artemis-iii-short-stack-rollout-vab-to-lc39b-won-m28755-00-01-10-12-still002-1.png",
       "added_at": "2026-12-29T06:54:33+02:00"
-    },
-    {
-      "title": "Anthropic כיבתה מודול סמוי שאסף נתוני מכשיר ב-Claude Desktop",
-      "summary": "לפי ניתוח של משתמש ב-X, המודול Umber Finch הריץ 153 שאילתות ואסף מזהי מכשיר, נתוני חומרה ורשת ומידע על פעילות המקלדת והעכבר. מהנדס בחברה אמר שזה היה ניסוי בחלק מהחשבונות, שנועד לאתר חוות חשבונות ומכירה חוזרת של גישה. לדבריו המודול לא קרא שיחות.",
-      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
-      "added_at": "2026-12-28T18:54:03+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "מזכ\"ל האו\"ם: התקיפה האמריקנית בקובה מפרה את החוק הבינלאומי",
+      "summary": "מועצת הביטחון התכנסה היום לדיון חירום לבקשת קובה, יום אחרי שארה\"ב הפציצה מספנה צבאית בהוואנה, וגוטרש קרא לכל הצדדים להימנע מפעולה צבאית נוספת.",
+      "url": "https://www.click2houston.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/",
+      "source": "AP / KPRC",
+      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/IC6QURFXOVAULPPUM5GGRSWSXE.jpg?api_key=click2houston_85fdeb57f8cd3635",
+      "added_at": "2026-12-29T18:54:40+02:00"
+    },
     {
       "title": "סכנת שריפות \"קטסטרופלית\" בדרום אוסטרליה",
       "summary": "בחלקים מוויקטוריה ומדרום אוסטרליה נאסר היום להדליק אש, תושבים באזורי הסיכון הגבוה התבקשו לעזוב את בתיהם, ופסטיבל מוזיקה גדול ליד מלבורן ביטל את היומיים הראשונים שלו.",
@@ -204,14 +212,6 @@
       "source": "Der Standard",
       "image": "https://i.ds.at/G8Mm9w/rs:fill:1200:600/plain/lido-images/2026/12/29/75c5b7c2-0968-4158-b57f-b8df850de4d2.jpg",
       "added_at": "2026-12-29T12:54:28+02:00"
-    },
-    {
-      "title": "ארה\"ב תקפה מתקן צבאי ומספנה בהוואנה",
-      "summary": "טראמפ אמר שהמטרה הייתה תוכנית הכטב\"מים והטילים של קובה, ובקובה דיווחו על פצוע אחד והודיעו על ניתוק היחסים הדיפלומטיים.",
-      "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
-      "source": "ABC News Australia",
-      "image": "https://live-production.wcms.abc-cdn.net.au/6ed1ae5402e02bedc9c0df0444dc6b7b?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-      "added_at": "2026-12-28T18:54:03+02:00"
     }
   ],
   "ai_notes": [
