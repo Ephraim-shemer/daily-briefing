@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T18:54:40+02:00",
+  "last_updated": "2026-12-30T06:54:23+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-17",
@@ -124,6 +124,37 @@
   ],
   "tech_news": [
     {
+      "title": "גם אפליקציות Claude לאייפון ולאנדרואיד אספו נתוני מכשיר",
+      "summary": "Anthropic אישרה שניסוי נגד הונאות, דומה לזה שהתגלה ב-Claude Desktop, רץ גם באפליקציות לנייד. הוא חל על פחות מ-10% מהחשבונות הפרטיים ואסף בין השאר מזהי מכשיר מגובבים, נתוני חומרה ושימוש ב-VPN. החברה אומרת שהאיסוף בנייד הופסק ושרוב הנתונים נמחקים, למעט מה שהחוק מחייב לשמור.",
+      "url": "https://www.neowin.net/news/claude-android-and-ios-apps-were-collecting-data-too-anthropic-admits/",
+      "source": "Neowin",
+      "image": "https://cdn.neowin.com/news/images/uploaded/2026/12/1798513500_claude-mobile-lead-1920x1080_full.webp",
+      "added_at": "2026-12-30T06:54:23+02:00"
+    },
+    {
+      "title": "ויומינג הכריזה על מצב חירום אחרי גל מתקפות סייבר",
+      "summary": "במתקפה בחג המולד נגנב מידע אישי של עובדי המדינה ושל תושבים, ויותר מ-30 סוכנויות עוברות בדיקה או שיקום. לפי ראש מערך המחשוב של המדינה, חלק מהמתקפות נעשו בסיוע AI. גורמים רשמיים אומרים שהאירועים פגעו בתשתיות ציבוריות ביותר מ-25 מדינות בארה\"ב.",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source": "BleepingComputer",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg",
+      "added_at": "2026-12-30T06:54:23+02:00"
+    },
+    {
+      "title": "דיווח: Oracle לווה עד 16 מיליארד דולר כדי לקנות את השבבים של OpenAI",
+      "summary": "לפי The Information, הכסף מיועד לשבבי ה-AI הייעודיים של OpenAI, שנקראים Jalapeño ותוכננו עם Broadcom. לפי הדיווח זו עסקת המימון הראשונה מסוגה עבור השבבים האלה. היא מראה כמה חוב לוקחות ספקיות הענן כדי לספק ל-OpenAI כוח מחשוב.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html",
+      "source": "Yahoo Finance",
+      "added_at": "2026-12-30T06:54:23+02:00"
+    },
+    {
+      "title": "הפנטגון הסיר את יצרנית הזיכרון הסינית CXMT מהרשימה השחורה",
+      "summary": "החברה נכללה מאז אמצע 2026 ברשימת החברות שארה\"ב קושרת לצבא הסיני, ותבעה על כך באוגוסט. לפי Counterpoint היא יצרנית ה-DRAM הרביעית בגודלה, עם 10% מהשוק. ביולי דווח ש-Apple בוחנת את השבבים שלה, וההסרה עשויה להקל על עסקאות כאלה.",
+      "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+      "source": "Engadget",
+      "image": "https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/intro-1798512395.jpg",
+      "added_at": "2026-12-30T06:54:23+02:00"
+    },
+    {
       "title": "Google: פורץ העתיק קוד של שני מודלי Gemini 4",
       "summary": "הפריצה הייתה ב-24 וב-25 בדצמבר, לסביבת בדיקות, בעזרת פרטי גישה של עובד. נלקח קוד של Gemini 4 Hydrogen ו-Gemini 4 Carbon, ו-Alphabet דיווחה על כך לרשות ניירות הערך בארה\"ב כאירוע סייבר מהותי. לדברי Google אין סימנים לגישה לנתוני משתמשים, אבל היא לא אמרה אם נלקחו גם משקלי המודלים, שבעזרתם אפשר להריץ עותק.",
       "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
@@ -140,27 +171,11 @@
       "added_at": "2026-12-29T18:54:40+02:00"
     },
     {
-      "title": "Codex Cloud מציג אפליקציות אייפון ואייפד חיות בדפדפן",
-      "summary": "הכלי של OpenAI מאפשר עכשיו לנסות אפליקציה תוך כדי פיתוח, גם מהאייפון עצמו, בלי לפתוח Xcode. התכונה זמינה למנויי ChatGPT Plus, Pro ו-Business. כדי להתקין את האפליקציה על מכשיר עדיין צריך Mac עם Xcode, ואין תמיכה באנדרואיד.",
-      "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
-      "source": "The Decoder",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
-      "added_at": "2026-12-29T18:54:40+02:00"
-    },
-    {
       "title": "Citrix: האקר העתיק נתוני לקוחות משירות ניהול המכשירים בענן",
       "summary": "הפריצה ל-Citrix Endpoint Management הייתה ב-24 בדצמבר, דרך פרצה ידועה ברכיב ישן של Apache. ייתכן שנחשפו שמות, מיילים, מספרי טלפון, היסטוריית מיקום של מכשירים ופרטי גישה. Citrix ממליצה לכל לקוחות השירות בענן להחליף סיסמאות, מפתחות ותעודות.",
       "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
       "source": "The Hacker News",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
-      "added_at": "2026-12-29T12:54:28+02:00"
-    },
-    {
-      "title": "סין מתחילה לפקח על ייצוא רובוטים מהלכים",
-      "summary": "מהיום נדרש רישיון לייצוא רובוטים עם רגליים שעוברים ספים מסוימים, למשל משקל של 80 ק\"ג ומעלה כולל סוללות או מהירות גבוהה. הפיקוח חל גם על מפרקים חזקים, על תוכנה ועל ידע טכנולוגי. בדיקת בקשה אמורה להימשך עד 45 ימי עבודה, ולעיתים יותר.",
-      "url": "https://insight.tmcnet.com/insight/chinas-robot-export-controls-begin-as-pla-seeks-robot-dogs-12050b",
-      "source": "TMC Insight",
-      "image": "https://insight.tmcnet.com/public-objects/articles/chinas-robot-export-controls-begin-as-pla-seeks-robot-dogs-2026-12-28.jpg",
       "added_at": "2026-12-29T12:54:28+02:00"
     },
     {
@@ -170,25 +185,25 @@
       "source": "SiliconANGLE",
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/OpenAI-2-1.png",
       "added_at": "2026-12-29T12:54:28+02:00"
-    },
-    {
-      "title": "Ansible Galaxy נפרץ, ומומלץ לבטל לו את הגישה ל-GitHub",
-      "summary": "תוקפים העלו למאגר קוד שנועד לגנוב מהשרתים שלו פרטי גישה, כולל אסימוני GitHub של משתמשים. לא אושר שאסימונים אכן נגנבו, והמאגר מושבת מאז שבת. מי שהתחבר אליו אי פעם דרך GitHub יכול לבטל את ההרשאה בהגדרות, תחת Authorized OAuth Apps.",
-      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-      "source": "The Hacker News",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
-      "added_at": "2026-12-29T06:54:33+02:00"
-    },
-    {
-      "title": "הרקטה של Artemis III הגיעה לכן השיגור למבחן תדלוק",
-      "summary": "NASA הוציאה אתמול גרסה חלקית של הרקטה, בלי השלב העליון. המטרה היא לבדוק חיבורי מימן שתוכננו מחדש, אחרי הדליפות בתדלוק של Artemis I ו-II. המבחן צפוי בימים הקרובים.",
-      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
-      "source": "NASA",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261228-mh-jls01-artemis-iii-short-stack-rollout-vab-to-lc39b-won-m28755-00-01-10-12-still002-1.png",
-      "added_at": "2026-12-29T06:54:33+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "הפסקת אש של 48 שעות באוקראינה אמורה להתחיל הלילה",
+      "summary": "הפסקת האש לשנה החדשה, בתיווך ארה\"ב, תיכנס לתוקף ב-23:01, והיום ומחר רוסיה ואוקראינה אמורות להחליף 1,400 שבויים בבלארוס, 700 מכל צד.",
+      "url": "https://www.kyivpost.com/post/94190",
+      "source": "Kyiv Post",
+      "image": "https://static.kyivpost.com/storage/2026/05/19/be420bb33022085b276e73dabf8edfd4.jpeg",
+      "added_at": "2026-12-30T06:54:23+02:00"
+    },
+    {
+      "title": "יגואר נוסף צולם באריזונה, השישי ב-15 שנה",
+      "summary": "מצלמת שביל תיעדה ב-21 בדצמבר זכר צעיר שקיבל את השם Seis (\"שש\" בספרדית), אבל לדברי מומחים אוכלוסייה קבועה בארה\"ב תלויה כנראה בהגעה של נקבות.",
+      "url": "https://abcnews.com/US/wireStory/jaguar-spotted-arizona-raising-hope-species-us-139247988",
+      "source": "ABC News / AP",
+      "image": "https://i.abcnewsfe.com/a/eb0112d8-abf8-4d23-9041-7c2bf4a5bb02/wirestory_e240d2941b9e2d561b449fbe5e732c91_16x9.jpg?w=1600",
+      "added_at": "2026-12-30T06:54:23+02:00"
+    },
     {
       "title": "מזכ\"ל האו\"ם: התקיפה האמריקנית בקובה מפרה את החוק הבינלאומי",
       "summary": "מועצת הביטחון התכנסה היום לדיון חירום לבקשת קובה, יום אחרי שארה\"ב הפציצה מספנה צבאית בהוואנה, וגוטרש קרא לכל הצדדים להימנע מפעולה צבאית נוספת.",
@@ -196,22 +211,6 @@
       "source": "AP / KPRC",
       "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/IC6QURFXOVAULPPUM5GGRSWSXE.jpg?api_key=click2houston_85fdeb57f8cd3635",
       "added_at": "2026-12-29T18:54:40+02:00"
-    },
-    {
-      "title": "סכנת שריפות \"קטסטרופלית\" בדרום אוסטרליה",
-      "summary": "בחלקים מוויקטוריה ומדרום אוסטרליה נאסר היום להדליק אש, תושבים באזורי הסיכון הגבוה התבקשו לעזוב את בתיהם, ופסטיבל מוזיקה גדול ליד מלבורן ביטל את היומיים הראשונים שלו.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-02-14T024002Z_1201556981_RC2KFJAGATEU_RTRMADP_3_TRAVEL-CM-MELBOURNE-1798503116.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-29T12:54:28+02:00"
-    },
-    {
-      "title": "קריסת הבניין בלברקוזן: מספר הנעדרים ירד לשישה",
-      "summary": "לפחות שני בני אדם נהרגו בקריסת בניין המגורים בגרמניה אתמול לפנות בוקר, יותר מ-200 אנשי הצלה חיפשו בלילה, והסיבה עדיין לא ידועה.",
-      "url": "https://www.derstandard.at/story/3000000356188/mindestens-zwei-tote-und-zehn-vermisste-nach-hauseinsturz-in-leverkusen",
-      "source": "Der Standard",
-      "image": "https://i.ds.at/G8Mm9w/rs:fill:1200:600/plain/lido-images/2026/12/29/75c5b7c2-0968-4158-b57f-b8df850de4d2.jpg",
-      "added_at": "2026-12-29T12:54:28+02:00"
     }
   ],
   "ai_notes": [
