@@ -1,10 +1,6 @@
 {
-  "last_updated": "2026-12-30T12:54:48+02:00",
+  "last_updated": "2026-12-30T18:55:18+02:00",
   "usd_ils_history": [
-    {
-      "date": "2026-11-17",
-      "rate": 3.246
-    },
     {
       "date": "2026-11-18",
       "rate": 3.261
@@ -120,9 +116,37 @@
     {
       "date": "2026-12-29",
       "rate": 3.321
+    },
+    {
+      "date": "2026-12-30",
+      "rate": 3.319
     }
   ],
   "tech_news": [
+    {
+      "title": "שופט: מכירת גישה מוקדמת לפוסטים של טראמפ כנראה מפרה את החוקה",
+      "summary": "חברת Trump Media גובה עד 100 אלף דולר בחודש על גישה בזמן אמת לפוסטים של החשבונות הבכירים ב-Truth Social. שופט פדרלי קבע שהשירות כנראה מפר את החוקה, בתביעה של The Intercept וקרן לחופש העיתונות. עדיין אין צו שעוצר את המכירה, וההליך נמשך.",
+      "url": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
+      "source": "Engadget",
+      "image": "https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg",
+      "added_at": "2026-12-30T18:55:18+02:00"
+    },
+    {
+      "title": "דיווח: לקוחות של Nvidia בוחנים מעבר לשבבים של Google ו-AMD",
+      "summary": "לפי Reuters, ספקיות ענן ולקוחות AI גדולים שוקלים חלופות, ו-Google מרחיבה את מכירת שבבי ה-TPU שלה גם מחוץ למרכזי הנתונים שלה. חלק מהמפיצים של Nvidia רואים יותר ביטולי הזמנות, אבל המידע הזה מבוסס על מנהל אחד בעילום שם. Nvidia עדיין צופה צמיחה של 75% בהכנסות בשנת הכספים הבאה.",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-faces-rising-chip-competition-as-customers-weigh-google-and-amd--reuters-5106477",
+      "source": "Investing.com / Reuters",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM880XK_1200_L.jpg",
+      "added_at": "2026-12-30T18:55:18+02:00"
+    },
+    {
+      "title": "הקלטה: ראש ה-AI של Meta אמר שענקיות הטק עלולות לרוקן את הכלכלה",
+      "summary": "ה-New York Times חשף דברים שאמר אלכסנדר וואנג באירוע סגור בקיץ: AI יהיה טוב מבני אדם בהקמת עסקים, וממשלות יצטרכו לחלק מחדש את העושר שייווצר. זה מסר קודר יותר מזה ש-Meta מציגה בפומבי. וואנג התנצל על הלשון שבה השתמש, וטען שהציטוטים הוצאו מהקשרם.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+      "added_at": "2026-12-30T18:55:18+02:00"
+    },
     {
       "title": "Moore Threads הסינית חשפה שבב לאימון AI, ימים לפני הגבלות היצוא של ארה\"ב",
       "summary": "החברה, מהמתחרות של Nvidia בסין, הציגה בבייג'ינג את המעבד MTT S6000 ואומרת שהוא חזק פי שלושה מקודמו בחישובי AI. היא לא מסרה מתי יתחיל הייצור. ב-1 בינואר נכנסות לתוקף בארה\"ב הגבלות חדשות על יצוא שבבים, והן מגדילות את הלחץ על סין לפתח חלופות מקומיות.",
@@ -148,34 +172,11 @@
       "added_at": "2026-12-30T12:54:48+02:00"
     },
     {
-      "title": "גם אפליקציות Claude לאייפון ולאנדרואיד אספו נתוני מכשיר",
-      "summary": "Anthropic אישרה שניסוי נגד הונאות, דומה לזה שהתגלה ב-Claude Desktop, רץ גם באפליקציות לנייד. הוא חל על פחות מ-10% מהחשבונות הפרטיים ואסף בין השאר מזהי מכשיר מגובבים, נתוני חומרה ושימוש ב-VPN. החברה אומרת שהאיסוף בנייד הופסק ושרוב הנתונים נמחקים, למעט מה שהחוק מחייב לשמור.",
-      "url": "https://www.neowin.net/news/claude-android-and-ios-apps-were-collecting-data-too-anthropic-admits/",
-      "source": "Neowin",
-      "image": "https://cdn.neowin.com/news/images/uploaded/2026/12/1798513500_claude-mobile-lead-1920x1080_full.webp",
-      "added_at": "2026-12-30T06:54:23+02:00"
-    },
-    {
       "title": "ויומינג הכריזה על מצב חירום אחרי גל מתקפות סייבר",
       "summary": "במתקפה בחג המולד נגנב מידע אישי של עובדי המדינה ושל תושבים, ויותר מ-30 סוכנויות עוברות בדיקה או שיקום. לפי ראש מערך המחשוב של המדינה, חלק מהמתקפות נעשו בסיוע AI. גורמים רשמיים אומרים שהאירועים פגעו בתשתיות ציבוריות ביותר מ-25 מדינות בארה\"ב.",
       "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
       "source": "BleepingComputer",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg",
-      "added_at": "2026-12-30T06:54:23+02:00"
-    },
-    {
-      "title": "דיווח: Oracle לווה עד 16 מיליארד דולר כדי לקנות את השבבים של OpenAI",
-      "summary": "לפי The Information, הכסף מיועד לשבבי ה-AI הייעודיים של OpenAI, שנקראים Jalapeño ותוכננו עם Broadcom. לפי הדיווח זו עסקת המימון הראשונה מסוגה עבור השבבים האלה. היא מראה כמה חוב לוקחות ספקיות הענן כדי לספק ל-OpenAI כוח מחשוב.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html",
-      "source": "Yahoo Finance",
-      "added_at": "2026-12-30T06:54:23+02:00"
-    },
-    {
-      "title": "הפנטגון הסיר את יצרנית הזיכרון הסינית CXMT מהרשימה השחורה",
-      "summary": "החברה נכללה מאז אמצע 2026 ברשימת החברות שארה\"ב קושרת לצבא הסיני, ותבעה על כך באוגוסט. לפי Counterpoint היא יצרנית ה-DRAM הרביעית בגודלה, עם 10% מהשוק. ביולי דווח ש-Apple בוחנת את השבבים שלה, וההסרה עשויה להקל על עסקאות כאלה.",
-      "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
-      "source": "Engadget",
-      "image": "https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/intro-1798512395.jpg",
       "added_at": "2026-12-30T06:54:23+02:00"
     },
     {
@@ -189,12 +190,20 @@
   ],
   "world_news": [
     {
-      "title": "רוסיה תקפה את קייב שעות לפני הפסקת האש",
-      "summary": "אדם אחד נהרג וחמישה נפצעו בקייב ובסביבתה, ובקריבי ריה נלכדו 223 כורים מתחת לאדמה בגלל הפסקת חשמל; הפסקת האש לשנה החדשה אמורה להתחיל הלילה ב-23:01.",
-      "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
-      "source": "Kyiv Independent",
-      "image": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-30_00-49-21_20261230-055540_20261230-055703-16x9.jpg",
-      "added_at": "2026-12-30T12:54:48+02:00"
+      "title": "רוסיה ואוקראינה התחילו להחליף שבויים לפני הפסקת האש",
+      "summary": "כ-350 שבויים מכל צד הוחלפו היום בגבול אוקראינה-בלארוס, חלק מעסקה של 1,400 שבויים ביומיים; הפסקת האש לשנה החדשה אמורה להתחיל הלילה ב-23:01.",
+      "url": "https://www.thenationalnews.com/news/europe/2026/12/30/prisoner-of-war-swap-begins-between-ukraine-and-russia-before-new-year-ceasefire/",
+      "source": "The National",
+      "image": "https://www.thenationalnews.com/resizer/v2/FILIR3Q6REUPDGBJI5AGEJSNM4.jpg?auth=9a6da230b3294993b45577fdeeac391082a5e2f9969d3115c3f7d1a2f7124b3e&smart=true&width=1200&height=630",
+      "added_at": "2026-12-30T18:55:18+02:00"
+    },
+    {
+      "title": "טראמפ: השיחות עם קובה \"טובות מאוד\"",
+      "summary": "יומיים אחרי התקיפה האמריקנית באי, טראמפ אמר שהוא רוצה \"לשחרר את קובה\" ושמזכיר המדינה רוביו מדבר עם נציגיה, בזמן שמחלקת המדינה קראה לאמריקנים שם להישאר במקום מוגן.",
+      "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30",
+      "source": "Fox News",
+      "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/12/acb8278f28f060f95e81aea478e3e634.jpg",
+      "added_at": "2026-12-30T18:55:18+02:00"
     },
     {
       "title": "תרופה ניסיונית כיווצה גידולי לבלב אצל כ-61% מהחולים",
@@ -203,14 +212,6 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/01/46/13/1200x675_cmsv2_8bd77d00-89af-5a60-a238-db3ab4945fcd-10014613.jpg",
       "added_at": "2026-12-30T12:54:48+02:00"
-    },
-    {
-      "title": "יגואר נוסף צולם באריזונה, השישי ב-15 שנה",
-      "summary": "מצלמת שביל תיעדה ב-21 בדצמבר זכר צעיר שקיבל את השם Seis (\"שש\" בספרדית), אבל לדברי מומחים אוכלוסייה קבועה בארה\"ב תלויה כנראה בהגעה של נקבות.",
-      "url": "https://abcnews.com/US/wireStory/jaguar-spotted-arizona-raising-hope-species-us-139247988",
-      "source": "ABC News / AP",
-      "image": "https://i.abcnewsfe.com/a/eb0112d8-abf8-4d23-9041-7c2bf4a5bb02/wirestory_e240d2941b9e2d561b449fbe5e732c91_16x9.jpg?w=1600",
-      "added_at": "2026-12-30T06:54:23+02:00"
     }
   ],
   "ai_notes": [
