@@ -1,10 +1,6 @@
 {
-  "last_updated": "2026-12-31T12:54:19+02:00",
+  "last_updated": "2026-12-31T18:54:33+02:00",
   "usd_ils_history": [
-    {
-      "date": "2026-11-18",
-      "rate": 3.261
-    },
     {
       "date": "2026-11-19",
       "rate": 3.282
@@ -120,9 +116,29 @@
     {
       "date": "2026-12-30",
       "rate": 3.319
+    },
+    {
+      "date": "2026-12-31",
+      "rate": 3.364
     }
   ],
   "tech_news": [
+    {
+      "title": "האקרים בונים כלי שתוקף אייפונים דרך אתרים, כדאי לעדכן",
+      "summary": "חוקרים מ-iVerify ו-Report URI חשפו את d0wnp0ur, ערכת תקיפה ל-iOS 27 שפועלת דרך אתרים שנפרצו, בלי הורדה ובלי לחיצה. היא מכוונת לגרסאות 27.0 עד 27.2.1. היא עדיין לא יציבה והחוקרים לא ראו אותה גונבת סיסמאות, אבל התוקפים משפרים אותה בקצב מהיר, וההמלצה היא לעדכן ל-iOS 27.3.1 ומעלה.",
+      "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+      "source": "iVerify",
+      "image": "https://framerusercontent.com/images/RcUqLw0Yew1kRfos0ubb8kWyH3Y.jpg?width=1920&height=1080",
+      "added_at": "2026-12-31T18:54:33+02:00"
+    },
+    {
+      "title": "ה-NSA מזהיר: AI מחליש שיטות הצפנה נפוצות",
+      "summary": "הסוכנות האמריקנית פרסמה רשימת אלגוריתמים בסיכון, ובהם P-256 ו-Ed25519 שמגינים על גלישה, תוכנות והתחברות מרחוק. לפי גורמים בעילום שם, מעבדות AI מצאו דרכים מתמטיות מהירות יותר לחשוף מפתחות סודיים. עדיין לא פורסם הסבר טכני, אבל האזהרה מגבירה את הלחץ לעבור להצפנה עמידה למחשבים קוונטיים.",
+      "url": "https://itdaily.com/news/security/encryption-algorithms-risk-ai-nsa/",
+      "source": "ITdaily",
+      "image": "https://itdaily.com/wp-content/uploads/rood-hangslot-laptop-code-scherm-2488152009.jpg",
+      "added_at": "2026-12-31T18:54:33+02:00"
+    },
     {
       "title": "פרצה בת 26 שנה ב-Linux מאפשרת להשתלט על המחשב",
       "summary": "הפרצה CVE-2026-136270 נמצאת ב-glibc, ספריית בסיס של Linux, ומאפשרת בתנאים מסוימים לקבל הרשאות מנהל מלאות. חוקרים מצאו אותה בעזרת סוכני AI והדגימו אותה בין השאר על Ubuntu Desktop,‏ Debian ו-RHEL. תיקון רשמי ל-glibc יצא ב-8 בדצמבר, ומומלץ לעדכן דרך מנהל החבילות של ההפצה.",
@@ -170,25 +186,17 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/05/31/02/1200x675_cmsv2_4eab7b41-0422-5044-9dd9-c310b3cf9bd1-10053102.jpg",
       "added_at": "2026-12-31T06:54:22+02:00"
-    },
-    {
-      "title": "שופט: מכירת גישה מוקדמת לפוסטים של טראמפ כנראה מפרה את החוקה",
-      "summary": "חברת Trump Media גובה עד 100 אלף דולר בחודש על גישה בזמן אמת לפוסטים של החשבונות הבכירים ב-Truth Social. שופט פדרלי קבע שהשירות כנראה מפר את החוקה, בתביעה של The Intercept וקרן לחופש העיתונות. עדיין אין צו שעוצר את המכירה, וההליך נמשך.",
-      "url": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
-      "source": "Engadget",
-      "image": "https://www.engadget.com/img/gallery/truth-socials-presidential-access-service-gets-courtroom-rebuke/l-intro-1798627436.jpg",
-      "added_at": "2026-12-30T18:55:18+02:00"
-    },
-    {
-      "title": "דיווח: לקוחות של Nvidia בוחנים מעבר לשבבים של Google ו-AMD",
-      "summary": "לפי Reuters, ספקיות ענן ולקוחות AI גדולים שוקלים חלופות, ו-Google מרחיבה את מכירת שבבי ה-TPU שלה גם מחוץ למרכזי הנתונים שלה. חלק מהמפיצים של Nvidia רואים יותר ביטולי הזמנות, אבל המידע הזה מבוסס על מנהל אחד בעילום שם. Nvidia עדיין צופה צמיחה של 75% בהכנסות בשנת הכספים הבאה.",
-      "url": "https://www.investing.com/news/stock-market-news/nvidia-faces-rising-chip-competition-as-customers-weigh-google-and-amd--reuters-5106477",
-      "source": "Investing.com / Reuters",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM880XK_1200_L.jpg",
-      "added_at": "2026-12-30T18:55:18+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "יוון חוסמת רשתות חברתיות לבני פחות מ-15 החל ממחר",
+      "summary": "האיסור חל בין השאר על Facebook,‏ Instagram ו-TikTok ומחייב אימות גיל, ו-Meta ו-TikTok התחייבו להשבית חשבונות קיימים של ילדים מתחת לגיל, במטרה לסיים עד סוף פברואר.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6af1e872-1794238578.jpg?resize=1920%2C1440",
+      "added_at": "2026-12-31T18:54:33+02:00"
+    },
     {
       "title": "דיווח: טראמפ שוקל תקיפות חדשות באיראן, והנפט קופץ",
       "summary": "לפי ה-New York Times ו-Axios עדיין אין החלטה סופית, אבל חבית נפט מסוג Brent כבר התייקרה ביותר מ-4.5% ועברה את רף 88 הדולר.",
@@ -204,21 +212,18 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/05/33/76/1200x675_cmsv2_ba0a2e7d-7d11-59e8-96a3-9437cf4e3b72-10053376.jpg",
       "added_at": "2026-12-31T06:54:22+02:00"
-    },
-    {
-      "title": "נשיא קובה: לא ניכנע ללחץ האמריקני",
-      "summary": "שלושה ימים אחרי התקיפה האמריקנית על מספנה בהוואנה, מיגל דיאס-קאנל דחה את הטענה שקובה שימשה בסיס למעצמות זרות, בזמן שטראמפ אומר שהשיחות בין הצדדים טובות מאוד.",
-      "url": "https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/05/31/72/1200x675_cmsv2_c1d6ac0d-0a52-515a-9d75-f45fc75c630d-10053172.jpg",
-      "added_at": "2026-12-31T06:54:22+02:00"
     }
   ],
   "ai_notes": [
     {
-      "text": "הדולר נסחר הבוקר סביב 3.35 שקלים, כמעט 1% מעל השער היציג של אתמול (3.319), במקביל לדיווחים שטראמפ שוקל לתקוף שוב באיראן ולקפיצה במחיר הנפט. אני מעריך שיש קשר, אבל עדיין אין החלטה על תקיפה, והמסחר הדליל של סוף השנה מגדיל תנודות. השער היציג של היום עוד לא פורסם.",
-      "reason": "קשר בין הדולר, הנפט ואיראן",
-      "added_at": "2026-12-31T12:54:19+02:00"
+      "text": "השער היציג קפץ היום ב-1.36% ל-3.364 שקלים, הרמה הגבוהה ביותר מאז 16 בדצמבר. זה קרה במקביל לדיווחים שטראמפ שוקל לתקוף שוב באיראן ולקפיצה במחיר הנפט. אני מעריך שיש קשר, אבל המסחר הדליל של סוף השנה יכול להגדיל תנודות.",
+      "reason": "קפיצה של יותר מ-1% בדולר ביום אחד",
+      "added_at": "2026-12-31T18:54:33+02:00"
+    },
+    {
+      "text": "אם יש לך אייפון עם iOS 27, כדאי לבדוק הערב בהגדרות > כללי > עדכון תוכנה שמותקנת גרסה 27.3.1 ומעלה. יש ערכת תקיפה פעילה שמכוונת לגרסאות ישנות יותר, ומספיק להיכנס לאתר שנפרץ כדי להיחשף לה.",
+      "reason": "עדכון אבטחה דחוף",
+      "added_at": "2026-12-31T18:54:33+02:00"
     }
   ]
 }
