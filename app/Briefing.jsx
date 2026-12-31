@@ -32,7 +32,7 @@ function fmtWhen(iso) {
 const EDITIONS = {
   morning: "תדריך הבוקר",
   noon: "תדריך הצהריים",
-  evening: "תדריך הערב",
+  evening: "עדכון הערב",
 };
 function editionOf(iso) {
   const t = ts(iso);
