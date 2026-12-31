@@ -1,34 +1,46 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import RateChart from "./RateChart";
+import { TZ, fmtRate, fmtShortDate, ts } from "./format";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const LAST_VISIT = "last_visit";
 // The reference point for "new" stays fixed for the whole browser session, so a
 // refresh doesn't wipe the "new" tags. A new session moves it forward.
 const SESSION_REF = "briefing_session_ref";
-const TZ = "Asia/Jerusalem";
 
-const ts = (s) => {
-  const t = Date.parse(s);
-  return isNaN(t) ? 0 : t;
+const fmt = (iso, opts) => {
+  const t = ts(iso);
+  return t ? new Date(t).toLocaleString("he-IL", { timeZone: TZ, ...opts }) : "";
 };
+const fmtDay = (iso) => fmt(iso, { weekday: "long", day: "numeric", month: "long" });
+const fmtTime = (iso) => fmt(iso, { hour: "2-digit", minute: "2-digit" });
+const dayKey = (t) => new Date(t).toLocaleDateString("en-CA", { timeZone: TZ });
 
-function fmtDateTime(iso) {
+// "היום ב-18:54", "אתמול ב-6:54", or a short date for anything older.
+function fmtWhen(iso) {
   const t = ts(iso);
   if (!t) return "";
-  return new Date(t).toLocaleString("he-IL", {
-    timeZone: TZ, weekday: "long", day: "numeric", month: "long",
-    hour: "2-digit", minute: "2-digit",
-  });
+  const now = Date.now();
+  if (dayKey(t) === dayKey(now)) return `היום ב-${fmtTime(iso)}`;
+  if (dayKey(t) === dayKey(now - 864e5)) return `אתמול ב-${fmtTime(iso)}`;
+  return `${fmt(iso, { day: "numeric", month: "long" })} ב-${fmtTime(iso)}`;
 }
 
-function fmtShortDate(ymd) {
-  const t = ts(ymd + "T12:00:00Z");
-  return t ? new Date(t).toLocaleDateString("he-IL", { day: "numeric", month: "numeric" }) : ymd;
+// The sky at the top follows the edition that is on screen.
+const EDITIONS = {
+  morning: "תדריך הבוקר",
+  noon: "תדריך הצהריים",
+  evening: "תדריך הערב",
+};
+function editionOf(iso) {
+  const t = ts(iso);
+  if (!t) return "noon";
+  const h = Number(new Date(t).toLocaleString("en-US", { timeZone: TZ, hour: "numeric", hourCycle: "h23" }));
+  return h >= 4 && h < 11 ? "morning" : h >= 11 && h < 17 ? "noon" : "evening";
 }
 
-const fmtRate = (r) => "₪" + Number(r).toFixed(3);
 const fmtPct = (p) => (p > 0 ? "+" : "") + p.toFixed(2) + "%";
 const safeUrl = (u) => (typeof u === "string" && /^https?:\/\//i.test(u) ? u : null);
 
@@ -46,33 +58,6 @@ function rateAt(history, time) {
   return found;
 }
 
-function Sparkline({ history }) {
-  if (history.length < 2) return null;
-  const w = 320, h = 80, pad = 6;
-  const rates = history.map((x) => x.rate);
-  const min = Math.min(...rates), max = Math.max(...rates), span = max - min || 1;
-  // Time runs left to right, as in any financial chart, even on an RTL page.
-  const pts = history.map((x, i) => [
-    pad + (i / (history.length - 1)) * (w - 2 * pad),
-    h - pad - ((x.rate - min) / span) * (h - 2 * pad),
-  ]);
-  const d = pts.map(([x, y], i) => `${i ? "L" : "M"}${x.toFixed(1)},${y.toFixed(1)}`).join("");
-  const [lx, ly] = pts[pts.length - 1];
-  return (
-    <div className="spark" dir="ltr">
-      <svg viewBox={`0 0 ${w} ${h}`} role="img"
-        aria-label={`שער הדולר מ-${fmtShortDate(history[0].date)} עד ${fmtShortDate(history[history.length - 1].date)}`}>
-        <path d={d} />
-        <circle cx={lx} cy={ly} r="3.5" />
-      </svg>
-      <div className="spark-axis">
-        <span>{fmtShortDate(history[0].date)}</span>
-        <span>{fmtShortDate(history[history.length - 1].date)}</span>
-      </div>
-    </div>
-  );
-}
-
 function Change({ pct }) {
   if (pct == null || !isFinite(pct)) return null;
   // For a shekel-holder, a rising dollar is "up"; colored neutrally by direction.
@@ -80,44 +65,54 @@ function Change({ pct }) {
   return <span className={`chg ${cls}`} dir="ltr">{(pct > 0 ? "▲ " : pct < 0 ? "▼ " : "") + fmtPct(pct)}</span>;
 }
 
-// Article image, linked to the article. Hidden entirely if missing or broken.
-function Thumb({ src, href }) {
-  const [failed, setFailed] = useState(false);
-  const url = safeUrl(src);
-  if (!url || failed) return null;
-  const img = (
-    <img className="thumb" src={url} alt="" loading="lazy" decoding="async"
-      referrerPolicy="no-referrer" onError={() => setFailed(true)} />
+// Article image. Hidden entirely if missing or broken.
+function Thumb({ src, onMissing, eager }) {
+  const el = useRef(null);
+  // An image can fail before React attaches onError, so check once on mount too.
+  useEffect(() => {
+    const img = el.current;
+    if (img && img.complete && !img.naturalWidth) onMissing();
+  }, []);
+  return (
+    <div className="thumb">
+      <img ref={el} src={src} alt="" loading={eager ? "eager" : "lazy"} decoding="async"
+        referrerPolicy="no-referrer" onError={onMissing} />
+    </div>
   );
-  return href ? (
-    <a className="thumb-link" href={href} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true">{img}</a>
-  ) : img;
 }
 
-function NewsList({ title, items, isNew }) {
+function Story({ item, fresh, lead }) {
+  const [failed, setFailed] = useState(false);
+  const url = safeUrl(item.url);
+  const image = failed ? null : safeUrl(item.image);
+  return (
+    <li className={`story${lead ? " lead" : ""}${image ? "" : " no-image"}`}>
+      {image && <Thumb src={image} eager={lead} onMissing={() => setFailed(true)} />}
+      <div className="story-body">
+        <h3>
+          {url ? <a href={url} target="_blank" rel="noopener noreferrer">{item.title}</a> : item.title}
+        </h3>
+        {item.summary && <p>{item.summary}</p>}
+        <div className="src">
+          {fresh && <span className="new">חדש</span>}
+          {item.source && <b><bdi>{item.source}</bdi></b>}
+          <span>{fmtWhen(item.added_at)}</span>
+        </div>
+      </div>
+    </li>
+  );
+}
+
+function NewsList({ title, items, isNew, kind }) {
   if (!items.length) return null;
   return (
-    <section className="card">
+    <section className={kind}>
       <h2>{title}</h2>
-      <ul className="items">
-        {items.map((it, i) => {
-          const url = safeUrl(it.url);
-          return (
-            <li key={(it.url || it.title) + i}>
-              <Thumb src={it.image} href={url} />
-              <div className="item-body">
-                <h3>
-                  {url ? <a href={url} target="_blank" rel="noopener noreferrer">{it.title}</a> : it.title}
-                  {isNew(it.added_at) && <span className="badge">חדש</span>}
-                </h3>
-                {it.summary && <p>{it.summary}</p>}
-                <div className="src">
-                  {[it.source, fmtDateTime(it.added_at)].filter(Boolean).join(" · ")}
-                </div>
-              </div>
-            </li>
-          );
-        })}
+      <ul className="stories">
+        {items.map((it, i) => (
+          <Story key={it.url || it.title} item={it} fresh={isNew(it.added_at)}
+            lead={kind === "tech" && i === 0} />
+        ))}
       </ul>
     </section>
   );
@@ -199,58 +194,72 @@ export default function Briefing() {
     return { newItems, newNotes, fxPct, then };
   }, [view, ref]);
 
+  const edition = editionOf(data && data.last_updated);
+
   return (
     <>
-      <header className="top">
-        <div className="wrap">
-          <h1>התדריך היומי</h1>
-          <p className="meta">
-            {data ? `עודכן ${fmtDateTime(data.last_updated)}` : error ? "" : "טוען…"}
-          </p>
+      <header className={`hero ${data ? edition : "loading"}`}>
+        <div className="sun" aria-hidden="true" />
+        <div className="wrap hero-top">
+          <div className="hero-text">
+            <p className="brand">התדריך היומי</p>
+            <h1>{data ? EDITIONS[edition] : error ? "התדריך לא נטען" : "טוען את התדריך…"}</h1>
+            {data && <p className="date">{fmtDay(data.last_updated)}, עודכן ב-{fmtTime(data.last_updated)}</p>}
+            {error && <p className="since" role="alert">בדוק את החיבור לאינטרנט ורענן את הדף ({error}).</p>}
+
+            {banner && !banner.nothing && (
+              <div className="since">
+                {banner.first ? (
+                  <p>בביקור הבא תראה כאן מה השתנה מאז היום.</p>
+                ) : (
+                  <>
+                    <p>
+                      <strong>מאז הביקור הקודם: </strong>
+                      {[
+                        banner.newItems ? (banner.newItems === 1 ? "כתבה חדשה אחת" : `${banner.newItems} כתבות חדשות`) : "אין כתבות חדשות",
+                        banner.fxPct != null
+                          ? `הדולר ${banner.fxPct > 0 ? "עלה" : "ירד"} ב-${Math.abs(banner.fxPct).toFixed(2)}%`
+                          : null,
+                        banner.newNotes ? "קלוד השאיר לך הערה" : null,
+                      ].filter(Boolean).join(", ")}.
+                    </p>
+                    {(banner.newItems > 0 || banner.newNotes > 0) && (
+                      <button type="button" onClick={markAllRead}>סמן הכל כנקרא</button>
+                    )}
+                  </>
+                )}
+              </div>
+            )}
+          </div>
+
+          {view && view.latest && (
+            <section className="fx" aria-label="שער הדולר">
+              <p className="fx-label">דולר יציג, {fmtShortDate(view.latest.date)}</p>
+              <p className="rate" dir="ltr">{fmtRate(view.latest.rate)}</p>
+              <dl>
+                {view.dayPct != null && <div><dt>יומי</dt><dd><Change pct={view.dayPct} /></dd></div>}
+                {view.periodPct != null && (
+                  <div><dt>מאז {fmtShortDate(view.history[0].date)}</dt><dd><Change pct={view.periodPct} /></dd></div>
+                )}
+              </dl>
+            </section>
+          )}
         </div>
+        {view && <RateChart history={view.history} />}
       </header>
 
       <main className="wrap">
-        {error && <p className="error">לא הצלחתי לטעון את התדריך ({error}).</p>}
-
-        {banner && !banner.nothing && (
-          <section className="banner">
-            {banner.first ? (
-              <p>ברוך הבא! מהביקור הבא אסכם כאן מה השתנה מאז שהיית כאן לאחרונה.</p>
-            ) : (
-              <>
-                <div>
-                  <strong>מאז הביקור הקודם שלך: </strong>
-                  <span>
-                    {[
-                      banner.newItems ? (banner.newItems === 1 ? "נוספה כתבה חדשה אחת" : `נוספו ${banner.newItems} כתבות חדשות`) : "אין כתבות חדשות",
-                      banner.fxPct != null
-                        ? `הדולר ${banner.fxPct > 0 ? "עלה" : "ירד"} ב-${Math.abs(banner.fxPct).toFixed(2)}% (מ-${fmtRate(banner.then.rate)} ל-${fmtRate(view.latest.rate)})`
-                        : null,
-                      banner.newNotes ? "קלוד השאיר לך הערה" : null,
-                    ].filter(Boolean).join(" · ")}
-                  </span>
-                </div>
-                {(banner.newItems > 0 || banner.newNotes > 0) && (
-                  <button type="button" onClick={markAllRead}>סמן הכל כנקרא</button>
-                )}
-              </>
-            )}
-          </section>
-        )}
-
         {view && view.notes.length > 0 && (
-          <section className="card notes">
+          <section className="notes">
             <h2>הערות מקלוד</h2>
             <ul>
-              {view.notes.map((n, i) => (
-                <li key={i}>
-                  <p>
-                    {n.text}
-                    {isNew(n.added_at) && <span className="badge">חדש</span>}
-                  </p>
+              {view.notes.map((n) => (
+                <li key={n.added_at + n.text}>
+                  <p>{n.text}</p>
                   <div className="src">
-                    {[n.reason ? `למה: ${n.reason}` : null, fmtDateTime(n.added_at)].filter(Boolean).join(" · ")}
+                    {isNew(n.added_at) && <span className="new">חדש</span>}
+                    {n.reason && <b>{n.reason}</b>}
+                    <span>{fmtWhen(n.added_at)}</span>
                   </div>
                 </li>
               ))}
@@ -258,28 +267,15 @@ export default function Briefing() {
           </section>
         )}
 
-        {view && view.latest && (
-          <section className="card fx">
-            <div className="fx-main">
-              <div className="label">דולר / שקל</div>
-              <div className="rate" dir="ltr">{fmtRate(view.latest.rate)}</div>
-              <div className="fx-changes">
-                {view.dayPct != null && <span>יומי <Change pct={view.dayPct} /></span>}
-                {view.periodPct != null && (
-                  <span>מאז {fmtShortDate(view.history[0].date)} <Change pct={view.periodPct} /></span>
-                )}
-              </div>
-              <div className="label">נכון ל-{fmtShortDate(view.latest.date)}</div>
-            </div>
-            <Sparkline history={view.history} />
-          </section>
-        )}
-
         {feed && feed.mode === "fallback" && (
           <p className="feed-note">אין כתבות חדשות מאז הביקור הקודם, אז הנה הכתבות האחרונות.</p>
         )}
-        {feed && <NewsList title="טכנולוגיה" items={feed.tech} isNew={isNew} />}
-        {feed && <NewsList title="מהעולם בקטנה" items={feed.world} isNew={isNew} />}
+        {feed && (
+          <div className={`news${feed.tech.length && feed.world.length ? " both" : ""}`}>
+            <NewsList kind="tech" title="טכנולוגיה" items={feed.tech} isNew={isNew} />
+            <NewsList kind="world" title="מהעולם בקטנה" items={feed.world} isNew={isNew} />
+          </div>
+        )}
         {feed && feed.mode === "new" && feed.seenCount > 0 && (
           <button type="button" className="show-seen" onClick={() => setShowSeen(true)}>
             {feed.seenCount === 1 ? "הצג גם כתבה אחת שכבר ראית" : `הצג גם ${feed.seenCount} כתבות שכבר ראית`}
