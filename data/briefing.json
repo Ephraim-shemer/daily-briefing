@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T18:55:18+02:00",
+  "last_updated": "2026-12-31T06:54:22+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-18",
@@ -124,6 +124,30 @@
   ],
   "tech_news": [
     {
+      "title": "דיווח: SpaceX אימנה את Grok בעזרת המודלים של Anthropic",
+      "summary": "לפי ה-New York Times, במשך יותר משנה SpaceX השתמשה במודלים של Anthropic כדי לשפר את Grok, שיטה שנקראת \"זיקוק\". כש-Anthropic חסמה את הגישה, מהנדסים עקפו את זה דרך חשבונות אישיים ושירות צד שלישי. לפי הדיווח, SpaceX סגרה את הפרויקטים אחרי ש-Anthropic התלוננה, ו-Anthropic לא הגיבה בפומבי.",
+      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "source": "Engadget",
+      "image": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
+      "added_at": "2026-12-31T06:54:22+02:00"
+    },
+    {
+      "title": "Snap תשלם לפחות 350 מיליון דולר בהסדר על פגיעה בבני נוער",
+      "summary": "ההסדר עם 39 תובעים כלליים בארה\"ב סוגר חקירה של כמעט שלוש שנים על עיצוב ממכר וחשיפת קטינים לסכנות. Snapchat תוסיף לבני 13 עד 17 מגבלות זמן יומיות, תגביל את השימוש בלילה ותשלח פחות התראות בשעות הלימודים. השינויים יחולו בארה\"ב אחרי אישור בית המשפט.",
+      "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+      "source": "Engadget",
+      "image": "https://www.engadget.com/img/gallery/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/l-intro-1798651003.jpg",
+      "added_at": "2026-12-31T06:54:22+02:00"
+    },
+    {
+      "title": "כלי AI מאוקספורד מזהה סיכון להתקף לב שנים מראש",
+      "summary": "הכלי מחפש סימני דלקת בשומן שסביב עורקי הלב בסריקות CT רגילות, בלי חומר ניגוד ובלי קרינה נוספת. במחקר על 19,110 מטופלים, יותר ממחצית מהתקפי הלב והאירועים החמורים האחרים היו אצל אנשים עם מעט סידן בעורקים או בלי סידן בכלל, המדד שבודקים היום. צריך עוד מחקר לפני שאפשר יהיה לסרוק כך אנשים בלי תסמינים.",
+      "url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/05/31/02/1200x675_cmsv2_4eab7b41-0422-5044-9dd9-c310b3cf9bd1-10053102.jpg",
+      "added_at": "2026-12-31T06:54:22+02:00"
+    },
+    {
       "title": "שופט: מכירת גישה מוקדמת לפוסטים של טראמפ כנראה מפרה את החוקה",
       "summary": "חברת Trump Media גובה עד 100 אלף דולר בחודש על גישה בזמן אמת לפוסטים של החשבונות הבכירים ב-Truth Social. שופט פדרלי קבע שהשירות כנראה מפר את החוקה, בתביעה של The Intercept וקרן לחופש העיתונות. עדיין אין צו שעוצר את המכירה, וההליך נמשך.",
       "url": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
@@ -148,36 +172,12 @@
       "added_at": "2026-12-30T18:55:18+02:00"
     },
     {
-      "title": "Moore Threads הסינית חשפה שבב לאימון AI, ימים לפני הגבלות היצוא של ארה\"ב",
-      "summary": "החברה, מהמתחרות של Nvidia בסין, הציגה בבייג'ינג את המעבד MTT S6000 ואומרת שהוא חזק פי שלושה מקודמו בחישובי AI. היא לא מסרה מתי יתחיל הייצור. ב-1 בינואר נכנסות לתוקף בארה\"ב הגבלות חדשות על יצוא שבבים, והן מגדילות את הלחץ על סין לפתח חלופות מקומיות.",
-      "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect",
-      "source": "Fortune",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2312092062.jpg?resize=1200,600",
-      "added_at": "2026-12-30T12:54:48+02:00"
-    },
-    {
-      "title": "סיאול: צפון קוריאה גנבה השנה שיא של כ-7 מיליארד דולר בקריפטו",
-      "summary": "לפי שירות הביון של דרום קוריאה, הסכום הגיע ל-9.3 טריליון וון, כ-2.2 טריליון יותר מב-2025. רובו מפריצה אחת לבורסת Binance באוקטובר, שה-FBI ייחס לצפון קוריאה ופיונגיאנג מכחישה. Binance אמרה שכיסתה את ההפסדים, כך שהלקוחות לא נפגעו.",
-      "url": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/05/24/70/1200x675_cmsv2_7cc44686-39ba-56a2-b02d-373ce78354a1-10052470.jpg",
-      "added_at": "2026-12-30T12:54:48+02:00"
-    },
-    {
       "title": "יוון חוסמת רשתות חברתיות לבני פחות מ-15 החל מ-1 בינואר",
       "summary": "Instagram, Facebook, TikTok, YouTube Shorts ו-Snapchat Spotlight יצטרכו לזהות ולהשבית חשבונות של ילדים מתחת לגיל 15. הרשויות יבדקו כל שבועיים כמה חשבונות הושבתו. הגיל יאומת בקוד QR באפליקציה ממשלתית, בלי לחשוף פרטים אישיים.",
       "url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027",
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/05/16/35/1200x675_cmsv2_baf0d649-e544-55e3-910a-08177255aeae-10051635.jpg",
       "added_at": "2026-12-30T12:54:48+02:00"
-    },
-    {
-      "title": "ויומינג הכריזה על מצב חירום אחרי גל מתקפות סייבר",
-      "summary": "במתקפה בחג המולד נגנב מידע אישי של עובדי המדינה ושל תושבים, ויותר מ-30 סוכנויות עוברות בדיקה או שיקום. לפי ראש מערך המחשוב של המדינה, חלק מהמתקפות נעשו בסיוע AI. גורמים רשמיים אומרים שהאירועים פגעו בתשתיות ציבוריות ביותר מ-25 מדינות בארה\"ב.",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "source": "BleepingComputer",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg",
-      "added_at": "2026-12-30T06:54:23+02:00"
     },
     {
       "title": "Google: פורץ העתיק קוד של שני מודלי Gemini 4",
@@ -190,28 +190,28 @@
   ],
   "world_news": [
     {
-      "title": "רוסיה ואוקראינה התחילו להחליף שבויים לפני הפסקת האש",
-      "summary": "כ-350 שבויים מכל צד הוחלפו היום בגבול אוקראינה-בלארוס, חלק מעסקה של 1,400 שבויים ביומיים; הפסקת האש לשנה החדשה אמורה להתחיל הלילה ב-23:01.",
-      "url": "https://www.thenationalnews.com/news/europe/2026/12/30/prisoner-of-war-swap-begins-between-ukraine-and-russia-before-new-year-ceasefire/",
-      "source": "The National",
-      "image": "https://www.thenationalnews.com/resizer/v2/FILIR3Q6REUPDGBJI5AGEJSNM4.jpg?auth=9a6da230b3294993b45577fdeeac391082a5e2f9969d3115c3f7d1a2f7124b3e&smart=true&width=1200&height=630",
-      "added_at": "2026-12-30T18:55:18+02:00"
-    },
-    {
-      "title": "טראמפ: השיחות עם קובה \"טובות מאוד\"",
-      "summary": "יומיים אחרי התקיפה האמריקנית באי, טראמפ אמר שהוא רוצה \"לשחרר את קובה\" ושמזכיר המדינה רוביו מדבר עם נציגיה, בזמן שמחלקת המדינה קראה לאמריקנים שם להישאר במקום מוגן.",
-      "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30",
-      "source": "Fox News",
-      "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/12/acb8278f28f060f95e81aea478e3e634.jpg",
-      "added_at": "2026-12-30T18:55:18+02:00"
-    },
-    {
-      "title": "תרופה ניסיונית כיווצה גידולי לבלב אצל כ-61% מהחולים",
-      "summary": "בניסוי מוקדם עם 61 חולים בסרטן לבלב גרורתי, daraxonrasib ניתנה יחד עם כימותרפיה, אבל בלי קבוצת השוואה עדיין אי אפשר לקבוע שהיא מאריכה חיים.",
-      "url": "https://www.euronews.com/2026/12/30/early-clinical-trial-experimental-drug-plus-chemo-may-greatly-shrink-pancreatic-tumours",
+      "title": "הפסקת האש לשנה החדשה באוקראינה נכנסה לתוקף",
+      "summary": "ההפוגה בתיווך ארה\"ב התחילה אמש ב-23:01 ואמורה להימשך 48 שעות, ולפי הצבא האוקראיני היא חלה על כל סוגי הנשק, כולל בים השחור.",
+      "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
       "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/01/46/13/1200x675_cmsv2_8bd77d00-89af-5a60-a238-db3ab4945fcd-10014613.jpg",
-      "added_at": "2026-12-30T12:54:48+02:00"
+      "image": "https://images.euronews.com/articles/stories/10/05/33/76/1200x675_cmsv2_ba0a2e7d-7d11-59e8-96a3-9437cf4e3b72-10053376.jpg",
+      "added_at": "2026-12-31T06:54:22+02:00"
+    },
+    {
+      "title": "נשיא קובה: לא ניכנע ללחץ האמריקני",
+      "summary": "שלושה ימים אחרי התקיפה האמריקנית על מספנה בהוואנה, מיגל דיאס-קאנל דחה את הטענה שקובה שימשה בסיס למעצמות זרות, בזמן שטראמפ אומר שהשיחות בין הצדדים טובות מאוד.",
+      "url": "https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/05/31/72/1200x675_cmsv2_c1d6ac0d-0a52-515a-9d75-f45fc75c630d-10053172.jpg",
+      "added_at": "2026-12-31T06:54:22+02:00"
+    },
+    {
+      "title": "חשד: פיראטים חטפו סירת דיג מול חופי סומליה",
+      "summary": "שמונה חמושים השתלטו ביום שלישי על סירת עץ ליד חבל פונטלנד; בתשעת החודשים הראשונים של 2026 נרשמו שמונה חטיפות של פיראטים סומלים, אף שבעולם הפיראטיות ירדה.",
+      "url": "https://www.euronews.com/2026/12/30/somali-pirates-hijack-fishing-vessel-amid-resurgence-in-piracy-off-horn-of-africa",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/05/33/47/1200x675_cmsv2_e7560dee-3bf7-599b-a46b-942ed82703c7-10053347.jpg",
+      "added_at": "2026-12-31T06:54:22+02:00"
     }
   ],
   "ai_notes": [
