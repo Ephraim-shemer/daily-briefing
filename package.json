@@ -11,6 +11,8 @@
     "build": "next build"
   },
   "dependencies": {
+    "@fontsource/ibm-plex-sans-hebrew": "^6.0.1",
+    "@fontsource/suez-one": "^6.0.1",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
