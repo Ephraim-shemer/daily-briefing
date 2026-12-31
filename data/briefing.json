@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T06:54:22+02:00",
+  "last_updated": "2026-12-31T12:54:19+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-18",
@@ -124,6 +124,30 @@
   ],
   "tech_news": [
     {
+      "title": "פרצה בת 26 שנה ב-Linux מאפשרת להשתלט על המחשב",
+      "summary": "הפרצה CVE-2026-136270 נמצאת ב-glibc, ספריית בסיס של Linux, ומאפשרת בתנאים מסוימים לקבל הרשאות מנהל מלאות. חוקרים מצאו אותה בעזרת סוכני AI והדגימו אותה בין השאר על Ubuntu Desktop,‏ Debian ו-RHEL. תיקון רשמי ל-glibc יצא ב-8 בדצמבר, ומומלץ לעדכן דרך מנהל החבילות של ההפצה.",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
+      "image": "https://www.bleepstatic.com/content/hl-images/2025/10/31/Linux.jpg",
+      "added_at": "2026-12-31T12:54:19+02:00"
+    },
+    {
+      "title": "שנת שיא לגניבות קריפטו: יותר מ-10 מיליארד דולר",
+      "summary": "לפי Chainalysis, מינואר עד תחילת דצמבר נגנבו יותר מ-10 מיליארד דולר, לעומת 4.34 מיליארד בכל 2025. רוב הסכום הגיע מפריצה אחת, ל-Binance בסוף אוקטובר, שבה נגנבו כ-6.3 מיליארד דולר. ה-FBI מייחס אותה לצפון קוריאה, שמכחישה.",
+      "url": "https://dev.ua/en/news/vtraty-vid-kryptozlamiv-u-2026-rotsi-zrosly-bilsh-nizh-utrychi-do-rekordu-1798702164",
+      "source": "dev.ua",
+      "image": "https://dev.ua/storage/images/44/65/38/12/derived/b0d19866b94fb9f2013d71c05f85c1f4.webp",
+      "added_at": "2026-12-31T12:54:19+02:00"
+    },
+    {
+      "title": "ארה\"ב אוסרת הימורים על מלחמות ומוות בשוקי תחזיות",
+      "summary": "טראמפ חתם על Death Bets Act, שאוסר על שוקי תחזיות להציע הימורים על מלחמה, טרור, התנקשויות או מוות של אנשים. ברקע החוק: דיווח על הימורים של אלפי דולרים על התקיפות באיראן, שעות לפני שהתרחשו. Kalshi כבר אסרה הימורים על מלחמה, טרור והתנקשויות, ועכשיו האיסור מעוגן בחוק.",
+      "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+      "source": "Engadget",
+      "image": "https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg",
+      "added_at": "2026-12-31T12:54:19+02:00"
+    },
+    {
       "title": "דיווח: SpaceX אימנה את Grok בעזרת המודלים של Anthropic",
       "summary": "לפי ה-New York Times, במשך יותר משנה SpaceX השתמשה במודלים של Anthropic כדי לשפר את Grok, שיטה שנקראת \"זיקוק\". כש-Anthropic חסמה את הגישה, מהנדסים עקפו את זה דרך חשבונות אישיים ושירות צד שלישי. לפי הדיווח, SpaceX סגרה את הפרויקטים אחרי ש-Anthropic התלוננה, ו-Anthropic לא הגיבה בפומבי.",
       "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
@@ -162,33 +186,17 @@
       "source": "Investing.com / Reuters",
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM880XK_1200_L.jpg",
       "added_at": "2026-12-30T18:55:18+02:00"
-    },
-    {
-      "title": "הקלטה: ראש ה-AI של Meta אמר שענקיות הטק עלולות לרוקן את הכלכלה",
-      "summary": "ה-New York Times חשף דברים שאמר אלכסנדר וואנג באירוע סגור בקיץ: AI יהיה טוב מבני אדם בהקמת עסקים, וממשלות יצטרכו לחלק מחדש את העושר שייווצר. זה מסר קודר יותר מזה ש-Meta מציגה בפומבי. וואנג התנצל על הלשון שבה השתמש, וטען שהציטוטים הוצאו מהקשרם.",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
-      "added_at": "2026-12-30T18:55:18+02:00"
-    },
-    {
-      "title": "יוון חוסמת רשתות חברתיות לבני פחות מ-15 החל מ-1 בינואר",
-      "summary": "Instagram, Facebook, TikTok, YouTube Shorts ו-Snapchat Spotlight יצטרכו לזהות ולהשבית חשבונות של ילדים מתחת לגיל 15. הרשויות יבדקו כל שבועיים כמה חשבונות הושבתו. הגיל יאומת בקוד QR באפליקציה ממשלתית, בלי לחשוף פרטים אישיים.",
-      "url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/05/16/35/1200x675_cmsv2_baf0d649-e544-55e3-910a-08177255aeae-10051635.jpg",
-      "added_at": "2026-12-30T12:54:48+02:00"
-    },
-    {
-      "title": "Google: פורץ העתיק קוד של שני מודלי Gemini 4",
-      "summary": "הפריצה הייתה ב-24 וב-25 בדצמבר, לסביבת בדיקות, בעזרת פרטי גישה של עובד. נלקח קוד של Gemini 4 Hydrogen ו-Gemini 4 Carbon, ו-Alphabet דיווחה על כך לרשות ניירות הערך בארה\"ב כאירוע סייבר מהותי. לדברי Google אין סימנים לגישה לנתוני משתמשים, אבל היא לא אמרה אם נלקחו גם משקלי המודלים, שבעזרתם אפשר להריץ עותק.",
-      "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
-      "source": "TNW",
-      "image": "https://media.thenextweb.com/2026/10/blurred-google-logo-neon-dark-background.jpg",
-      "added_at": "2026-12-29T18:54:40+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "דיווח: טראמפ שוקל תקיפות חדשות באיראן, והנפט קופץ",
+      "summary": "לפי ה-New York Times ו-Axios עדיין אין החלטה סופית, אבל חבית נפט מסוג Brent כבר התייקרה ביותר מ-4.5% ועברה את רף 88 הדולר.",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341185432618-1798701695_423f88-1798703182.jpg?resize=1200%2C630&quality=80",
+      "added_at": "2026-12-31T12:54:19+02:00"
+    },
     {
       "title": "הפסקת האש לשנה החדשה באוקראינה נכנסה לתוקף",
       "summary": "ההפוגה בתיווך ארה\"ב התחילה אמש ב-23:01 ואמורה להימשך 48 שעות, ולפי הצבא האוקראיני היא חלה על כל סוגי הנשק, כולל בים השחור.",
@@ -204,21 +212,13 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/05/31/72/1200x675_cmsv2_c1d6ac0d-0a52-515a-9d75-f45fc75c630d-10053172.jpg",
       "added_at": "2026-12-31T06:54:22+02:00"
-    },
-    {
-      "title": "חשד: פיראטים חטפו סירת דיג מול חופי סומליה",
-      "summary": "שמונה חמושים השתלטו ביום שלישי על סירת עץ ליד חבל פונטלנד; בתשעת החודשים הראשונים של 2026 נרשמו שמונה חטיפות של פיראטים סומלים, אף שבעולם הפיראטיות ירדה.",
-      "url": "https://www.euronews.com/2026/12/30/somali-pirates-hijack-fishing-vessel-amid-resurgence-in-piracy-off-horn-of-africa",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/05/33/47/1200x675_cmsv2_e7560dee-3bf7-599b-a46b-942ed82703c7-10053347.jpg",
-      "added_at": "2026-12-31T06:54:22+02:00"
     }
   ],
   "ai_notes": [
     {
-      "text": "הדולר קפץ הבוקר לכ-3.34 שקלים אחרי הודעת ההתפטרות של נגיד בנק ישראל, אבל השער היציג נקבע היום על 3.327, עלייה של 0.54% בלבד מיום חמישי. המסחר דליל בסוף השנה וזה מגדיל תנודות, ולכן לא הייתי מסיק מזה עדיין על מגמה. החלטת הריבית הבאה היא ב-4 בינואר.",
-      "reason": "קפיצה חדה בדולר",
-      "added_at": "2026-12-28T12:54:32+02:00"
+      "text": "הדולר נסחר הבוקר סביב 3.35 שקלים, כמעט 1% מעל השער היציג של אתמול (3.319), במקביל לדיווחים שטראמפ שוקל לתקוף שוב באיראן ולקפיצה במחיר הנפט. אני מעריך שיש קשר, אבל עדיין אין החלטה על תקיפה, והמסחר הדליל של סוף השנה מגדיל תנודות. השער היציג של היום עוד לא פורסם.",
+      "reason": "קשר בין הדולר, הנפט ואיראן",
+      "added_at": "2026-12-31T12:54:19+02:00"
     }
   ]
 }
