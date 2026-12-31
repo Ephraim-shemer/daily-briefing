@@ -30,8 +30,8 @@ function fmtWhen(iso) {
 
 // The sky at the top follows the edition that is on screen.
 const EDITIONS = {
-  morning: "תדריך הבוקר",
-  noon: "תדריך הצהריים",
+  morning: "עדכון הבוקר",
+  noon: "עדכון הצהריים",
   evening: "עדכון הערב",
 };
 function editionOf(iso) {
