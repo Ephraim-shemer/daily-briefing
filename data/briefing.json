@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T12:54:20+02:00",
+  "last_updated": "2027-01-01T18:55:35+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-19",
@@ -124,6 +124,38 @@
   ],
   "tech_news": [
     {
+      "title": "Anthropic מתנצלת: כותרות של שיחות ב-Claude נשלחו לחברה חיצונית",
+      "summary": "מיוני 2024 עד דצמבר 2026 הועברו כותרות של שיחות ופרויקטים ל-Sift, שמזהה הונאות, ובמקרים מעטים גם נתוני מיקום מהנייד. השיחות המלאות לא הועברו. בנפרד, Claude Desktop אספה בדצמבר פרטים על המחשב אצל פחות מ-10% מהחשבונות הפרטיים, והחברה מבטיחה עכשיו ביקורת על הספקים ועל איסוף הנתונים.",
+      "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+      "source": "Unite.AI",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits.webp",
+      "added_at": "2027-01-01T18:55:35+02:00"
+    },
+    {
+      "title": "ניו יורק מחייבת חברות AI לדווח על תקלות חמורות בתוך 72 שעות",
+      "summary": "חוק RAISE נכנס היום לתוקף וחל על מפתחות המודלים הגדולים, עם הכנסות של יותר מ-500 מיליון דולר בשנה. הן חייבות גם לפרסם תוכניות בטיחות ולהגיש למדינה הערכת סיכונים בכל רבעון. הקנס מגיע למיליון דולר ליום בהפרה ראשונה ולשלושה מיליון בהפרות הבאות.",
+      "url": "https://www.yahoo.com/news/politics/articles/york-raise-act-takes-effect-155236401.html",
+      "source": "Yahoo News",
+      "image": "https://s.yimg.com/lo/mysterio/api/57c96d82f1e9a4e41557db644b6095e0a0b5226f7675ad99dabe6cf8ba2e836d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F0383bee3ce0512ad24fd8656bff46ec9.jpg",
+      "added_at": "2027-01-01T18:55:35+02:00"
+    },
+    {
+      "title": "טראמפ חתם על חוק שחוסם מכוניות וטכנולוגיית רכב מסין",
+      "summary": "החוק אוסר ברובו למכור בארה\"ב כלי רכב מסין, גם אם הורכבו במדינה אחרת אבל התוכנה או החומרה שלהם סינית. הוא חל גם על יצרניות שיותר מ-25% מהן בבעלות סינית, ומ-2030 הרף יורד ל-20%. ההגבלות יימשכו 15 שנה, וסין אמרה שהיא דוחה אותן בתוקף.",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b367e82-1798733442.jpg?resize=1920%2C1440",
+      "added_at": "2027-01-01T18:55:35+02:00"
+    },
+    {
+      "title": "Tesla חשפה את Optimus Gen 3 בסרטון: כדורגל, ספה ומיון קניות",
+      "summary": "Tesla אומרת שהרובוטים בסרטון פועלים לבד, בלי שליטה מרחוק, אבל אין לכך אישור עצמאי. הייצור הראשוני התחיל בקליפורניה, ומשלוחים לחברות אחרות צפויים רק לקראת סוף 2027. לפי Forbes, בקטעים של עבודות הבית נראה כנראה הדור הקודם.",
+      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+      "source": "Forbes",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6b369216d2cfc2e1c90ac152/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
+      "added_at": "2027-01-01T18:55:35+02:00"
+    },
+    {
       "title": "לפחות 18 בנקים באירופה הגבילו שירותים מקוונים אחרי גל מתקפות סייבר",
       "summary": "ההגבלות הוטלו בשבועיים האחרונים בשש מדינות, חלקן אחרי פריצות וחלקן כאמצעי זהירות. באיטליה, ספקית המחשוב CSE, שמשרתת 223 בנקים, השביתה שירותים עד 4 בינואר. הבנקים באירופה דיווחו השנה על 90 אירועי סייבר, פי שניים מבשנה שעברה.",
       "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
@@ -154,48 +186,16 @@
       "source": "Stock Analysis",
       "image": "https://api.stockanalysis.com/api/assets/photo/social/43722193-6e80-4efe-95a9-619978217daf.jpg",
       "added_at": "2027-01-01T06:54:20+02:00"
-    },
-    {
-      "title": "SpaceX פתחה את הבטא של Grok 5",
-      "summary": "המודל החדש זמין כרגע למנויי Ultra, וכל השאר יכולים לבקש להצטרף. במדד של Artificial Analysis הוא קיבל 60 נקודות, לעומת 34 ל-Grok 4.7. זה מקרב אותו לצמרת, נקודה מעל Gemini 4 Neon ונקודה מתחת ל-GPT-6.3 Astra, אבל חמש נקודות מתחת ל-Claude Opus 5.6.",
-      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
-      "source": "9to5Mac",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-5.png?resize=1200,628",
-      "added_at": "2027-01-01T06:54:20+02:00"
-    },
-    {
-      "title": "AI ממציא מתמטיקה שגם מומחים מוצאים מוזרה",
-      "summary": "סוכני AI של OpenAI פיתחו שיטה בשם \"גאומטריה טנזורית\", ולפי ה-New York Times היא הובילה לפתרון השערת רימן, אחת השאלות הפתוחות המפורסמות במתמטיקה. על הקרדיט לפתרון יש מחלוקת, כי גם חוקר מ-Anthropic וחוקר מסטנפורד הציגו הוכחות. המתמטיקאי ג'יימס מיינארד מאוקספורד, שהיה ספקן, אומר שהמערכות מתחילות לבנות תאוריות של ממש.",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "source": "TechCrunch",
-      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
-      "added_at": "2027-01-01T06:54:20+02:00"
-    },
-    {
-      "title": "WhatsApp תפסיק לעבוד החודש באייפונים עם iOS לא מאובטח",
-      "summary": "החסימה תתחיל בינואר, בלי תאריך מדויק, ומי שלא יעדכן לא יוכל להשתמש באפליקציה. WhatsApp לא פרסמה רשימת גרסאות, אבל לפי WABetaInfo מדובר בחלק מגרסאות iOS 15 עד 18. גם לדגמים ישנים כמו iPhone 6s ו-iPhone 8 יש עדכון אבטחה זמין.",
-      "url": "https://www.notebookcheck.net/WhatsApp-to-block-iPhones-on-outdated-iOS-How-to-check-yours.1492753.0.html",
-      "source": "Notebookcheck",
-      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/whatsapp-ios-sperre-teaser.jpg",
-      "added_at": "2027-01-01T06:54:20+02:00"
-    },
-    {
-      "title": "האקרים בונים כלי שתוקף אייפונים דרך אתרים, כדאי לעדכן",
-      "summary": "חוקרים מ-iVerify ו-Report URI חשפו את d0wnp0ur, ערכת תקיפה ל-iOS 27 שפועלת דרך אתרים שנפרצו, בלי הורדה ובלי לחיצה. היא מכוונת לגרסאות 27.0 עד 27.2.1. היא עדיין לא יציבה והחוקרים לא ראו אותה גונבת סיסמאות, אבל התוקפים משפרים אותה בקצב מהיר, וההמלצה היא לעדכן ל-iOS 27.3.1 ומעלה.",
-      "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
-      "source": "iVerify",
-      "image": "https://framerusercontent.com/images/RcUqLw0Yew1kRfos0ubb8kWyH3Y.jpg?width=1920&height=1080",
-      "added_at": "2026-12-31T18:54:33+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "איראן תארח שרי חוץ מחמש מדינות באזור",
-      "summary": "לפי משרד החוץ בטהרן, שרי החוץ של פקיסטן, טורקיה, מצרים, סעודיה וקטאר צפויים להגיע השבוע לשיחות על ביטחון האזור, בזמן שטראמפ אומר שתקיפה אמריקנית לא קרובה.",
+      "title": "איראן: ארבע מכליות נפט עלו על מוקשים סביב מצר הורמוז",
+      "summary": "כך מסר חיל הים האיראני, בלי לומר מי הניח את המוקשים, יומיים לפני ששרי החוץ של פקיסטן, טורקיה, מצרים, סעודיה וקטאר צפויים להיפגש בטהרן.",
       "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b17e8cd6ff7-1796729037_6446f7-1796734327.jpg?resize=1200%2C630&quality=80",
-      "added_at": "2027-01-01T12:54:20+02:00"
+      "added_at": "2027-01-01T18:55:35+02:00"
     },
     {
       "title": "ארה\"ב מעלה את המכס על מכוניות מקנדה ל-35%",
