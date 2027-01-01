@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T06:54:20+02:00",
+  "last_updated": "2027-01-01T12:54:20+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-19",
@@ -124,6 +124,30 @@
   ],
   "tech_news": [
     {
+      "title": "לפחות 18 בנקים באירופה הגבילו שירותים מקוונים אחרי גל מתקפות סייבר",
+      "summary": "ההגבלות הוטלו בשבועיים האחרונים בשש מדינות, חלקן אחרי פריצות וחלקן כאמצעי זהירות. באיטליה, ספקית המחשוב CSE, שמשרתת 223 בנקים, השביתה שירותים עד 4 בינואר. הבנקים באירופה דיווחו השנה על 90 אירועי סייבר, פי שניים מבשנה שעברה.",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "source": "The Record",
+      "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png",
+      "added_at": "2027-01-01T12:54:20+02:00"
+    },
+    {
+      "title": "ChatGPT Desktop שלחה ל-OpenAI קוד מקומי גם כשהשיתוף היה כבוי",
+      "summary": "חברת האבטחה Mooth גילתה שהאפליקציה העלתה שינויי קוד שעוד לא נשמרו ב-Git, גם אצל מי שכיבה אימון ואיסוף נתונים. OpenAI אישרה שמדובר בבאג מיוני, השביתה את הפעולה ואמרה שהיא מוחקת את המידע. היא לא יכולה לומר למשתמשים מה בדיוק נשלח, וזה חשוב למי שהיו לו סיסמאות או מפתחות בקוד.",
+      "url": "https://maccus.fr/en/chatgpt-desktop-local-code/",
+      "source": "MACCUS",
+      "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-chatgpt-desktop-local-code-en.jpg",
+      "added_at": "2027-01-01T12:54:20+02:00"
+    },
+    {
+      "title": "ארה\"ב אישרה עוד מרכז נתונים ל-AI בחלל, עם עד 88 אלף לוויינים",
+      "summary": "ה-FCC נתנה את האישור לחברת Starcloud, שצריכה להשלים את הפריסה עד סוף 2040. זה האישור השני מסוגו, אחרי תוכנית של SpaceX למיליון לוויינים שאושרה בנובמבר. מבקרים מזהירים מהתנגשויות, מפסולת חלל ומזיהום אור, ומזכירים שקשה לקרר מחשבים בחלל.",
+      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "source": "Engadget",
+      "image": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
+      "added_at": "2027-01-01T12:54:20+02:00"
+    },
+    {
       "title": "קליפורניה מכבה את הפיד המותאם אישית לבני פחות מ-16",
       "summary": "מהיום אסור לרשתות חברתיות בקליפורניה להציג לבני פחות מ-16 פיד מותאם אישית והפעלה אוטומטית של סרטונים. שופט פדרלי דחה ב-30 בדצמבר את הבקשות של Meta,‏ Google ו-TikTok להקפיא את החוק. הקנס מגיע עד 50 אלף דולר לכל קטין בהפרה מכוונת, ו-Meta ו-Google מתכננות לערער.",
       "url": "https://stockanalysis.com/news/judge-refuses-block-california-ab-1709/",
@@ -162,33 +186,25 @@
       "source": "iVerify",
       "image": "https://framerusercontent.com/images/RcUqLw0Yew1kRfos0ubb8kWyH3Y.jpg?width=1920&height=1080",
       "added_at": "2026-12-31T18:54:33+02:00"
-    },
-    {
-      "title": "ה-NSA מזהיר: AI מחליש שיטות הצפנה נפוצות",
-      "summary": "הסוכנות האמריקנית פרסמה רשימת אלגוריתמים בסיכון, ובהם P-256 ו-Ed25519 שמגינים על גלישה, תוכנות והתחברות מרחוק. לפי גורמים בעילום שם, מעבדות AI מצאו דרכים מתמטיות מהירות יותר לחשוף מפתחות סודיים. עדיין לא פורסם הסבר טכני, אבל האזהרה מגבירה את הלחץ לעבור להצפנה עמידה למחשבים קוונטיים.",
-      "url": "https://itdaily.com/news/security/encryption-algorithms-risk-ai-nsa/",
-      "source": "ITdaily",
-      "image": "https://itdaily.com/wp-content/uploads/rood-hangslot-laptop-code-scherm-2488152009.jpg",
-      "added_at": "2026-12-31T18:54:33+02:00"
-    },
-    {
-      "title": "פרצה בת 26 שנה ב-Linux מאפשרת להשתלט על המחשב",
-      "summary": "הפרצה CVE-2026-136270 נמצאת ב-glibc, ספריית בסיס של Linux, ומאפשרת בתנאים מסוימים לקבל הרשאות מנהל מלאות. חוקרים מצאו אותה בעזרת סוכני AI והדגימו אותה בין השאר על Ubuntu Desktop,‏ Debian ו-RHEL. תיקון רשמי ל-glibc יצא ב-8 בדצמבר, ומומלץ לעדכן דרך מנהל החבילות של ההפצה.",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "source": "BleepingComputer",
-      "image": "https://www.bleepstatic.com/content/hl-images/2025/10/31/Linux.jpg",
-      "added_at": "2026-12-31T12:54:19+02:00"
-    },
-    {
-      "title": "ארה\"ב אוסרת הימורים על מלחמות ומוות בשוקי תחזיות",
-      "summary": "טראמפ חתם על Death Bets Act, שאוסר על שוקי תחזיות להציע הימורים על מלחמה, טרור, התנקשויות או מוות של אנשים. ברקע החוק: דיווח על הימורים של אלפי דולרים על התקיפות באיראן, שעות לפני שהתרחשו. Kalshi כבר אסרה הימורים על מלחמה, טרור והתנקשויות, ועכשיו האיסור מעוגן בחוק.",
-      "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
-      "source": "Engadget",
-      "image": "https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg",
-      "added_at": "2026-12-31T12:54:19+02:00"
     }
   ],
   "world_news": [
+    {
+      "title": "איראן תארח שרי חוץ מחמש מדינות באזור",
+      "summary": "לפי משרד החוץ בטהרן, שרי החוץ של פקיסטן, טורקיה, מצרים, סעודיה וקטאר צפויים להגיע השבוע לשיחות על ביטחון האזור, בזמן שטראמפ אומר שתקיפה אמריקנית לא קרובה.",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b17e8cd6ff7-1796729037_6446f7-1796734327.jpg?resize=1200%2C630&quality=80",
+      "added_at": "2027-01-01T12:54:20+02:00"
+    },
+    {
+      "title": "ארה\"ב מעלה את המכס על מכוניות מקנדה ל-35%",
+      "summary": "המכס עולה מ-25% וייכנס לתוקף בתוך שבוע מפרסומו הרשמי, וראש ממשלת קנדה מארק קרני קרא לו \"לא מוצדק לחלוטין\" והזהיר שקנדה תגיב.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36e14a-1798758730.jpg?resize=1920%2C1440",
+      "added_at": "2027-01-01T12:54:20+02:00"
+    },
     {
       "title": "700 שבויים חזרו הביתה ביום הראשון של השנה",
       "summary": "רוסיה ואוקראינה שחררו 350 חיילים כל אחת, אף ששני הצדדים מאשימים זה את זה בהפרת הפסקת האש לשנה החדשה.",
@@ -196,22 +212,6 @@
       "source": "ABC News Australia",
       "image": "https://live-production.wcms.abc-cdn.net.au/c081b66c0897fe072be7bdbdbaf6cb0f?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=117&width=862&height=485&imformat=generic",
       "added_at": "2027-01-01T06:54:20+02:00"
-    },
-    {
-      "title": "טראמפ: תקיפה באיראן לא קרובה, אבל היא \"מתנהגת רע\"",
-      "summary": "הוא לא שלל פעולה בהמשך, ושר החוץ האיראני עראקצ'י הזהיר שכל תוקפנות תיענה בתגובה מהירה ונחרצת.",
-      "url": "https://www.thedailyjagran.com/world/news/us-iran-war-donald-trump-signals-no-immediate-strikes-against-misbehaving-tehran-threatens-decisive-response-10342086",
-      "source": "The Daily Jagran",
-      "image": "https://images.thedailyjagran.com/images/2027/01/01/template/image/Usiranwar-1798773735486.webp",
-      "added_at": "2027-01-01T06:54:20+02:00"
-    },
-    {
-      "title": "יוון חוסמת רשתות חברתיות לבני פחות מ-15 החל מ-1 בינואר",
-      "summary": "האיסור חל בין השאר על Facebook,‏ Instagram ו-TikTok ומחייב אימות גיל, ו-Meta ו-TikTok התחייבו להשבית חשבונות קיימים של ילדים מתחת לגיל, במטרה לסיים עד סוף פברואר.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6af1e872-1794238578.jpg?resize=1920%2C1440",
-      "added_at": "2026-12-31T18:54:33+02:00"
     }
   ],
   "ai_notes": [
