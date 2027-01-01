@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T18:54:33+02:00",
+  "last_updated": "2027-01-01T06:54:20+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-19",
@@ -124,6 +124,38 @@
   ],
   "tech_news": [
     {
+      "title": "קליפורניה מכבה את הפיד המותאם אישית לבני פחות מ-16",
+      "summary": "מהיום אסור לרשתות חברתיות בקליפורניה להציג לבני פחות מ-16 פיד מותאם אישית והפעלה אוטומטית של סרטונים. שופט פדרלי דחה ב-30 בדצמבר את הבקשות של Meta,‏ Google ו-TikTok להקפיא את החוק. הקנס מגיע עד 50 אלף דולר לכל קטין בהפרה מכוונת, ו-Meta ו-Google מתכננות לערער.",
+      "url": "https://stockanalysis.com/news/judge-refuses-block-california-ab-1709/",
+      "source": "Stock Analysis",
+      "image": "https://api.stockanalysis.com/api/assets/photo/social/43722193-6e80-4efe-95a9-619978217daf.jpg",
+      "added_at": "2027-01-01T06:54:20+02:00"
+    },
+    {
+      "title": "SpaceX פתחה את הבטא של Grok 5",
+      "summary": "המודל החדש זמין כרגע למנויי Ultra, וכל השאר יכולים לבקש להצטרף. במדד של Artificial Analysis הוא קיבל 60 נקודות, לעומת 34 ל-Grok 4.7. זה מקרב אותו לצמרת, נקודה מעל Gemini 4 Neon ונקודה מתחת ל-GPT-6.3 Astra, אבל חמש נקודות מתחת ל-Claude Opus 5.6.",
+      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+      "source": "9to5Mac",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-5.png?resize=1200,628",
+      "added_at": "2027-01-01T06:54:20+02:00"
+    },
+    {
+      "title": "AI ממציא מתמטיקה שגם מומחים מוצאים מוזרה",
+      "summary": "סוכני AI של OpenAI פיתחו שיטה בשם \"גאומטריה טנזורית\", ולפי ה-New York Times היא הובילה לפתרון השערת רימן, אחת השאלות הפתוחות המפורסמות במתמטיקה. על הקרדיט לפתרון יש מחלוקת, כי גם חוקר מ-Anthropic וחוקר מסטנפורד הציגו הוכחות. המתמטיקאי ג'יימס מיינארד מאוקספורד, שהיה ספקן, אומר שהמערכות מתחילות לבנות תאוריות של ממש.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "added_at": "2027-01-01T06:54:20+02:00"
+    },
+    {
+      "title": "WhatsApp תפסיק לעבוד החודש באייפונים עם iOS לא מאובטח",
+      "summary": "החסימה תתחיל בינואר, בלי תאריך מדויק, ומי שלא יעדכן לא יוכל להשתמש באפליקציה. WhatsApp לא פרסמה רשימת גרסאות, אבל לפי WABetaInfo מדובר בחלק מגרסאות iOS 15 עד 18. גם לדגמים ישנים כמו iPhone 6s ו-iPhone 8 יש עדכון אבטחה זמין.",
+      "url": "https://www.notebookcheck.net/WhatsApp-to-block-iPhones-on-outdated-iOS-How-to-check-yours.1492753.0.html",
+      "source": "Notebookcheck",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/whatsapp-ios-sperre-teaser.jpg",
+      "added_at": "2027-01-01T06:54:20+02:00"
+    },
+    {
       "title": "האקרים בונים כלי שתוקף אייפונים דרך אתרים, כדאי לעדכן",
       "summary": "חוקרים מ-iVerify ו-Report URI חשפו את d0wnp0ur, ערכת תקיפה ל-iOS 27 שפועלת דרך אתרים שנפרצו, בלי הורדה ובלי לחיצה. היא מכוונת לגרסאות 27.0 עד 27.2.1. היא עדיין לא יציבה והחוקרים לא ראו אותה גונבת סיסמאות, אבל התוקפים משפרים אותה בקצב מהיר, וההמלצה היא לעדכן ל-iOS 27.3.1 ומעלה.",
       "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
@@ -148,70 +180,38 @@
       "added_at": "2026-12-31T12:54:19+02:00"
     },
     {
-      "title": "שנת שיא לגניבות קריפטו: יותר מ-10 מיליארד דולר",
-      "summary": "לפי Chainalysis, מינואר עד תחילת דצמבר נגנבו יותר מ-10 מיליארד דולר, לעומת 4.34 מיליארד בכל 2025. רוב הסכום הגיע מפריצה אחת, ל-Binance בסוף אוקטובר, שבה נגנבו כ-6.3 מיליארד דולר. ה-FBI מייחס אותה לצפון קוריאה, שמכחישה.",
-      "url": "https://dev.ua/en/news/vtraty-vid-kryptozlamiv-u-2026-rotsi-zrosly-bilsh-nizh-utrychi-do-rekordu-1798702164",
-      "source": "dev.ua",
-      "image": "https://dev.ua/storage/images/44/65/38/12/derived/b0d19866b94fb9f2013d71c05f85c1f4.webp",
-      "added_at": "2026-12-31T12:54:19+02:00"
-    },
-    {
       "title": "ארה\"ב אוסרת הימורים על מלחמות ומוות בשוקי תחזיות",
       "summary": "טראמפ חתם על Death Bets Act, שאוסר על שוקי תחזיות להציע הימורים על מלחמה, טרור, התנקשויות או מוות של אנשים. ברקע החוק: דיווח על הימורים של אלפי דולרים על התקיפות באיראן, שעות לפני שהתרחשו. Kalshi כבר אסרה הימורים על מלחמה, טרור והתנקשויות, ועכשיו האיסור מעוגן בחוק.",
       "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
       "source": "Engadget",
       "image": "https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg",
       "added_at": "2026-12-31T12:54:19+02:00"
-    },
-    {
-      "title": "דיווח: SpaceX אימנה את Grok בעזרת המודלים של Anthropic",
-      "summary": "לפי ה-New York Times, במשך יותר משנה SpaceX השתמשה במודלים של Anthropic כדי לשפר את Grok, שיטה שנקראת \"זיקוק\". כש-Anthropic חסמה את הגישה, מהנדסים עקפו את זה דרך חשבונות אישיים ושירות צד שלישי. לפי הדיווח, SpaceX סגרה את הפרויקטים אחרי ש-Anthropic התלוננה, ו-Anthropic לא הגיבה בפומבי.",
-      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "source": "Engadget",
-      "image": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
-      "added_at": "2026-12-31T06:54:22+02:00"
-    },
-    {
-      "title": "Snap תשלם לפחות 350 מיליון דולר בהסדר על פגיעה בבני נוער",
-      "summary": "ההסדר עם 39 תובעים כלליים בארה\"ב סוגר חקירה של כמעט שלוש שנים על עיצוב ממכר וחשיפת קטינים לסכנות. Snapchat תוסיף לבני 13 עד 17 מגבלות זמן יומיות, תגביל את השימוש בלילה ותשלח פחות התראות בשעות הלימודים. השינויים יחולו בארה\"ב אחרי אישור בית המשפט.",
-      "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
-      "source": "Engadget",
-      "image": "https://www.engadget.com/img/gallery/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/l-intro-1798651003.jpg",
-      "added_at": "2026-12-31T06:54:22+02:00"
-    },
-    {
-      "title": "כלי AI מאוקספורד מזהה סיכון להתקף לב שנים מראש",
-      "summary": "הכלי מחפש סימני דלקת בשומן שסביב עורקי הלב בסריקות CT רגילות, בלי חומר ניגוד ובלי קרינה נוספת. במחקר על 19,110 מטופלים, יותר ממחצית מהתקפי הלב והאירועים החמורים האחרים היו אצל אנשים עם מעט סידן בעורקים או בלי סידן בכלל, המדד שבודקים היום. צריך עוד מחקר לפני שאפשר יהיה לסרוק כך אנשים בלי תסמינים.",
-      "url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/05/31/02/1200x675_cmsv2_4eab7b41-0422-5044-9dd9-c310b3cf9bd1-10053102.jpg",
-      "added_at": "2026-12-31T06:54:22+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "יוון חוסמת רשתות חברתיות לבני פחות מ-15 החל ממחר",
+      "title": "700 שבויים חזרו הביתה ביום הראשון של השנה",
+      "summary": "רוסיה ואוקראינה שחררו 350 חיילים כל אחת, אף ששני הצדדים מאשימים זה את זה בהפרת הפסקת האש לשנה החדשה.",
+      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+      "source": "ABC News Australia",
+      "image": "https://live-production.wcms.abc-cdn.net.au/c081b66c0897fe072be7bdbdbaf6cb0f?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=117&width=862&height=485&imformat=generic",
+      "added_at": "2027-01-01T06:54:20+02:00"
+    },
+    {
+      "title": "טראמפ: תקיפה באיראן לא קרובה, אבל היא \"מתנהגת רע\"",
+      "summary": "הוא לא שלל פעולה בהמשך, ושר החוץ האיראני עראקצ'י הזהיר שכל תוקפנות תיענה בתגובה מהירה ונחרצת.",
+      "url": "https://www.thedailyjagran.com/world/news/us-iran-war-donald-trump-signals-no-immediate-strikes-against-misbehaving-tehran-threatens-decisive-response-10342086",
+      "source": "The Daily Jagran",
+      "image": "https://images.thedailyjagran.com/images/2027/01/01/template/image/Usiranwar-1798773735486.webp",
+      "added_at": "2027-01-01T06:54:20+02:00"
+    },
+    {
+      "title": "יוון חוסמת רשתות חברתיות לבני פחות מ-15 החל מ-1 בינואר",
       "summary": "האיסור חל בין השאר על Facebook,‏ Instagram ו-TikTok ומחייב אימות גיל, ו-Meta ו-TikTok התחייבו להשבית חשבונות קיימים של ילדים מתחת לגיל, במטרה לסיים עד סוף פברואר.",
       "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1",
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6af1e872-1794238578.jpg?resize=1920%2C1440",
       "added_at": "2026-12-31T18:54:33+02:00"
-    },
-    {
-      "title": "דיווח: טראמפ שוקל תקיפות חדשות באיראן, והנפט קופץ",
-      "summary": "לפי ה-New York Times ו-Axios עדיין אין החלטה סופית, אבל חבית נפט מסוג Brent כבר התייקרה ביותר מ-4.5% ועברה את רף 88 הדולר.",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341185432618-1798701695_423f88-1798703182.jpg?resize=1200%2C630&quality=80",
-      "added_at": "2026-12-31T12:54:19+02:00"
-    },
-    {
-      "title": "הפסקת האש לשנה החדשה באוקראינה נכנסה לתוקף",
-      "summary": "ההפוגה בתיווך ארה\"ב התחילה אמש ב-23:01 ואמורה להימשך 48 שעות, ולפי הצבא האוקראיני היא חלה על כל סוגי הנשק, כולל בים השחור.",
-      "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
-      "source": "Euronews",
-      "image": "https://images.euronews.com/articles/stories/10/05/33/76/1200x675_cmsv2_ba0a2e7d-7d11-59e8-96a3-9437cf4e3b72-10053376.jpg",
-      "added_at": "2026-12-31T06:54:22+02:00"
     }
   ],
   "ai_notes": [
