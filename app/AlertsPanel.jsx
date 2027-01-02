@@ -160,7 +160,7 @@ export default function AlertsPanel({ demo }) {
           הלוח הזה הוא לא תחליף להתרעות הרשמיות, ויכול לאחר או לפספס. השאר את אפליקציית פיקוד העורף פעילה, וצא מהמרחב המוגן רק לפי ההנחיות שלהם.{" "}
           <a href="https://www.oref.org.il/" target="_blank" rel="noopener noreferrer">לאתר פיקוד העורף</a>
         </p>
-        <p className="alerts-note">המידע של פיקוד העורף מגיע דרך הפיד של ynet.</p>
+        <p className="alerts-note">הלוח שקט: בזמן אזעקה הוא לא משמיע צליל ולא שולח התראה מהמחשב. המידע של פיקוד העורף מגיע דרך הפיד של ynet.</p>
       </div>
     </aside>
   );

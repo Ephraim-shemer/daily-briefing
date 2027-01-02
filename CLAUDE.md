@@ -81,6 +81,7 @@
 - `npm run build` בונה לתיקייה `out/`. ה-workflow ב-`.github/workflows/deploy.yml` מגדיר `NEXT_PUBLIC_BASE_PATH=/daily-briefing` עבור GitHub Pages.
 - האזעקות החיות מגיעות מהפיד של ynet (`source-alerts.ynet.co.il`, JSONP), בלי מפתח. זה לא שירות מתועד, והוא יכול להשתנות בלי הודעה. הקוד שלו רץ ב-iframe מבודד (`app/useAlerts.js`). לאתר פיקוד העורף עצמו אין גישה ישירה מדפדפן של אתר אחר.
 - כלל בטיחות: הלוח כותב "לא התקבלו אזעקות" רק כשיש תשובה טרייה מהשרת. אל תשנה את זה.
+- הלוח שקט לפי בקשת בעל האתר: בזמן אזעקה אין צליל, אין התראות דפדפן ואין חלונות קופצים. אל תוסיף כאלה.
 - `?demo=alerts` בסוף הכתובת מציג את מצב החירום עם אזעקות לדוגמה, גם כשאין חירום.
 - `public/places.json` (יישובים, אזורים ומיקום במפה) נוצר מ-[pikud-haoref-api](https://github.com/eladnava/pikud-haoref-api), ברישיון Apache-2.0.
 - האתר טוען את `data/briefing.json` בזמן ריצה (ה-build מעתיק אותו ל-`public/data/`), ושומר ב-`localStorage` את `last_visit` בשביל באנר "מאז הביקור האחרון" ותגיות "חדש".
