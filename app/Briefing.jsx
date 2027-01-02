@@ -167,7 +167,7 @@ export default function Briefing() {
   useEffect(() => {
     const root = document.documentElement;
     if (emergency.on) root.dataset.mode = "emergency"; else delete root.dataset.mode;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", emergency.on ? "#13243f" : "#d3ebf8");
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", emergency.on ? "#1a0407" : "#d3ebf8");
   }, [emergency.on]);
 
   const toggleEmergency = (ev) => {
