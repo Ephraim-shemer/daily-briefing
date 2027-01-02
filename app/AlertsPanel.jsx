@@ -12,19 +12,16 @@ const clock = (t) => new Date(t).toLocaleTimeString("he-IL", { timeZone: TZ, hou
 const inPlaces = (n) => (n === 1 ? "ביישוב אחד" : `ב-${n} יישובים`);
 
 function headline(status, sirens, early) {
-  if (status === "nokey") return "האזעקות עוד לא מחוברות";
-  if (status === "denied") return "שירות האזעקות דחה את החיבור";
   if (status === "connecting") return "מתחבר לאזעקות…";
   if (status === "offline") return "אין חיבור לאזעקות";
   if (sirens) return `אזעקות ${inPlaces(sirens)}`;
   if (early) return `התרעה מוקדמת ${inPlaces(early)}`;
-  return "אין אזעקות פעילות";
+  return "לא התקבלו אזעקות";
 }
 
-function detail(status, lastSync) {
-  if (status === "nokey") return "חסר מפתח לשירות ההתרעות, אז אי אפשר לדעת מכאן אם יש אזעקה.";
+function detail(status, since, lastSync, active) {
   if (status === "connecting") return "עוד לא ידוע אם יש אזעקות.";
-  if (status === "live") return lastSync ? `מחובר. נבדק ב-${clock(lastSync)}` : "";
+  if (status === "live") return active ? "ב-10 הדקות האחרונות" : `מחובר ועוקב מאז ${clock(since)}`;
   const last = lastSync ? ` המידע האחרון הוא מ-${clock(lastSync)}.` : "";
   return `ייתכן שיש אזעקות שלא מופיעות כאן.${last}`;
 }
@@ -48,7 +45,7 @@ function Country({ places, entries }) {
 }
 
 export default function AlertsPanel({ demo }) {
-  const { entries, history, status, lastSync } = useAlerts({ enabled: true, demo });
+  const { entries, status, since, lastSync } = useAlerts({ demo });
   const [geo, setGeo] = useState(null);
   const [open, setOpen] = useState(false); // small screens only
 
@@ -73,7 +70,7 @@ export default function AlertsPanel({ demo }) {
         <div role="status">
           {demo && <p className="demo">הדגמה, אלה לא אזעקות אמיתיות</p>}
           <h2>{headline(status, sirens, early)}</h2>
-          <p>{detail(status, lastSync)}</p>
+          <p>{detail(status, since, lastSync, sirens + early > 0)}</p>
         </div>
         <button type="button" className="alerts-toggle" aria-expanded={open} aria-controls="alerts-body"
           onClick={() => setOpen(!open)}>{open ? "סגור" : "פרטים"}</button>
@@ -86,7 +83,7 @@ export default function AlertsPanel({ demo }) {
             {groups.map((g) => (
               <section key={g.type} className={g.type === EARLY ? "early" : ""}>
                 <h3>{g.label}</h3>
-                {g.at && <p className="at">{clock(g.at)}</p>}
+                <p className="at">{clock(g.at)}{g.text && `, ${g.text}`}</p>
                 <dl>
                   {g.zones.map((z) => (
                     <div key={z.zone}><dt>{z.zone}</dt><dd>{z.cities.map((c, i) => [i ? " " : "", <span key={c}>{c}{i < z.cities.length - 1 ? "," : ""}</span>])}</dd></div>
@@ -94,31 +91,15 @@ export default function AlertsPanel({ demo }) {
                 </dl>
               </section>
             ))}
-            {!groups.length && live && <p className="calm">כשתהיה אזעקה, היישובים יופיעו כאן ויידלקו במפה.</p>}
+            {!groups.length && live && <p className="calm">כשתהיה אזעקה, היישובים יופיעו כאן ויידלקו במפה. אזעקות מלפני שפתחת את הלוח לא מופיעות.</p>}
           </div>
         </div>
 
-        {history && history.length > 0 && (
-          <section className="alerts-past">
-            <h3>ב-24 השעות האחרונות</h3>
-            <ul>
-              {history.slice(0, 12).map((h) => (
-                <li key={h.type + h.at}>
-                  <time>{clock(h.at)}</time>
-                  <div><b>{h.label}</b>
-                    <p>{h.zones.slice(0, 4).join(", ")}{h.zones.length > 4 ? ` ועוד ${h.zones.length - 4} אזורים` : ""}</p>
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-
         <p className="alerts-note">
-          הלוח הזה הוא לא תחליף להתרעות הרשמיות, ויכול לאחר או לפספס. השאר את אפליקציית פיקוד העורף פעילה.{" "}
+          הלוח הזה הוא לא תחליף להתרעות הרשמיות, ויכול לאחר או לפספס. השאר את אפליקציית פיקוד העורף פעילה, וצא מהמרחב המוגן רק לפי ההנחיות שלהם.{" "}
           <a href="https://www.oref.org.il/" target="_blank" rel="noopener noreferrer">לאתר פיקוד העורף</a>
         </p>
-        <p className="alerts-note">המידע מגיע מ-<a href="https://docs.siren.co.il/" target="_blank" rel="noopener noreferrer">Siren</a>, שירות עצמאי ולא רשמי.</p>
+        <p className="alerts-note">המידע של פיקוד העורף מגיע דרך הפיד של ynet.</p>
       </div>
     </aside>
   );

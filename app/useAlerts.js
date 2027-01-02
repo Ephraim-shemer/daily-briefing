@@ -1,140 +1,100 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
-import { applyEvents, applySnapshot, emptyState, summarizeHistory } from "./alerts";
+import { useEffect, useState } from "react";
+import { applyFeed, readFeed } from "./alerts";
 
-// Siren (docs.siren.co.il) relays Home Front Command alerts. The key is a
-// "public" one: made for browsers and locked to this site's hostname.
-const API = process.env.NEXT_PUBLIC_SIREN_URL || "https://api.siren.co.il";
-const KEY = process.env.NEXT_PUBLIC_SIREN_KEY || "";
+// ynet republishes the Home Front Command alerts as a script (JSONP), which any
+// site can read without a key. It is not a documented service.
+const FEED = process.env.NEXT_PUBLIC_ALERTS_FEED
+  || "https://source-alerts.ynet.co.il/alertsRss/YnetPicodeHaorefAlertFiles.js";
+const EVERY_MS = 3000;
+// An answer older than this is never presented as the current situation.
+const STALE_MS = 15e3;
 
-// Without a push connection the snapshot is polled faster. Data older than
-// `stale` is never presented as the current situation.
-const PACE = {
-  push: { every: 60e3, stale: 100e3 },
-  poll: { every: 10e3, stale: 30e3 },
-};
+// The script is someone else's code, so it runs in a sandboxed frame that can
+// only hand us data and cannot touch the page.
+const frameHtml = `<script>
+  var busy = 0;
+  function send(m) { parent.postMessage(m, "*"); }
+  window.jsonCallback = function (d) { send({ feed: JSON.stringify(d) }); };
+  function poll() {
+    if (busy && Date.now() - busy < 8000) return;
+    busy = Date.now();
+    var s = document.createElement("script");
+    s.src = ${JSON.stringify(FEED)} + "?callback=jsonCallback&_=" + Date.now();
+    s.onload = s.onerror = function () { busy = 0; s.remove(); };
+    document.head.appendChild(s);
+  }
+  addEventListener("message", poll);
+</script>`;
 
 const DEMO_CITIES = ["תל אביב - מרכז העיר", "תל אביב - מזרח", "רמת גן - מזרח", "רמת גן - מערב", "גבעתיים", "בני ברק", "חולון", "בת ים", "אזור", "הרצליה - מערב", "רמת השרון", "חיפה - מערב", "חיפה - כרמל, הדר ועיר תחתית", "נשר", "טירת כרמל"];
 
-// status: "nokey" | "denied" | "connecting" | "live" | "offline"
-export default function useAlerts({ enabled, demo }) {
+// status: "connecting" | "live" | "offline". `since` is when unbroken coverage
+// began: alerts before it may have been missed.
+export default function useAlerts({ demo }) {
   const [entries, setEntries] = useState(() => new Map());
-  const [history, setHistory] = useState(null);
   const [status, setStatus] = useState("connecting");
+  const [since, setSince] = useState(null);
   const [lastSync, setLastSync] = useState(null);
-  const state = useRef(emptyState());
 
   useEffect(() => {
-    if (!enabled) return;
-    state.current = emptyState();
     setEntries(new Map());
-    setHistory(null);
-    setLastSync(null);
-    const commit = (next) => { state.current = next; setEntries(next.entries); };
+    const startedAt = Date.now();
 
     if (demo) {
       setStatus("live");
-      setLastSync(Date.now());
-      const push = (type, cities) => commit(applyEvents(state.current, [{ type, cities }], Date.now()).state);
+      setSince(startedAt);
+      setLastSync(startedAt);
+      const push = (type, text, cities) => setEntries((e) =>
+        applyFeed(e, cities.map((city) => ({ city, type, text })), Date.now()));
       const timers = [
-        setTimeout(() => push("newsFlash", ["ירושלים - מערב", "ירושלים - מרכז", "ירושלים - דרום"]), 2500),
-        setTimeout(() => push("missiles", DEMO_CITIES), 5000),
+        setTimeout(() => push("early", "", ["ירושלים - מערב", "ירושלים - מרכז", "ירושלים - דרום"]), 2500),
+        setTimeout(() => push("missiles", "היכנסו למרחב המוגן", DEMO_CITIES), 5000),
       ];
       return () => timers.forEach(clearTimeout);
     }
-    if (!KEY) { setStatus("nokey"); return; }
 
-    setStatus("connecting");
-    let stopped = false, socket = null, syncing = false, again = false;
-    let synced = 0, tried = 0, blockedUntil = 0, denied = false;
-    const startedAt = Date.now();
-    const pace = () => (socket?.connected ? PACE.push : PACE.poll);
+    let last = 0;
+    const frame = document.createElement("iframe");
+    frame.setAttribute("sandbox", "allow-scripts");
+    frame.setAttribute("aria-hidden", "true");
+    frame.style.display = "none";
+    frame.srcdoc = frameHtml;
+    const poll = () => frame.contentWindow?.postMessage("poll", "*");
+    frame.onload = poll;
 
-    const get = async (path) => {
-      const r = await fetch(API + path, {
-        headers: { "X-API-Key": KEY }, cache: "no-store", signal: AbortSignal.timeout(8000),
-      });
-      if (r.status === 429) blockedUntil = Date.now() + 1000 * (Number(r.headers.get("Retry-After")) || 60);
-      denied = r.status === 401 || r.status === 403;
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    };
-
-    const refreshStatus = () => {
-      if (stopped) return;
+    const onMessage = (e) => {
+      if (e.source !== frame.contentWindow || typeof e.data?.feed !== "string") return;
+      let items = null;
+      try { items = readFeed(JSON.parse(e.data.feed)); } catch { /* treated as no answer */ }
+      if (!items) return;
       const now = Date.now();
-      if (synced && now - synced < pace().stale) setStatus("live");
-      else if (denied) setStatus("denied");
-      else if (!synced && now - startedAt < 12e3) setStatus("connecting");
-      else setStatus("offline");
+      if (now - last > STALE_MS) setSince(now);
+      last = now;
+      setLastSync(now);
+      setEntries((cur) => applyFeed(cur, items, now));
+      setStatus("live");
     };
-
-    const sync = async () => {
-      if (syncing) { again = true; return; }
-      if (Date.now() < blockedUntil) return;
-      syncing = true;
-      const requestedAt = (tried = Date.now());
-      try {
-        const snapshot = await get("/active");
-        if (!snapshot || typeof snapshot !== "object" || Array.isArray(snapshot)) throw new Error("bad snapshot");
-        if (stopped) return;
-        commit(applySnapshot(state.current, snapshot, requestedAt, Date.now()));
-        synced = requestedAt;
-        setLastSync(synced);
-      } catch { /* the age of the last good snapshot drives the status */ } finally {
-        syncing = false;
-        refreshStatus();
-        if (again && !stopped) { again = false; sync(); }
-      }
+    const check = () => {
+      if (Date.now() - (last || startedAt) > STALE_MS) setStatus("offline");
     };
+    // Browsers slow down hidden tabs, so check at once when the reader returns.
+    const onWake = () => { if (document.visibilityState === "visible") { check(); poll(); } };
 
-    const loadHistory = async () => {
-      try {
-        const since = new Date(Date.now() - 864e5).toISOString();
-        const body = await get(`/stats/history?limit=100&startDate=${encodeURIComponent(since)}`);
-        if (!stopped) setHistory(summarizeHistory(body.data));
-      } catch { /* optional section */ }
-    };
-
-    sync().then(() => { if (!stopped) loadHistory(); });
-    const tick = setInterval(() => {
-      if (Date.now() - tried >= pace().every) sync();
-      refreshStatus();
-    }, 2000);
-    const historyTimer = setInterval(loadHistory, 3e5);
-    // Timers are throttled in background tabs, so check again on return.
-    const onWake = () => { if (document.visibilityState === "visible") { refreshStatus(); sync(); } };
+    window.addEventListener("message", onMessage);
     document.addEventListener("visibilitychange", onWake);
     window.addEventListener("online", onWake);
-
-    let retry;
-    import("socket.io-client").then(({ io }) => {
-      if (stopped) return;
-      socket = io(API, { auth: { apiKey: KEY }, reconnectionDelay: 2000, reconnectionDelayMax: 15000 });
-      socket.on("connect", sync); // there is no replay, so fill any gap
-      socket.on("alert", (alerts) => {
-        const r = applyEvents(state.current, alerts, Date.now());
-        commit(r.state);
-        if (r.needsSync) sync();
-      });
-      // The library does not retry by itself when the server turned us away.
-      const reconnect = () => {
-        clearTimeout(retry);
-        if (!stopped && !socket.active) retry = setTimeout(() => socket.connect(), 20e3);
-      };
-      socket.on("connect_error", reconnect);
-      socket.on("disconnect", () => { reconnect(); sync(); });
-    }).catch(() => { /* polling still covers us */ });
-
+    document.body.appendChild(frame);
+    const timer = setInterval(() => { check(); poll(); }, EVERY_MS);
     return () => {
-      stopped = true;
-      clearInterval(tick); clearInterval(historyTimer); clearTimeout(retry);
+      clearInterval(timer);
+      window.removeEventListener("message", onMessage);
       document.removeEventListener("visibilitychange", onWake);
       window.removeEventListener("online", onWake);
-      socket?.disconnect();
+      frame.remove();
     };
-  }, [enabled, demo]);
+  }, [demo]);
 
-  return { entries, history, status, lastSync };
+  return { entries, status, since, lastSync };
 }

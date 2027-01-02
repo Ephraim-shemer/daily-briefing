@@ -28,9 +28,6 @@ jobs:
         run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
-          # Public browser key for live alerts, locked to this site's hostname.
-          # Set under Settings > Secrets and variables > Actions > Variables.
-          NEXT_PUBLIC_SIREN_KEY: ${{ vars.SIREN_PUBLIC_KEY }}
           NEXT_TELEMETRY_DISABLED: 1
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
