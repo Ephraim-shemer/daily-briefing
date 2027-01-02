@@ -1,5 +1,7 @@
-// Copies data/briefing.json into public/ so the static site can fetch it at runtime.
+// Copies the data files into public/ so the static site can fetch them at runtime.
 import { mkdirSync, copyFileSync } from "node:fs";
 mkdirSync("public/data", { recursive: true });
-copyFileSync("data/briefing.json", "public/data/briefing.json");
-console.log("synced data/briefing.json -> public/data/briefing.json");
+for (const file of ["briefing.json", "emergency.json"]) {
+  copyFileSync(`data/${file}`, `public/data/${file}`);
+  console.log(`synced data/${file} -> public/data/${file}`);
+}
