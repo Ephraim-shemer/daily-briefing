@@ -236,6 +236,8 @@ export default function Briefing() {
     return { newItems, newNotes, fxPct, then };
   }, [view, ref]);
 
+  // "מצב חירום איראן", or just "מצב חירום" when there is no reason to name.
+  const emergencyName = ["מצב חירום", emergency.reason].filter(Boolean).join(" ");
   const edition = editionOf(data && data.last_updated);
 
   return (
@@ -249,11 +251,11 @@ export default function Briefing() {
               <p className="brand">התדריך היומי</p>
               {emergency.available && (
                 <button type="button" className="mode" onClick={toggleEmergency}>
-                  {emergency.on ? "חזור למצב רגיל" : "עבור למצב חירום"}
+                  {emergency.on ? "חזור למצב רגיל" : `עבור ל${emergencyName}`}
                 </button>
               )}
             </div>
-            <h1>{emergency.on ? ["מצב חירום", emergency.reason].filter(Boolean).join(" ") : data ? EDITIONS[edition] : error ? "התדריך לא נטען" : "טוען את התדריך…"}</h1>
+            <h1>{emergency.on ? emergencyName : data ? EDITIONS[edition] : error ? "התדריך לא נטען" : "טוען את התדריך…"}</h1>
             {data && <p className="date">{emergency.on && `${EDITIONS[edition]}, `}{fmtDay(data.last_updated)}, עודכן ב-{fmtTime(data.last_updated)}</p>}
             {error && <p className="since" role="alert">בדוק את החיבור לאינטרנט ורענן את הדף ({error}).</p>}
 
