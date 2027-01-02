@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { applyFeed, readFeed } from "./alerts";
+import { EARLY, applyFeed, readFeed } from "./alerts";
 
 // ynet republishes the Home Front Command alerts as a script (JSONP), which any
 // site can read without a key. It is not a documented service.
@@ -35,19 +35,29 @@ const DEMO_CITIES = ["תל אביב - מרכז העיר", "תל אביב - מז�
 export default function useAlerts({ demo }) {
   const [entries, setEntries] = useState(() => new Map());
   const [status, setStatus] = useState("connecting");
+  const [log, setLog] = useState([]); // [{ at, count }], new sirens in the last hour
   const [since, setSince] = useState(null);
   const [lastSync, setLastSync] = useState(null);
 
   useEffect(() => {
-    setEntries(new Map());
     const startedAt = Date.now();
+    let current = new Map();
+    setEntries(current);
+    setLog([]);
+    const receive = (items, now) => {
+      const next = applyFeed(current, items, now);
+      const count = [...next].filter(([key, e]) => e.type !== EARLY && !current.has(key)).length;
+      current = next;
+      setEntries(next);
+      if (count) setLog((l) => [...l.filter((x) => now - x.at < 36e5), { at: now, count }]);
+    };
 
     if (demo) {
       setStatus("live");
-      setSince(startedAt);
+      setSince(startedAt - 42 * 6e4);
+      setLog([[38, 6], [37, 21], [36, 9], [19, 4], [18, 12]].map(([min, count]) => ({ at: startedAt - min * 6e4, count })));
       setLastSync(startedAt);
-      const push = (type, text, cities) => setEntries((e) =>
-        applyFeed(e, cities.map((city) => ({ city, type, text })), Date.now()));
+      const push = (type, text, cities) => receive(cities.map((city) => ({ city, type, text })), Date.now());
       const timers = [
         setTimeout(() => push("early", "", ["ירושלים - מערב", "ירושלים - מרכז", "ירושלים - דרום"]), 2500),
         setTimeout(() => push("missiles", "היכנסו למרחב המוגן", DEMO_CITIES), 5000),
@@ -73,7 +83,7 @@ export default function useAlerts({ demo }) {
       if (now - last > STALE_MS) setSince(now);
       last = now;
       setLastSync(now);
-      setEntries((cur) => applyFeed(cur, items, now));
+      receive(items, now);
       setStatus("live");
     };
     const check = () => {
@@ -96,5 +106,5 @@ export default function useAlerts({ demo }) {
     };
   }, [demo]);
 
-  return { entries, status, since, lastSync };
+  return { entries, log, status, since, lastSync };
 }
