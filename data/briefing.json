@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T12:54:52+02:00",
+  "last_updated": "2027-01-02T18:54:06+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-19",
@@ -124,6 +124,22 @@
   ],
   "tech_news": [
     {
+      "title": "יו\"ר בית הנבחרים הנכנס בארה\"ב קורא לעצור את פיתוח ה-AI המתקדם",
+      "summary": "חכים ג'פריז אמר ל-Financial Times שצריך להשהות את הפיתוח של מודלים מתקדמים עד שאפשר יהיה להבטיח שהם בטוחים. הדמוקרטים מקבלים את השליטה בקונגרס ביום ראשון, ולכן זה יכול לבשר על רגולציה קשוחה יותר. בחודש הבא אמורים להעיד שם סם אלטמן, דריו אמודיי, אילון מאסק, סונדאר פיצ'אי ומארק צוקרברג.",
+      "url": "https://www.yahoo.com/news/politics/articles/incoming-us-house-speaker-jeffries-183424753.html",
+      "source": "Reuters / Yahoo News",
+      "image": "https://s.yimg.com/lo/mysterio/api/440936a76403b927eddd232ea5a85c0053bbad93dafc5bb46aaa8a5799acb464/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fbe6a9d09df91e5996cc764b07e17164b.jpg_up.jpg",
+      "added_at": "2027-01-02T18:54:06+02:00"
+    },
+    {
+      "title": "Snap תשלם לפחות 350 מיליון דולר בהסדר על הגנת ילדים",
+      "summary": "ההסדר עם 37 תובעים כלליים בארה\"ב סוגר טענות ש-Snapchat ממכרת בני נוער ולא מגינה עליהם מפני פוגעים ברשת, והסכום יכול להגיע ל-500 מיליון דולר. חשבונות של בני נוער יהיו פרטיים כברירת מחדל, והקשר שלהם עם מבוגרים יוגבל. הורים עם חשבון מקושר יקבלו התראה כשהילד מתחבר למבוגר, ותמונות שנראות כמו עירום יטושטשו.",
+      "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "source": "Engadget",
+      "image": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg",
+      "added_at": "2027-01-02T18:54:06+02:00"
+    },
+    {
       "title": "סין פרסמה טיוטה מלאה לחוק בינה מלאכותית",
       "summary": "הטיוטה כוללת 81 סעיפים, וחלה גם על חברות זרות שמספקות שירותי AI בסין. היא מאפשרת לממשלה להגיב נגד מדינות שמטילות על סין הגבלות, ימים אחרי שהקונגרס בארה\"ב הקשיח את הפיקוח על יצוא טכנולוגיה. הציבור יכול להגיש הערות עד 29 בינואר.",
       "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
@@ -170,32 +186,16 @@
       "source": "The Hacker News",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg",
       "added_at": "2027-01-02T06:55:27+02:00"
-    },
-    {
-      "title": "Anthropic מתנצלת: כותרות של שיחות ב-Claude נשלחו לחברה חיצונית",
-      "summary": "מיוני 2024 עד דצמבר 2026 הועברו כותרות של שיחות ופרויקטים ל-Sift, שמזהה הונאות, ובמקרים מעטים גם נתוני מיקום מהנייד. השיחות המלאות לא הועברו. בנפרד, Claude Desktop אספה בדצמבר פרטים על המחשב אצל פחות מ-10% מהחשבונות הפרטיים, והחברה מבטיחה עכשיו ביקורת על הספקים ועל איסוף הנתונים.",
-      "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
-      "source": "Unite.AI",
-      "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits.webp",
-      "added_at": "2027-01-01T18:55:35+02:00"
-    },
-    {
-      "title": "ניו יורק מחייבת חברות AI לדווח על תקלות חמורות בתוך 72 שעות",
-      "summary": "חוק RAISE נכנס לתוקף ב-1 בינואר וחל על מפתחות המודלים הגדולים, עם הכנסות של יותר מ-500 מיליון דולר בשנה. הן חייבות גם לפרסם תוכניות בטיחות ולהגיש למדינה הערכת סיכונים בכל רבעון. הקנס מגיע למיליון דולר ליום בהפרה ראשונה ולשלושה מיליון בהפרות הבאות.",
-      "url": "https://www.yahoo.com/news/politics/articles/york-raise-act-takes-effect-155236401.html",
-      "source": "Yahoo News",
-      "image": "https://s.yimg.com/lo/mysterio/api/57c96d82f1e9a4e41557db644b6095e0a0b5226f7675ad99dabe6cf8ba2e836d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F0383bee3ce0512ad24fd8656bff46ec9.jpg",
-      "added_at": "2027-01-01T18:55:35+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "המלחמה עם איראן מתרחבת למדינות המפרץ",
-      "summary": "בתגובה לתקיפות של ישראל וארה\"ב, איראן תקפה גם במפרץ: בדובאי נהרג אדם משברי יירוט, סעודיה הודיעה שיירטה חמישה טילים בליסטיים וירדן הפילה שבעה.",
-      "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T081747Z_1288420349_RC28KPA7JTHE_RTRMADP_3_IRAN-CRISIS-1798879214.jpg?resize=1200%2C675",
-      "added_at": "2027-01-02T12:54:52+02:00"
+      "title": "בישראל מעריכים שמנהיג איראן מוג'תבא חמינאי נהרג, ובטהרן מכחישים",
+      "summary": "ערוץ 12 דיווח, לפי מקורות ישראליים, שחמינאי נהרג בתקיפה הלילה, אבל ישראל לא אישרה זאת רשמית ושר החוץ האיראני אומר שהוא חי.",
+      "url": "https://www.timesofisrael.com/liveblog_entry/khamenei-irgc-chief-killed-in-overnight-airstrike-israeli-sources-say-iran-said-to-deny/",
+      "source": "Times of Israel",
+      "image": "https://static-cdn.toi-media.com/www/uploads/2026/03/vlcsnap-2026-03-08-18h46m17s546-copy.jpg",
+      "added_at": "2027-01-02T18:54:06+02:00"
     },
     {
       "title": "נתב\"ג סגור, וההערכה היא שלא ייפתח לפני יום שלישי בלילה",
