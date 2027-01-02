@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T06:55:27+02:00",
+  "last_updated": "2027-01-02T12:54:52+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-19",
@@ -124,6 +124,30 @@
   ],
   "tech_news": [
     {
+      "title": "סין פרסמה טיוטה מלאה לחוק בינה מלאכותית",
+      "summary": "הטיוטה כוללת 81 סעיפים, וחלה גם על חברות זרות שמספקות שירותי AI בסין. היא מאפשרת לממשלה להגיב נגד מדינות שמטילות על סין הגבלות, ימים אחרי שהקונגרס בארה\"ב הקשיח את הפיקוח על יצוא טכנולוגיה. הציבור יכול להגיש הערות עד 29 בינואר.",
+      "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+      "source": "Tom's Hardware",
+      "image": "https://cdn.mos.cms.futurecdn.net/WuSZMtPVTHfT5VWcHyNwhC-1920-80.png",
+      "added_at": "2027-01-02T12:54:52+02:00"
+    },
+    {
+      "title": "כ-10,000 \"סקילים\" זדוניים לסוכני קוד קודמו לראש הדירוג",
+      "summary": "חוקרי JFrog גילו קמפיין שניפח את הדירוג באתר skills.sh וגרם לסוכנים כמו Claude Code, Cursor ו-Codex להתקין תוכנה שגונבת סיסמאות וארנקי קריפטו ב-Windows. הרשומות הוסרו בדצמבר, אבל עותקים שכבר הותקנו נשארים במחשב. מי שהתקין סקילים משם צריך לבדוק את התיקייה ‎~/.claude/skills ולהחליף סיסמאות אם מצא משהו חשוד.",
+      "url": "https://infoq.com/news/2027/01/malicious-skills-infostealer",
+      "source": "InfoQ",
+      "image": "https://res.infoq.com/news/2027/01/malicious-skills-infostealer/en/headerimage/generatedHeaderImage-1798787583821.jpg",
+      "added_at": "2027-01-02T12:54:52+02:00"
+    },
+    {
+      "title": "גוגל ייקרה את סדרת Pixel 11 בארה\"ב בעד 350 דולר",
+      "summary": "ההתייקרות נכנסה לתוקף מיד ונעה בין 80 ל-350 דולר, והגדולה ביותר היא בדגם Pro עם 1TB. דגם הבסיס נשאר ב-899 דולר, אבל ה-Pro מתחיל עכשיו ב-1,199 דולר. זו התייקרות נוספת, אחרי שהמחירים עלו כבר בהשקה באוגוסט.",
+      "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027",
+      "source": "9to5Google",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-and-Googlebook.jpg",
+      "added_at": "2027-01-02T12:54:52+02:00"
+    },
+    {
       "title": "חמש מדינות בארה\"ב במצב חירום בגלל מתקפות סייבר בעזרת AI",
       "summary": "וירג'יניה הצטרפה ב-31 בדצמבר למרילנד, מיזורי, קנזס וויומינג. היא הכריזה על מצב חירום ל-45 יום, הקצתה עד 12 מיליון דולר והפעילה את המשמר הלאומי. קודם לכן נפרצו שם מערכות של שירותי הרווחה, ונחשפו פרטי כרטיסים של מקבלי סיוע במזון.",
       "url": "https://hothardware.com/news/five-us-states-declare-state-of-emergency-over-escalating-ai-cyberattacks",
@@ -162,40 +186,24 @@
       "source": "Yahoo News",
       "image": "https://s.yimg.com/lo/mysterio/api/57c96d82f1e9a4e41557db644b6095e0a0b5226f7675ad99dabe6cf8ba2e836d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F0383bee3ce0512ad24fd8656bff46ec9.jpg",
       "added_at": "2027-01-01T18:55:35+02:00"
-    },
-    {
-      "title": "טראמפ חתם על חוק שחוסם מכוניות וטכנולוגיית רכב מסין",
-      "summary": "החוק אוסר ברובו למכור בארה\"ב כלי רכב מסין, גם אם הורכבו במדינה אחרת אבל התוכנה או החומרה שלהם סינית. הוא חל גם על יצרניות שיותר מ-25% מהן בבעלות סינית, ומ-2030 הרף יורד ל-20%. ההגבלות יימשכו 15 שנה, וסין אמרה שהיא דוחה אותן בתוקף.",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b367e82-1798733442.jpg?resize=1920%2C1440",
-      "added_at": "2027-01-01T18:55:35+02:00"
-    },
-    {
-      "title": "לפחות 18 בנקים באירופה הגבילו שירותים מקוונים אחרי גל מתקפות סייבר",
-      "summary": "ההגבלות הוטלו בשבועיים האחרונים בשש מדינות, חלקן אחרי פריצות וחלקן כאמצעי זהירות. באיטליה, ספקית המחשוב CSE, שמשרתת 223 בנקים, השביתה שירותים עד 4 בינואר. הבנקים באירופה דיווחו השנה על 90 אירועי סייבר, פי שניים מבשנה שעברה.",
-      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
-      "source": "The Record",
-      "image": "https://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png",
-      "added_at": "2027-01-01T12:54:20+02:00"
-    },
-    {
-      "title": "ChatGPT Desktop שלחה ל-OpenAI קוד מקומי גם כשהשיתוף היה כבוי",
-      "summary": "חברת האבטחה Mooth גילתה שהאפליקציה העלתה שינויי קוד שעוד לא נשמרו ב-Git, גם אצל מי שכיבה אימון ואיסוף נתונים. OpenAI אישרה שמדובר בבאג מיוני, השביתה את הפעולה ואמרה שהיא מוחקת את המידע. היא לא יכולה לומר למשתמשים מה בדיוק נשלח, וזה חשוב למי שהיו לו סיסמאות או מפתחות בקוד.",
-      "url": "https://maccus.fr/en/chatgpt-desktop-local-code/",
-      "source": "MACCUS",
-      "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-chatgpt-desktop-local-code-en.jpg",
-      "added_at": "2027-01-01T12:54:20+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "ארה\"ב וישראל תקפו באיראן, ואיראן שיגרה טילים לישראל",
-      "summary": "התקיפות כוונו למנהיג העליון מוג'תבא חמינאי, שגורלו לא ידוע, ולבכירים נוספים, ועד 4:00 לא דווח בישראל על פגיעות קשות או נזק משמעותי מעשרות הטילים ששוגרו.",
-      "url": "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel/",
-      "source": "The Times of Israel",
-      "image": "https://static-cdn.toi-media.com/www/uploads/2027/01/montage-3up-20270101-c30ae9.jpg",
-      "added_at": "2027-01-02T06:55:27+02:00"
+      "title": "המלחמה עם איראן מתרחבת למדינות המפרץ",
+      "summary": "בתגובה לתקיפות של ישראל וארה\"ב, איראן תקפה גם במפרץ: בדובאי נהרג אדם משברי יירוט, סעודיה הודיעה שיירטה חמישה טילים בליסטיים וירדן הפילה שבעה.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
+      "source": "Al Jazeera",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T081747Z_1288420349_RC28KPA7JTHE_RTRMADP_3_IRAN-CRISIS-1798879214.jpg?resize=1200%2C675",
+      "added_at": "2027-01-02T12:54:52+02:00"
+    },
+    {
+      "title": "נתב\"ג סגור, וההערכה היא שלא ייפתח לפני יום שלישי בלילה",
+      "summary": "אין כרגע טיסות נוסעים לישראל וממנה, ומשרד התחבורה אומר שהן יחזרו רק באישור מערכת הביטחון.",
+      "url": "https://www.mako.co.il/news-military/2027_q1/Article-0397bbe8375d2a1034.htm",
+      "source": "N12",
+      "image": "https://img.mako.co.il/2025/05/09/F250504CG120_autoOrient_w.jpg",
+      "added_at": "2027-01-02T12:54:52+02:00"
     },
     {
       "title": "בריטניה: מי שנולד מ-2009 והלאה לא יוכל לקנות סיגריות לעולם",
@@ -204,14 +212,6 @@
       "source": "Euronews",
       "image": "https://images.euronews.com/articles/stories/10/05/48/83/1200x675_cmsv2_d2aeb3e8-a596-5e23-b315-10fb1fe4334b-10054883.jpg",
       "added_at": "2027-01-02T06:55:27+02:00"
-    },
-    {
-      "title": "ארה\"ב מעלה את המכס על מכוניות מקנדה ל-35%",
-      "summary": "המכס עולה מ-25% וייכנס לתוקף בתוך שבוע מפרסומו הרשמי, וראש ממשלת קנדה מארק קרני קרא לו \"לא מוצדק לחלוטין\" והזהיר שקנדה תגיב.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36e14a-1798758730.jpg?resize=1920%2C1440",
-      "added_at": "2027-01-01T12:54:20+02:00"
     }
   ],
   "ai_notes": [
