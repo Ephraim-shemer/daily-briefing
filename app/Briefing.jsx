@@ -253,9 +253,8 @@ export default function Briefing() {
                 </button>
               )}
             </div>
-            <h1>{data ? EDITIONS[edition] : error ? "התדריך לא נטען" : "טוען את התדריך…"}</h1>
-            {emergency.on && emergency.reason && <p className="mode-reason">מצב חירום: {emergency.reason}</p>}
-            {data && <p className="date">{fmtDay(data.last_updated)}, עודכן ב-{fmtTime(data.last_updated)}</p>}
+            <h1>{emergency.on ? ["מצב חירום", emergency.reason].filter(Boolean).join(" ") : data ? EDITIONS[edition] : error ? "התדריך לא נטען" : "טוען את התדריך…"}</h1>
+            {data && <p className="date">{emergency.on && `${EDITIONS[edition]}, `}{fmtDay(data.last_updated)}, עודכן ב-{fmtTime(data.last_updated)}</p>}
             {error && <p className="since" role="alert">בדוק את החיבור לאינטרנט ורענן את הדף ({error}).</p>}
 
             {banner && !banner.nothing && (
