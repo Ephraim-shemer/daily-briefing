@@ -170,11 +170,14 @@ export default function Briefing() {
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", emergency.on ? "#13243f" : "#d3ebf8");
   }, [emergency.on]);
 
-  const toggleEmergency = () => {
+  const toggleEmergency = (ev) => {
     const on = !emergency.on;
     if (!emergency.demo) localStorage.setItem(MODE, on ? "on" : "off");
     const apply = () => flushSync(() => setEmergency({ ...emergency, on }));
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // The new mode opens as a circle from the button that was pressed.
+    const box = ev.currentTarget.getBoundingClientRect();
+    document.documentElement.style.setProperty("--from", `${box.left + box.width / 2}px ${box.top + box.height / 2}px`);
     if (document.startViewTransition && !still) document.startViewTransition(apply); else apply();
   };
 
