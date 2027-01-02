@@ -5,8 +5,8 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 export default function manifest() {
   return {
-    name: "התדריך היומי",
-    short_name: "התדריך",
+    name: "העדכון היומי",
+    short_name: "העדכון",
     lang: "he",
     dir: "rtl",
     start_url: `${BASE}/`,
