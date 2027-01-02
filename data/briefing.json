@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T18:55:35+02:00",
+  "last_updated": "2027-01-02T06:55:27+02:00",
   "usd_ils_history": [
     {
       "date": "2026-11-19",
@@ -124,6 +124,30 @@
   ],
   "tech_news": [
     {
+      "title": "חמש מדינות בארה\"ב במצב חירום בגלל מתקפות סייבר בעזרת AI",
+      "summary": "וירג'יניה הצטרפה ב-31 בדצמבר למרילנד, מיזורי, קנזס וויומינג. היא הכריזה על מצב חירום ל-45 יום, הקצתה עד 12 מיליון דולר והפעילה את המשמר הלאומי. קודם לכן נפרצו שם מערכות של שירותי הרווחה, ונחשפו פרטי כרטיסים של מקבלי סיוע במזון.",
+      "url": "https://hothardware.com/news/five-us-states-declare-state-of-emergency-over-escalating-ai-cyberattacks",
+      "source": "HotHardware",
+      "image": "https://images.hothardware.com/contentimages/newsitem/72461/content/16x9_2136x1202_highres-spanberger-governor.jpg",
+      "added_at": "2027-01-02T06:55:27+02:00"
+    },
+    {
+      "title": "OpenAI טוענת ש-AI שלה הוכיח את השערת רימן המוכללת",
+      "summary": "החברה פרסמה סדרה של 29 מאמרים שכתב מודל פנימי, ובהם הוכחה לכאורה לגרסה רחבה של אחת הבעיות המפורסמות במתמטיקה. ההוכחות המרכזיות עוד לא אומתו, ו-OpenAI עצמה מזהירה שייתכנו בהן שגיאות. אם הן יחזיקו, זו תהיה פריצת דרך היסטורית.",
+      "url": "https://www.unite.ai/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof/",
+      "source": "Unite.AI",
+      "image": "https://www.unite.ai/wp-content/uploads/2027/01/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof.webp",
+      "added_at": "2027-01-02T06:55:27+02:00"
+    },
+    {
+      "title": "פריצה ל-Zapier: ייתכן שנחשפו סיסמאות ומפתחות של לקוחות",
+      "summary": "פורץ השתמש בחשבון של עובד כדי לשלוף נתוני לקוחות בין מרץ ליולי 2026, כולל שמות, כתובות מייל וסיסמאות מגובבות. מי שהקליד סיסמה או מפתח API ישירות בתוך שלב ב-Zap צריך להחליף אותם. אין סימן לפגיעה בפרטים שנשמרו בחיבורים הרגילים לאפליקציות.",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg",
+      "added_at": "2027-01-02T06:55:27+02:00"
+    },
+    {
       "title": "Anthropic מתנצלת: כותרות של שיחות ב-Claude נשלחו לחברה חיצונית",
       "summary": "מיוני 2024 עד דצמבר 2026 הועברו כותרות של שיחות ופרויקטים ל-Sift, שמזהה הונאות, ובמקרים מעטים גם נתוני מיקום מהנייד. השיחות המלאות לא הועברו. בנפרד, Claude Desktop אספה בדצמבר פרטים על המחשב אצל פחות מ-10% מהחשבונות הפרטיים, והחברה מבטיחה עכשיו ביקורת על הספקים ועל איסוף הנתונים.",
       "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
@@ -133,7 +157,7 @@
     },
     {
       "title": "ניו יורק מחייבת חברות AI לדווח על תקלות חמורות בתוך 72 שעות",
-      "summary": "חוק RAISE נכנס היום לתוקף וחל על מפתחות המודלים הגדולים, עם הכנסות של יותר מ-500 מיליון דולר בשנה. הן חייבות גם לפרסם תוכניות בטיחות ולהגיש למדינה הערכת סיכונים בכל רבעון. הקנס מגיע למיליון דולר ליום בהפרה ראשונה ולשלושה מיליון בהפרות הבאות.",
+      "summary": "חוק RAISE נכנס לתוקף ב-1 בינואר וחל על מפתחות המודלים הגדולים, עם הכנסות של יותר מ-500 מיליון דולר בשנה. הן חייבות גם לפרסם תוכניות בטיחות ולהגיש למדינה הערכת סיכונים בכל רבעון. הקנס מגיע למיליון דולר ליום בהפרה ראשונה ולשלושה מיליון בהפרות הבאות.",
       "url": "https://www.yahoo.com/news/politics/articles/york-raise-act-takes-effect-155236401.html",
       "source": "Yahoo News",
       "image": "https://s.yimg.com/lo/mysterio/api/57c96d82f1e9a4e41557db644b6095e0a0b5226f7675ad99dabe6cf8ba2e836d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F0383bee3ce0512ad24fd8656bff46ec9.jpg",
@@ -145,14 +169,6 @@
       "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b367e82-1798733442.jpg?resize=1920%2C1440",
-      "added_at": "2027-01-01T18:55:35+02:00"
-    },
-    {
-      "title": "Tesla חשפה את Optimus Gen 3 בסרטון: כדורגל, ספה ומיון קניות",
-      "summary": "Tesla אומרת שהרובוטים בסרטון פועלים לבד, בלי שליטה מרחוק, אבל אין לכך אישור עצמאי. הייצור הראשוני התחיל בקליפורניה, ומשלוחים לחברות אחרות צפויים רק לקראת סוף 2027. לפי Forbes, בקטעים של עבודות הבית נראה כנראה הדור הקודם.",
-      "url": "https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
-      "source": "Forbes",
-      "image": "https://imageio.forbes.com/specials-images/imageserve/6b369216d2cfc2e1c90ac152/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
       "added_at": "2027-01-01T18:55:35+02:00"
     },
     {
@@ -170,32 +186,24 @@
       "source": "MACCUS",
       "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-chatgpt-desktop-local-code-en.jpg",
       "added_at": "2027-01-01T12:54:20+02:00"
-    },
-    {
-      "title": "ארה\"ב אישרה עוד מרכז נתונים ל-AI בחלל, עם עד 88 אלף לוויינים",
-      "summary": "ה-FCC נתנה את האישור לחברת Starcloud, שצריכה להשלים את הפריסה עד סוף 2040. זה האישור השני מסוגו, אחרי תוכנית של SpaceX למיליון לוויינים שאושרה בנובמבר. מבקרים מזהירים מהתנגשויות, מפסולת חלל ומזיהום אור, ומזכירים שקשה לקרר מחשבים בחלל.",
-      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
-      "source": "Engadget",
-      "image": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
-      "added_at": "2027-01-01T12:54:20+02:00"
-    },
-    {
-      "title": "קליפורניה מכבה את הפיד המותאם אישית לבני פחות מ-16",
-      "summary": "מהיום אסור לרשתות חברתיות בקליפורניה להציג לבני פחות מ-16 פיד מותאם אישית והפעלה אוטומטית של סרטונים. שופט פדרלי דחה ב-30 בדצמבר את הבקשות של Meta,‏ Google ו-TikTok להקפיא את החוק. הקנס מגיע עד 50 אלף דולר לכל קטין בהפרה מכוונת, ו-Meta ו-Google מתכננות לערער.",
-      "url": "https://stockanalysis.com/news/judge-refuses-block-california-ab-1709/",
-      "source": "Stock Analysis",
-      "image": "https://api.stockanalysis.com/api/assets/photo/social/43722193-6e80-4efe-95a9-619978217daf.jpg",
-      "added_at": "2027-01-01T06:54:20+02:00"
     }
   ],
   "world_news": [
     {
-      "title": "איראן: ארבע מכליות נפט עלו על מוקשים סביב מצר הורמוז",
-      "summary": "כך מסר חיל הים האיראני, בלי לומר מי הניח את המוקשים, יומיים לפני ששרי החוץ של פקיסטן, טורקיה, מצרים, סעודיה וקטאר צפויים להיפגש בטהרן.",
-      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
-      "source": "Al Jazeera",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b17e8cd6ff7-1796729037_6446f7-1796734327.jpg?resize=1200%2C630&quality=80",
-      "added_at": "2027-01-01T18:55:35+02:00"
+      "title": "ארה\"ב וישראל תקפו באיראן, ואיראן שיגרה טילים לישראל",
+      "summary": "התקיפות כוונו למנהיג העליון מוג'תבא חמינאי, שגורלו לא ידוע, ולבכירים נוספים, ועד 4:00 לא דווח בישראל על פגיעות קשות או נזק משמעותי מעשרות הטילים ששוגרו.",
+      "url": "https://www.timesofisrael.com/us-and-israel-launch-major-airstrikes-at-iranian-leaders-weapons-sites-iran-fires-ballistic-missile-salvos-at-israel/",
+      "source": "The Times of Israel",
+      "image": "https://static-cdn.toi-media.com/www/uploads/2027/01/montage-3up-20270101-c30ae9.jpg",
+      "added_at": "2027-01-02T06:55:27+02:00"
+    },
+    {
+      "title": "בריטניה: מי שנולד מ-2009 והלאה לא יוכל לקנות סיגריות לעולם",
+      "summary": "האיסור על מכירת טבק נכנס לתוקף ב-1 בינואר, ובריטניה היא המדינה הראשונה באירופה והשנייה בעולם, אחרי האיים המלדיביים, שמנסה ליצור כך דור בלי עישון.",
+      "url": "https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk",
+      "source": "Euronews",
+      "image": "https://images.euronews.com/articles/stories/10/05/48/83/1200x675_cmsv2_d2aeb3e8-a596-5e23-b315-10fb1fe4334b-10054883.jpg",
+      "added_at": "2027-01-02T06:55:27+02:00"
     },
     {
       "title": "ארה\"ב מעלה את המכס על מכוניות מקנדה ל-35%",
@@ -204,17 +212,14 @@
       "source": "Al Jazeera",
       "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36e14a-1798758730.jpg?resize=1920%2C1440",
       "added_at": "2027-01-01T12:54:20+02:00"
-    },
-    {
-      "title": "700 שבויים חזרו הביתה ביום הראשון של השנה",
-      "summary": "רוסיה ואוקראינה שחררו 350 חיילים כל אחת, אף ששני הצדדים מאשימים זה את זה בהפרת הפסקת האש לשנה החדשה.",
-      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
-      "source": "ABC News Australia",
-      "image": "https://live-production.wcms.abc-cdn.net.au/c081b66c0897fe072be7bdbdbaf6cb0f?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=117&width=862&height=485&imformat=generic",
-      "added_at": "2027-01-01T06:54:20+02:00"
     }
   ],
   "ai_notes": [
+    {
+      "text": "לפי ההנחיות שפיקוד העורף פרסם הלילה, עד יום ראשון ב-20:00 אין לימודים ואין התקהלויות בכל הארץ, ועובדים רק במשק החיוני. ההנחיות יכולות להשתנות מהר והאתר מתעדכן רק שלוש פעמים ביום, אז תסתמך על האפליקציה של פיקוד העורף ולא עליי. השער היציג שמוצג כאן נקבע ביום חמישי, לפני התקיפה, ולכן עוד לא משקף אותה.",
+      "reason": "מלחמה עם איראן והנחיות חירום בכל הארץ",
+      "added_at": "2027-01-02T06:55:27+02:00"
+    },
     {
       "text": "השער היציג קפץ היום ב-1.36% ל-3.364 שקלים, הרמה הגבוהה ביותר מאז 16 בדצמבר. זה קרה במקביל לדיווחים שטראמפ שוקל לתקוף שוב באיראן ולקפיצה במחיר הנפט. אני מעריך שיש קשר, אבל המסחר הדליל של סוף השנה יכול להגדיל תנודות.",
       "reason": "קפיצה של יותר מ-1% בדולר ביום אחד",
