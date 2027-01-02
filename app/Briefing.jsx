@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { flushSync } from "react-dom";
+import AlertsPanel from "./AlertsPanel";
 import RateChart from "./RateChart";
 import { TZ, fmtRate, fmtShortDate, ts } from "./format";
 
@@ -9,6 +11,9 @@ const LAST_VISIT = "last_visit";
 // The reference point for "new" stays fixed for the whole browser session, so a
 // refresh doesn't wipe the "new" tags. A new session moves it forward.
 const SESSION_REF = "briefing_session_ref";
+
+// Remembers that the reader switched to emergency mode.
+const MODE = "emergency_mode";
 
 const fmt = (iso, opts) => {
   const t = ts(iso);
@@ -139,6 +144,40 @@ export default function Briefing() {
       .catch((e) => setError(e.message));
   }, []);
 
+  // Emergency mode is offered only while data/emergency.json says so. Adding
+  // ?demo=alerts to the address shows it at any time, with made-up alerts.
+  const [emergency, setEmergency] = useState({ available: false, on: false, demo: false });
+  useEffect(() => {
+    if (new URLSearchParams(location.search).get("demo") === "alerts") {
+      setEmergency({ available: true, on: true, demo: true });
+      return;
+    }
+    const wasOn = localStorage.getItem(MODE) === "on";
+    fetch(`${BASE}/data/emergency.json?t=${Date.now()}`, { cache: "no-store" })
+      .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then((e) => {
+        const available = e.active === true;
+        if (!available) localStorage.removeItem(MODE);
+        setEmergency({ available, on: available && wasOn, reason: e.reason, demo: false });
+      })
+      // Unknown state: don't take the alerts away from someone already using them.
+      .catch(() => setEmergency({ available: wasOn, on: wasOn, demo: false }));
+  }, []);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (emergency.on) root.dataset.mode = "emergency"; else delete root.dataset.mode;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", emergency.on ? "#13243f" : "#d3ebf8");
+  }, [emergency.on]);
+
+  const toggleEmergency = () => {
+    const on = !emergency.on;
+    if (!emergency.demo) localStorage.setItem(MODE, on ? "on" : "off");
+    const apply = () => flushSync(() => setEmergency({ ...emergency, on }));
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (document.startViewTransition && !still) document.startViewTransition(apply); else apply();
+  };
+
   const markAllRead = () => {
     // Also cover items stamped slightly in the future (clock skew in the agent).
     const stamps = data
@@ -197,13 +236,22 @@ export default function Briefing() {
   const edition = editionOf(data && data.last_updated);
 
   return (
-    <>
+    <div className={emergency.on ? "page with-alerts" : "page"}>
+      <div className="content">
       <header className={`hero ${data ? edition : "loading"}`}>
         <div className="sun" aria-hidden="true" />
         <div className="wrap hero-top">
           <div className="hero-text">
-            <p className="brand">התדריך היומי</p>
+            <div className="top-row">
+              <p className="brand">התדריך היומי</p>
+              {emergency.available && (
+                <button type="button" className="mode" onClick={toggleEmergency}>
+                  {emergency.on ? "חזור למצב רגיל" : "עבור למצב חירום"}
+                </button>
+              )}
+            </div>
             <h1>{data ? EDITIONS[edition] : error ? "התדריך לא נטען" : "טוען את התדריך…"}</h1>
+            {emergency.on && emergency.reason && <p className="mode-reason">מצב חירום: {emergency.reason}</p>}
             {data && <p className="date">{fmtDay(data.last_updated)}, עודכן ב-{fmtTime(data.last_updated)}</p>}
             {error && <p className="since" role="alert">בדוק את החיבור לאינטרנט ורענן את הדף ({error}).</p>}
 
@@ -284,6 +332,8 @@ export default function Briefing() {
       </main>
 
       <footer className="wrap foot">מתעדכן אוטומטית בבוקר, בצהריים ובערב</footer>
-    </>
+      </div>
+      {emergency.on && <AlertsPanel demo={emergency.demo} />}
+    </div>
   );
 }

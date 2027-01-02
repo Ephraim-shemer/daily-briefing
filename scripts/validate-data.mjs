@@ -35,8 +35,18 @@ if (d.ai_notes != null) {
   });
 }
 
+// data/emergency.json decides whether the site offers emergency mode.
+try {
+  const e = JSON.parse(readFileSync("data/emergency.json", "utf8"));
+  if (typeof e.active !== "boolean") errors.push("emergency.json: active must be true or false");
+  if (e.active && !e.reason) errors.push("emergency.json: reason is required while active");
+  if (e.active && !/^\d{4}-\d{2}-\d{2}$/.test(e.since || "")) errors.push("emergency.json: since must be YYYY-MM-DD while active");
+} catch (e) {
+  errors.push("emergency.json is not readable JSON: " + e.message);
+}
+
 if (errors.length) {
-  console.error("data/briefing.json failed validation:\n - " + errors.join("\n - "));
+  console.error("data failed validation:\n - " + errors.join("\n - "));
   process.exit(1);
 }
-console.log("data/briefing.json is valid");
+console.log("data/briefing.json and data/emergency.json are valid");

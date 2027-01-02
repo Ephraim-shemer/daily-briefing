@@ -15,6 +15,7 @@
     "@fontsource/suez-one": "^6.0.1",
     "next": "16.5.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "socket.io-client": "^4.8.4"
   }
 }
