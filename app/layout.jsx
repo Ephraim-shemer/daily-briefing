@@ -8,7 +8,7 @@ import "@fontsource/ibm-plex-sans-hebrew/latin-600.css";
 import "./globals.css";
 
 export const metadata = {
-  title: "התדריך היומי",
+  title: "העדכון היומי",
   description: "טכנולוגיה, עולם ושער הדולר, מתעדכן שלוש פעמים ביום",
 };
 
